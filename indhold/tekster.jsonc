@@ -6,60 +6,61 @@
   // =============================================================================
 
   "seo": {
-    "forsideTitel": "Ejendomsservice {omraade} | {navn}",
-    "forsideBeskrivelse": "{slogan} i {omraade} til boligforeninger, ejerforeninger, andelsforeninger, udlejere og ejendomsadministratorer. Få et uforpligtende tilbud på en fast aftale.",
-    "ejendomsserviceTitel": "Ejendomsservice i {omraade} | tilsyn, vedligehold og drift",
-    "ejendomsserviceBeskrivelse": "Ejendomsservice i {omraade}: løbende tilsyn, småreparationer, udearealer, snerydning og praktisk hjælp til ejendommens drift.",
-    "aftalerTitel": "Faste serviceaftaler | ejendomsservice {omraade}",
-    "aftalerBeskrivelse": "Sådan fungerer en fast aftale om ejendomsservice: besigtigelse, skræddersyet aftale, fast kontaktperson og løbende rapportering.",
+    "forsideTitel": "Udearealer og trappevask {omraade} | {navn}",
+    "forsideBeskrivelse": "Ejendomsservice i {omraade} med fokus på udearealer og trappevask: græsslåning, hækklipning, fejning, miljøvenlig ukrudtsbekæmpelse og snerydning. Til boligforeninger, ejerforeninger, andelsforeninger, udlejere og ejendomsadministratorer.",
+    "ejendomsserviceTitel": "Ejendomsservice i {omraade} | udearealer og trappevask",
+    "ejendomsserviceBeskrivelse": "Ejendomsservice i {omraade} med hovedfokus på udearealer og trappevask: græsslåning, hækklipning, fejning, miljøvenlig ukrudtsbekæmpelse med ukrudtskoger, snerydning og glatførebekæmpelse.",
+    "aftalerTitel": "Faste aftaler om udearealer og trappevask | {omraade}",
+    "aftalerBeskrivelse": "Fast aftale om pasning af udearealer og trappevask: besigtigelse, skræddersyet aftale, fast kontaktperson og løbende rapportering.",
     "tomrerTitel": "Tømrerarbejde i {omraade} | reparation, døre, vinduer og gulve",
     "tomrerBeskrivelse": "Tømrerarbejde som en del af ejendomsservicen: reparationer, døre og vinduer, gulve og renovering i {omraade}.",
     "omTitel": "Om os | {navn} i {omraade}",
     "privatlivTitel": "Privatlivspolitik | {navn}",
     "privatlivBeskrivelse": "Sådan behandler {navn} personoplysninger fra kontaktformularen.",
-    "omBeskrivelse": "Lokal ejendomsservice og tømrerarbejde i {omraade}. Én fast kontakt til både drift og håndværk.",
+    "omBeskrivelse": "Lokal ejendomsservice i {omraade} med fokus på udearealer og trappevask. Én fast kontakt til både drift og håndværk.",
     "kontaktTitel": "Kontakt | tilbud på fast ejendomsservice i {omraade}",
-    "kontaktBeskrivelse": "Skriv efter et uforpligtende tilbud på en fast aftale om ejendomsservice i {omraade}.",
-    "maskinTitel": "Maskinudlejning i {omraade} | {navn}",
-    "maskinBeskrivelse": "Forespørg leje af maskiner hos {navn}. Ingen onlinebetaling. Vi bekræfter selv, om maskinen er ledig."
+    "kontaktBeskrivelse": "Skriv efter et uforpligtende tilbud på en fast aftale om udearealer og trappevask i {omraade}.",
+    "maskinTitel": "Maskinudlejning i {omraade} | minigraver og ukrudtskoger",
+    "maskinBeskrivelse": "Forespørg leje af minigraver og Purewash xWeed ukrudtskoger hos {navn}. Ukrudtskogeren bekæmper ukrudt uden sprøjtemidler. Ingen onlinebetaling. Vi bekræfter selv, om maskinen er ledig."
   },
 
   "forside": {
     "heroMaerke": "Ejendomsservice i {omraade}",
-    "heroTitel": "{slogan}",
-    "heroTekst": "Til boligforeninger, ejerforeninger, andelsforeninger, udlejere og ejendomsadministratorer. I får én fast kontakt — og tømrerarbejde, når der er brug for det.",
+    "heroTitel": "Udearealer og trappevask, der bliver passet",
+    "heroTekst": "Vi passer fælles udearealer og trapper for boligforeninger, ejerforeninger, andelsforeninger, udlejere og ejendomsadministratorer. Græsslåning, hækklipning, fejning, miljøvenlig ukrudtsbekæmpelse med ukrudtskoger og snerydning — med én fast kontakt.",
     "heroKnap": "Få et uforpligtende tilbud på en fast aftale",
     "heroKnapSekundaer": "Se ydelserne",
-    "heroBillede": "/billeder/forside-ejendom.jpg",
-    "heroBilledtekst": "Boligblok — neutralt pladsholderbillede",
+    "heroBillede": "/billeder/udeareal.jpg",
+    "heroBilledtekst": "Græsplæne ved ejendom — neutralt pladsholderbillede",
 
     "maalgruppeOverskrift": "Ejendomsservice til dem, der har ansvaret",
     "maalgruppeTekst": "En fast aftale kan sættes sammen efter, hvem der står for ejendommen.",
     "maalgrupper": [
       {
         "titel": "Boligforeninger og andelsforeninger",
-        "tekst": "Bestyrelsen får én fast kontakt til den løbende drift, så fælles opgaver ikke afhænger af, hvem der lige har tid."
+        "tekst": "Bestyrelsen får én fast kontakt til udearealer og trappevask, så de fælles opgaver ikke afhænger af, hvem der lige har tid."
       },
       {
         "titel": "Ejerforeninger",
-        "tekst": "Praktisk hjælp til fællesarealer, småreparationer og de opgaver, der ellers bliver skubbet fra møde til møde."
+        "tekst": "Pasning af udearealer og trapper, så de fælles arealer bliver holdt — også når opgaverne ellers bliver skubbet fra møde til møde."
       },
       {
         "titel": "Private udlejere",
-        "tekst": "Hjælp til at holde lejemål og ejendom i orden, også når en bolig skal klargøres til næste lejer."
+        "tekst": "Hjælp til at holde udearealer, adgangsveje og opgange i orden omkring udlejningsejendommen."
       },
       {
         "titel": "Erhvervsejendomme",
-        "tekst": "Løbende service og reparationer, så driften af ejendommen har en fast kontakt — også over for en administrator."
+        "tekst": "Løbende pasning af udearealer og fælles adgangsveje, så ejendommen har en fast kontakt — også over for en administrator."
       }
     ],
 
-    "ydelserOverskrift": "Ejendomsservice i hverdagen",
-    "ydelserTekst": "Den løbende drift skal være til at regne med. Vi samler de praktiske opgaver, så ejendommen bliver passet af den samme kontakt.",
+    "ydelserOverskrift": "Udearealer og trappevask først",
+    "ydelserTekst": "Hovedopgaven er at passe de fælles udearealer og trapperne. Tilsyn, småreparationer og affald kan komme med, når ejendommen har brug for det.",
     "ydelserLink": "Se alle ydelser inden for ejendomsservice",
+    "ovrigeYdelserOverskrift": "Øvrige ydelser",
 
-    "aftaleOverskrift": "En fast aftale, der passer til ejendommen",
-    "aftaleTekst": "Vi starter med at se ejendommen an. Derefter aftaler vi, hvad der skal klares, hvor ofte, og hvem I ringer til.",
+    "aftaleOverskrift": "En fast aftale om udearealer og trappevask",
+    "aftaleTekst": "Vi starter med at se udearealer og opgange an. Derefter aftaler vi græsslåning, hækklipning, fejning, ukrudt, snerydning og trappevask — hvor ofte, og hvem I ringer til.",
     "aftaleLink": "Sådan fungerer en fast aftale",
 
     "tomrerOverskrift": "Tømrerarbejde, når ejendommen har brug for det",
@@ -71,20 +72,20 @@
     "hvorforOverskrift": "Hvorfor vælge os",
     "hvorfor": [
       {
-        "titel": "Lokal",
-        "tekst": "Vi arbejder i {omraade} og kender de praktiske opgaver, der følger med at passe en ejendom."
+        "titel": "Udearealer året rundt",
+        "tekst": "Græs, hæk, fejning, ukrudt og vinterføre kan samles hos den samme kontakt."
+      },
+      {
+        "titel": "Trappevask",
+        "tekst": "Opgangen bliver vasket, så fællesarealerne fremstår pæne i hverdagen."
       },
       {
         "titel": "Én fast kontakt",
-        "tekst": "I har én person at gå til — både når det gælder den løbende service og når noget skal repareres."
+        "tekst": "I har én person at gå til — både når det gælder den løbende pasning og når noget skal følges op."
       },
       {
-        "titel": "Fleksibel",
-        "tekst": "Aftalen bliver sat sammen efter ejendommen. Ikke efter en fast pakke, der ikke passer."
-      },
-      {
-        "titel": "Service og håndværk",
-        "tekst": "Ejendomsservice er det primære. Tømrerarbejdet betyder, at reparationer kan klares samme sted."
+        "titel": "Miljøvenligt ukrudt",
+        "tekst": "Ukrudt kan bekæmpes med ukrudtskoger, uden sprøjtemidler eller kemi."
       }
     ],
 
@@ -95,8 +96,9 @@
 
   "ejendomsservice": {
     "maerke": "Ejendomsservice {omraade}",
-    "titel": "Ejendomsservice til den daglige drift",
-    "intro": "Vi hjælper med de opgaver, der holder ejendommen i orden. Fokus er en fast aftale, så I ved, hvem der kommer, og hvad der bliver gjort.",
+    "titel": "Udearealer og trappevask til den daglige drift",
+    "intro": "Hovedfokus er pasning af udearealer og trappevask. Græsslåning, hækklipning, fejning, miljøvenlig ukrudtsbekæmpelse og snerydning kan samles i en fast aftale, så I ved, hvem der kommer, og hvad der bliver gjort.",
+
     "bekraeftNote": "",
     "afslutOverskrift": "Skal vi se på jeres ejendom?",
     "afslutTekst": "En fast aftale starter med en uforpligtende snak og en besigtigelse.",
@@ -105,18 +107,33 @@
 
   "aftaler": {
     "maerke": "Faste aftaler",
-    "titel": "Sådan fungerer en fast serviceaftale",
-    "intro": "Målet er en aftale, I kan regne med. I får en fast kontakt, og opgaverne bliver aftalt ud fra ejendommens behov.",
+    "titel": "Sådan fungerer en fast aftale om udearealer og trappevask",
+    "intro": "Målet er en aftale, I kan regne med. I får en fast kontakt til udearealer og trapper, og opgaverne bliver aftalt ud fra ejendommens behov.",
+    "hovedfokusOverskrift": "Det aftalen typisk dækker",
+    "hovedfokus": [
+      {
+        "titel": "Udearealer",
+        "tekst": "Græsslåning, hækklipning, fejning og miljøvenlig ukrudtsbekæmpelse med ukrudtskoger, uden sprøjtemidler eller kemi."
+      },
+      {
+        "titel": "Trappevask",
+        "tekst": "Vask af trapper og fællesarealer, så opgangen fremstår pæn og indbydende."
+      },
+      {
+        "titel": "Snerydning og glatføre",
+        "tekst": "Rydning og saltning, når vejret kræver det, så adgangsveje og fællesarealer kan bruges sikkert."
+      }
+    ],
     "trin": [
       {
         "nummer": "1",
         "titel": "Besigtigelse",
-        "tekst": "Vi ser ejendommen og hører, hvad der fylder i hverdagen: fællesarealer, udearealer, småskader og det, der ellers skal passes."
+        "tekst": "Vi ser udearealer og opgange og hører, hvad der fylder i hverdagen: græs, hæk, fejning, ukrudt, trapper og vinterføre."
       },
       {
         "nummer": "2",
         "titel": "Skræddersyet aftale",
-        "tekst": "I får et forslag til, hvad der skal klares, og hvor ofte. Aftalen bliver skrevet efter ejendommen — ikke efter en standardpakke."
+        "tekst": "I får et forslag til, hvad der skal klares på udearealer og trapper, og hvor ofte. Aftalen bliver skrevet efter ejendommen — ikke efter en standardpakke."
       },
       {
         "nummer": "3",
@@ -131,9 +148,10 @@
     ],
     "fordeleOverskrift": "Det får I ud af en fast aftale",
     "fordele": [
-      "Ejendommen bliver passet løbende, ikke kun når noget går i stykker.",
+      "Udearealer og trapper bliver passet løbende, ikke kun når noget bliver akut.",
+      "Græsslåning, hækklipning, fejning, ukrudt og snerydning kan samles i samme aftale.",
       "I ved, hvem I skal kontakte.",
-      "Småreparationer og tømreropgaver kan klares af den samme virksomhed.",
+      "Tilsyn, småreparationer og affald kan komme med, hvis ejendommen har brug for det.",
       "Omfanget kan tilpasses, hvis ejendommens behov ændrer sig."
     ],
     "afslutOverskrift": "Få et uforpligtende tilbud",
@@ -156,12 +174,12 @@
 
   "om": {
     "maerke": "Om os",
-    "titel": "Lokal hjælp til ejendommens drift",
-    "intro": "{navn} drives af {ejer}. Virksomheden arbejder med ejendomsservice i {omraade}, og tømrerarbejde er en naturlig del af det.",
+    "titel": "Lokal hjælp til udearealer og trappevask",
+    "intro": "{navn} drives af {ejer}. Virksomheden arbejder med ejendomsservice i {omraade}, med hovedfokus på udearealer og trappevask. Tømrerarbejde er en naturlig del af det.",
     "afsnit": [
       {
         "titel": "Fokus på faste kunder",
-        "tekst": "Vi vil gerne være den faste hjælp for foreninger, udlejere og administratorer, der har brug for, at ejendommen bliver passet — ikke kun repareret, når noget er gået galt."
+        "tekst": "Vi vil gerne være den faste hjælp for foreninger, udlejere og administratorer, der har brug for, at udearealer og trapper bliver passet løbende."
       },
       {
         "titel": "Én kontakt",

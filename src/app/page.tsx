@@ -13,7 +13,9 @@ export function generateMetadata(): Metadata {
 
 export default function Forside() {
   const t = hentTekster().forside;
-  const ydelser = hentYdelser().ejendomsservice.slice(0, 6);
+  const ydelser = hentYdelser().ejendomsservice;
+  const fremhaevede = ydelser.filter((ydelse) => ydelse.fremhaevet);
+  const ovrige = ydelser.filter((ydelse) => !ydelse.fremhaevet);
   const cases = hentCases();
   const maskiner = hentMaskiner();
 
@@ -56,8 +58,20 @@ export default function Forside() {
         <div className="sektion">
           <h2>{t.ydelserOverskrift}</h2>
           <p className="lead">{t.ydelserTekst}</p>
+          <div className="ydelser-fremhaevet">
+            {fremhaevede.map((ydelse) => (
+              <article className="kort kort-fremhaevet" key={ydelse.id}>
+                {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
+                <div className="kort-tekst">
+                  <h3>{ydelse.titel}</h3>
+                  <p>{ydelse.tekst}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+          <h3 className="ovrige-overskrift">{t.ovrigeYdelserOverskrift}</h3>
           <div className="gitter">
-            {ydelser.map((ydelse) => (
+            {ovrige.map((ydelse) => (
               <article className="kort" key={ydelse.id}>
                 {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
                 <div className="kort-tekst">

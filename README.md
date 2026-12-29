@@ -55,10 +55,11 @@ Sektionerne er skjult, indtil der er rigtigt indhold. Tilføj kun rigtige opgave
 
 - Ret `titel` og `tekst` for at ændre en ydelse.
 - Sæt `visPaaSiden` til `false` for at skjule en ydelse uden at slette den.
+- Sæt `fremhaevet` til `true` for at vise en ydelse øverst og større.
 - Slet hele blokken fra `{` til `}` for at fjerne en ydelse. Der skal stå komma mellem blokkene, men ikke efter den sidste.
 - Kopiér en blok for at tilføje en ny ydelse. Giv den et nyt `id`.
 
-**Skal bekræftes:** Ydelserne er forslag. Især `Trappevask og fællesarealer` er kun et forslag. Fjern eller skjul de ydelser, I ikke tilbyder, før siden bruges over for kunder.
+Hovedfokus er udearealer og trappevask. Trappevask er bekræftet. Øvrige ydelser som tilsyn, småreparationer og affald står som sekundære.
 
 Tømrerydelserne står nederst i samme fil under `tomrerarbejde`.
 
@@ -82,7 +83,7 @@ Brug gerne liggende billeder. Hold filerne små, så siden loader hurtigt på mo
 Her står maskinerne, priserne, depositum og lejebetingelserne.
 
 - Ret pris og depositum, når tallene er kendt. Opfind dem ikke. Lad pladsholderne stå indtil da.
-- Hver pris har et beløb og en enhed: `time`, `dag` eller `weekend`. Minigraveren står til `95 kr.` pr. time inkl. moms, og ukrudtsbrænderen står til `1.000 kr.` pr. dag inkl. moms. Skriv `"moms": "inkl. moms"` på prisen, så den vises som fx `1.000 kr./dag inkl. moms`.
+- Hver pris har et beløb og en enhed: `time`, `dag` eller `weekend`. Minigraveren står til `95 kr.` pr. time inkl. moms, og ukrudtskogeren står til `1.000 kr.` pr. dag inkl. moms. Skriv `"moms": "inkl. moms"` på prisen, så den vises som fx `1.000 kr./dag inkl. moms`.
 - Hvis moms ikke er afklaret, så lad `momsNote` stå som pladsholder. Sæt `momsNote` til `""`, når moms er skrevet på prisen.
 - Minigraverens minimumsleje står som `Minimum 1 dag (8 timer) = 760 kr.` og `minimumTimer` er `8`. Formularen accepterer ikke færre end 8 timer for den maskine.
 - For andre maskiner kan `minimumsleje` være en pladsholder. Sæt `minimumTimer` til `0`, hvis der ikke er et minimum.
@@ -90,7 +91,7 @@ Her står maskinerne, priserne, depositum og lejebetingelserne.
 - Kopiér en maskinblok for at tilføje en ny. Giv den et nyt `id`.
 - Skift billede ved at lægge filen i `public/billeder` og rette `billede`.
 
-**Skal bekræftes:** Modelnavnet på ukrudtsbrænderen. På siden står `Ukrudtsbrænder (xWeed)`, indtil navnet er bekræftet.
+Ukrudtskogeren hedder `Purewash xWeed`. Prisen er `1.000 kr.` pr. dag inkl. moms.
 
 **Skal udfyldes:** Lejebetingelserne er en pladsholder. Erstat teksten i `betingelserTekst`, før udlejningen bruges over for kunder.
 

@@ -56,6 +56,7 @@ export type Ydelse = {
   tekst: string;
   billede?: string;
   billedtekst?: string;
+  fremhaevet?: boolean;
   visPaaSiden: boolean;
 };
 
@@ -80,6 +81,7 @@ export type Tekster = {
     ydelserOverskrift: string;
     ydelserTekst: string;
     ydelserLink: string;
+    ovrigeYdelserOverskrift: string;
     aftaleOverskrift: string;
     aftaleTekst: string;
     aftaleLink: string;
@@ -107,6 +109,8 @@ export type Tekster = {
     maerke: string;
     titel: string;
     intro: string;
+    hovedfokusOverskrift: string;
+    hovedfokus: { titel: string; tekst: string }[];
     trin: { nummer: string; titel: string; tekst: string }[];
     fordeleOverskrift: string;
     fordele: string[];

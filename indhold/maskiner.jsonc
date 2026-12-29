@@ -17,15 +17,13 @@
   // Opfind ikke priser eller specifikationer. Lad pladsholderne i [firkantede parenteser]
   // stå, indtil de rigtige tal er kendt.
   //
-  // SKAL BEKRÆFTES: Modelnavnet på ukrudtsbrænderen. Ejeren kalder den
-  // "Purrets xweed ukrudtskoger". På siden står "Ukrudtsbrænder (xWeed)",
-  // indtil det rigtige navn er bekræftet. Ret "navn", når det er afklaret.
+  // Ukrudtskogeren hedder "Purewash xWeed". Brug ordet ukrudtskoger, ikke brænder.
   // =============================================================================
 
   "side": {
     "maerke": "Maskinudlejning",
     "titel": "Lej en maskine",
-    "intro": "Vi udlejer egne maskiner. Send en forespørgsel med de datoer, du ønsker. Der er ingen onlinebetaling og ingen automatisk booking. Vi bekræfter selv, om maskinen er ledig.",
+    "intro": "Vi udlejer egne maskiner, blandt andet minigraver og Purewash xWeed ukrudtskoger. Send en forespørgsel med de datoer, du ønsker. Der er ingen onlinebetaling og ingen automatisk booking. Vi bekræfter selv, om maskinen er ledig.",
     "prisLabel": "Pris",
     "enhedTime": "time",
     "enhedDag": "dag",
@@ -90,13 +88,11 @@
       "visPaaSiden": true
     },
     {
-      // SKAL BEKRÆFTES: modelnavnet. Ejeren kalder maskinen "Purrets xweed ukrudtskoger".
       "id": "ukrudtsbraender",
-      "navn": "Ukrudtsbrænder (xWeed)",
-      "modelSkalBekraeftes": true,
-      "beskrivelse": "Ukrudtsbrænder til bekæmpelse af ukrudt. Skriv i forespørgslen, hvor og hvornår den skal bruges.",
+      "navn": "Purewash xWeed ukrudtskoger",
+      "beskrivelse": "Purewash xWeed er en ukrudtskoger. Den bekæmper ukrudt på en grønnere og sundere måde uden sprøjtemidler eller kemi, og den holder ukrudtet nede i længere tid end fx mekanisk ukrudtsbekæmpelse. Skriv i forespørgslen, hvor og hvornår den skal bruges.",
       "billede": "/billeder/maskine-pladsholder.svg",
-      "billedtekst": "Pladsholder til billede af ukrudtsbrænderen",
+      "billedtekst": "Pladsholder til billede af ukrudtskogeren",
       "noegledata": [
         { "label": "Nøgledata", "vaerdi": "[Nøgledata]" }
       ],

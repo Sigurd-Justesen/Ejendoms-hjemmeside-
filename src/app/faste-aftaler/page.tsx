@@ -24,6 +24,18 @@ export default function AftalerSide() {
       </section>
 
       <section className="sektion">
+        <h2>{t.hovedfokusOverskrift}</h2>
+        <div className="hovedfokus">
+          {t.hovedfokus.map((punkt) => (
+            <article key={punkt.titel}>
+              <h3>{punkt.titel}</h3>
+              <p>{punkt.tekst}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="sektion">
         <div className="trin">
           {t.trin.map((trin) => (
             <article key={trin.nummer}>
