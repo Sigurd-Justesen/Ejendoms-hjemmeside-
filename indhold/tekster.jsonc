@@ -1,0 +1,264 @@
+{
+  // =============================================================================
+  // ALLE TEKSTER PÅ SIDERNE
+  // Ret teksten mellem anførselstegnene. {omraade} bliver automatisk erstattet
+  // med området fra firma.jsonc, fx "Aarhus og omegn".
+  // =============================================================================
+
+  "seo": {
+    "forsideTitel": "Ejendomsservice {omraade} | {navn}",
+    "forsideBeskrivelse": "{slogan} i {omraade} til boligforeninger, ejerforeninger, andelsforeninger, udlejere og ejendomsadministratorer. Få et uforpligtende tilbud på en fast aftale.",
+    "ejendomsserviceTitel": "Ejendomsservice i {omraade} | tilsyn, vedligehold og drift",
+    "ejendomsserviceBeskrivelse": "Ejendomsservice i {omraade}: løbende tilsyn, småreparationer, udearealer, snerydning og praktisk hjælp til ejendommens drift.",
+    "aftalerTitel": "Faste serviceaftaler | ejendomsservice {omraade}",
+    "aftalerBeskrivelse": "Sådan fungerer en fast aftale om ejendomsservice: besigtigelse, skræddersyet aftale, fast kontaktperson og løbende rapportering.",
+    "tomrerTitel": "Tømrerarbejde i {omraade} | reparation, døre, vinduer og gulve",
+    "tomrerBeskrivelse": "Tømrerarbejde som en del af ejendomsservicen: reparationer, døre og vinduer, gulve og renovering i {omraade}.",
+    "omTitel": "Om os | {navn} i {omraade}",
+    "privatlivTitel": "Privatlivspolitik | {navn}",
+    "privatlivBeskrivelse": "Sådan behandler {navn} personoplysninger fra kontaktformularen.",
+    "omBeskrivelse": "Lokal ejendomsservice og tømrerarbejde i {omraade}. Én fast kontakt til både drift og håndværk.",
+    "kontaktTitel": "Kontakt | tilbud på fast ejendomsservice i {omraade}",
+    "kontaktBeskrivelse": "Skriv efter et uforpligtende tilbud på en fast aftale om ejendomsservice i {omraade}.",
+    "maskinTitel": "Maskinudlejning i {omraade} | {navn}",
+    "maskinBeskrivelse": "Forespørg leje af maskiner hos {navn}. Ingen onlinebetaling. Vi bekræfter selv, om maskinen er ledig."
+  },
+
+  "forside": {
+    "heroMaerke": "Ejendomsservice i {omraade}",
+    "heroTitel": "{slogan}",
+    "heroTekst": "Til boligforeninger, ejerforeninger, andelsforeninger, udlejere og ejendomsadministratorer. I får én fast kontakt — og tømrerarbejde, når der er brug for det.",
+    "heroKnap": "Få et uforpligtende tilbud på en fast aftale",
+    "heroKnapSekundaer": "Se ydelserne",
+    "heroBillede": "/billeder/forside-ejendom.jpg",
+    "heroBilledtekst": "Boligblok — neutralt pladsholderbillede",
+
+    "maalgruppeOverskrift": "Ejendomsservice til dem, der har ansvaret",
+    "maalgruppeTekst": "En fast aftale kan sættes sammen efter, hvem der står for ejendommen.",
+    "maalgrupper": [
+      {
+        "titel": "Boligforeninger og andelsforeninger",
+        "tekst": "Bestyrelsen får én fast kontakt til den løbende drift, så fælles opgaver ikke afhænger af, hvem der lige har tid."
+      },
+      {
+        "titel": "Ejerforeninger",
+        "tekst": "Praktisk hjælp til fællesarealer, småreparationer og de opgaver, der ellers bliver skubbet fra møde til møde."
+      },
+      {
+        "titel": "Private udlejere",
+        "tekst": "Hjælp til at holde lejemål og ejendom i orden, også når en bolig skal klargøres til næste lejer."
+      },
+      {
+        "titel": "Erhvervsejendomme",
+        "tekst": "Løbende service og reparationer, så driften af ejendommen har en fast kontakt — også over for en administrator."
+      }
+    ],
+
+    "ydelserOverskrift": "Ejendomsservice i hverdagen",
+    "ydelserTekst": "Den løbende drift skal være til at regne med. Vi samler de praktiske opgaver, så ejendommen bliver passet af den samme kontakt.",
+    "ydelserLink": "Se alle ydelser inden for ejendomsservice",
+
+    "aftaleOverskrift": "En fast aftale, der passer til ejendommen",
+    "aftaleTekst": "Vi starter med at se ejendommen an. Derefter aftaler vi, hvad der skal klares, hvor ofte, og hvem I ringer til.",
+    "aftaleLink": "Sådan fungerer en fast aftale",
+
+    "tomrerOverskrift": "Tømrerarbejde, når ejendommen har brug for det",
+    "tomrerTekst": "Reparationer og tømreropgaver kan klares af den samme virksomhed. I slipper for at finde en ny håndværker, hver gang noget skal udbedres.",
+    "tomrerLink": "Læs om tømrerarbejde",
+    "tomrerBillede": "/billeder/vaerktoj.jpg",
+    "tomrerBilledtekst": "Værktøj — neutralt pladsholderbillede",
+
+    "hvorforOverskrift": "Hvorfor vælge os",
+    "hvorfor": [
+      {
+        "titel": "Lokal",
+        "tekst": "Vi arbejder i {omraade} og kender de praktiske opgaver, der følger med at passe en ejendom."
+      },
+      {
+        "titel": "Én fast kontakt",
+        "tekst": "I har én person at gå til — både når det gælder den løbende service og når noget skal repareres."
+      },
+      {
+        "titel": "Fleksibel",
+        "tekst": "Aftalen bliver sat sammen efter ejendommen. Ikke efter en fast pakke, der ikke passer."
+      },
+      {
+        "titel": "Service og håndværk",
+        "tekst": "Ejendomsservice er det primære. Tømrerarbejdet betyder, at reparationer kan klares samme sted."
+      }
+    ],
+
+    "afslutOverskrift": "Vil I have en fast aftale om ejendomsservice?",
+    "afslutTekst": "Fortæl kort om ejendommen. Så vender vi tilbage med næste skridt — uden binding.",
+    "afslutKnap": "Få et uforpligtende tilbud på en fast aftale"
+  },
+
+  "ejendomsservice": {
+    "maerke": "Ejendomsservice {omraade}",
+    "titel": "Ejendomsservice til den daglige drift",
+    "intro": "Vi hjælper med de opgaver, der holder ejendommen i orden. Fokus er en fast aftale, så I ved, hvem der kommer, og hvad der bliver gjort.",
+    "bekraeftNote": "",
+    "afslutOverskrift": "Skal vi se på jeres ejendom?",
+    "afslutTekst": "En fast aftale starter med en uforpligtende snak og en besigtigelse.",
+    "afslutKnap": "Få et uforpligtende tilbud på en fast aftale"
+  },
+
+  "aftaler": {
+    "maerke": "Faste aftaler",
+    "titel": "Sådan fungerer en fast serviceaftale",
+    "intro": "Målet er en aftale, I kan regne med. I får en fast kontakt, og opgaverne bliver aftalt ud fra ejendommens behov.",
+    "trin": [
+      {
+        "nummer": "1",
+        "titel": "Besigtigelse",
+        "tekst": "Vi ser ejendommen og hører, hvad der fylder i hverdagen: fællesarealer, udearealer, småskader og det, der ellers skal passes."
+      },
+      {
+        "nummer": "2",
+        "titel": "Skræddersyet aftale",
+        "tekst": "I får et forslag til, hvad der skal klares, og hvor ofte. Aftalen bliver skrevet efter ejendommen — ikke efter en standardpakke."
+      },
+      {
+        "nummer": "3",
+        "titel": "Fast kontaktperson",
+        "tekst": "I har én kontakt. Det gør det enkelt at melde en opgave ind og at følge op, når noget er udført."
+      },
+      {
+        "nummer": "4",
+        "titel": "Løbende rapportering",
+        "tekst": "I får besked om det, der er lavet, og om ting vi har lagt mærke til undervejs. Så bestyrelse eller administrator kan følge med."
+      }
+    ],
+    "fordeleOverskrift": "Det får I ud af en fast aftale",
+    "fordele": [
+      "Ejendommen bliver passet løbende, ikke kun når noget går i stykker.",
+      "I ved, hvem I skal kontakte.",
+      "Småreparationer og tømreropgaver kan klares af den samme virksomhed.",
+      "Omfanget kan tilpasses, hvis ejendommens behov ændrer sig."
+    ],
+    "afslutOverskrift": "Få et uforpligtende tilbud",
+    "afslutTekst": "Skriv, hvilken ejendom det drejer sig om. Så aftaler vi en besigtigelse.",
+    "afslutKnap": "Få et uforpligtende tilbud på en fast aftale"
+  },
+
+  "tomrer": {
+    "maerke": "Tømrerarbejde",
+    "titel": "Tømrerarbejde som en del af aftalen",
+    "intro": "Ejendomsservice er det, vi gerne vil være jeres faste valg til. Tømrerarbejdet er der, når en reparation eller en renovering skal klares ordentligt.",
+    "pointeOverskrift": "Én fast kontakt til service og håndværk",
+    "pointeTekst": "Når døren binder, gulvet skal rettes, eller en reparation ikke kan vente, behøver I ikke starte forfra med at finde en håndværker. Opgaven kan gå til den samme kontakt, som allerede kender ejendommen.",
+    "billede": "/billeder/tomrer.jpg",
+    "billedtekst": "Værktøj på byggeplads — neutralt pladsholderbillede",
+    "afslutOverskrift": "Har I en opgave, eller vil I høre om en fast aftale?",
+    "afslutTekst": "Skriv kort, hvad det drejer sig om. Vi vender tilbage.",
+    "afslutKnap": "Kontakt os"
+  },
+
+  "om": {
+    "maerke": "Om os",
+    "titel": "Lokal hjælp til ejendommens drift",
+    "intro": "{navn} drives af {ejer}. Virksomheden arbejder med ejendomsservice i {omraade}, og tømrerarbejde er en naturlig del af det.",
+    "afsnit": [
+      {
+        "titel": "Fokus på faste kunder",
+        "tekst": "Vi vil gerne være den faste hjælp for foreninger, udlejere og administratorer, der har brug for, at ejendommen bliver passet — ikke kun repareret, når noget er gået galt."
+      },
+      {
+        "titel": "Én kontakt",
+        "tekst": "Det skal være enkelt at være kunde. I skal vide, hvem I skriver til, og hvad der er aftalt."
+      },
+      {
+        "titel": "Håndværket bag",
+        "tekst": "Når der er brug for tømrerarbejde, kan det klares i samme regi. Det giver sammenhæng mellem den daglige service og de reparationer, der dukker op."
+      }
+    ],
+    "billede": "/billeder/altaner.jpg",
+    "billedtekst": "Altaner på boligejendom — neutralt pladsholderbillede",
+    "afslutOverskrift": "Lad os tale om jeres ejendom",
+    "afslutKnap": "Få et uforpligtende tilbud på en fast aftale"
+  },
+
+  "kontakt": {
+    "maerke": "Kontakt",
+    "titel": "Få et uforpligtende tilbud på en fast aftale",
+    "intro": "Skriv kort om ejendommen. Vi vender tilbage, når vi har læst henvendelsen.",
+    "felter": {
+      "navn": "Navn",
+      "firma": "Firma eller forening",
+      "telefon": "Telefon",
+      "email": "E-mail",
+      "ejendom": "Ejendommens adresse eller type",
+      "besked": "Besked",
+      "send": "Send henvendelse",
+      "sender": "Sender…"
+    },
+    "paakraevet": "Skal udfyldes",
+    "privatliv": "Oplysningerne gemmes, så vi kan svare på henvendelsen. De bliver ikke vist offentligt på siden.",
+    "samtykke": "Jeg har læst privatlivspolitikken og giver samtykke til, at mine oplysninger gemmes, så henvendelsen kan blive besvaret.",
+    "samtykkeLink": "Læs privatlivspolitikken",
+    "samtykkeMangler": "Sæt kryds i samtykke, før henvendelsen kan sendes.",
+    "takTitel": "Tak for henvendelsen",
+    "takTekst": "Vi har gemt jeres besked og vender tilbage.",
+    "fejlTekst": "Henvendelsen kunne ikke sendes. Prøv igen om lidt.",
+    "kontaktOverskrift": "Kontaktoplysninger",
+    "telefonLabel": "Telefon",
+    "emailLabel": "E-mail",
+    "cvrLabel": "CVR",
+    "adresseLabel": "Adresse",
+    "omraadeLabel": "Område"
+  },
+
+  "henvendelser": {
+    "titel": "Henvendelser",
+    "intro": "Her kan ejeren se beskeder fra kontaktformularen og forespørgsler om maskinleje.",
+    "kontaktOverskrift": "Kontakt",
+    "lejeOverskrift": "Maskinleje",
+    "lejeTom": "Der er ingen forespørgsler om maskinleje endnu.",
+    "kodeLabel": "Adgangskode",
+    "kodeKnap": "Vis henvendelser",
+    "tom": "Der er ingen henvendelser endnu.",
+    "ikkeSatOp": "Adgangen til henvendelser er ikke sat op endnu.",
+    "forkertKode": "Koden passer ikke.",
+    "logUd": "Luk"
+  },
+
+  "privatliv": {
+    "maerke": "Privatliv",
+    "titel": "Privatlivspolitik",
+    "intro": "Her kan du læse, hvordan {navn} behandler personoplysninger, når du bruger kontaktformularen eller forespørger leje af en maskine.",
+    "afsnit": [
+      {
+        "titel": "Dataansvarlig",
+        "tekst": "{navn} er dataansvarlig for de oplysninger, der sendes via kontaktformularen og formularen til maskinleje. Ejer: {ejer}. Adresse: {adresse}. CVR: {cvr}. E-mail: {email}. Telefon: {telefon}."
+      },
+      {
+        "titel": "Hvilke oplysninger vi behandler",
+        "tekst": "Når du sender kontaktformularen, gemmer vi navn, firma eller forening, telefon, e-mail, ejendommens adresse eller type og din besked. Når du forespørger maskinleje, gemmer vi maskine, ønskede datoer, om du vil afhente eller have leveret, navn, telefon, e-mail og besked. Vi gemmer også, at du har givet samtykke, og hvornår det skete."
+      },
+      {
+        "titel": "Formål og retsgrundlag",
+        "tekst": "Oplysningerne bruges kun til at læse og besvare din henvendelse og til at følge op på en eventuel aftale. Retsgrundlaget er dit samtykke, som du giver ved at sætte kryds i formularen. Du kan trække samtykket tilbage ved at kontakte os."
+      },
+      {
+        "titel": "Opbevaring",
+        "tekst": "Vi gemmer henvendelsen, så længe det er nødvendigt for at besvare den og følge op. Når sagen er afsluttet, sletter vi oplysningerne, medmindre der er indgået en aftale, eller vi er forpligtet til at gemme dem."
+      },
+      {
+        "titel": "Hvem der har adgang",
+        "tekst": "Henvendelserne kan kun ses af virksomheden. De bliver ikke vist offentligt på siden, og de bliver ikke solgt eller brugt til markedsføring."
+      },
+      {
+        "titel": "Cookies",
+        "tekst": "Den offentlige del af siden bruger ikke tracking-cookies og ikke statistik- eller reklamecookies. Derfor vises der ikke et cookie-banner. Hvis ejeren logger ind for at se henvendelser, sættes én nødvendig cookie, så adgangen kan holde i en begrænset periode. Den cookie bruges ikke til at følge besøgende."
+      },
+      {
+        "titel": "Dine rettigheder",
+        "tekst": "Du kan bede om indsigt i de oplysninger, vi har om dig, og om at få dem rettet eller slettet. Du kan også bede om begrænsning af behandlingen og gøre indsigelse. Skriv til os på den e-mail, der står under dataansvarlig."
+      },
+      {
+        "titel": "Klage",
+        "tekst": "Du kan klage til Datatilsynet, hvis du mener, at dine oplysninger bliver behandlet i strid med reglerne. Se datatilsynet.dk."
+      }
+    ]
+  }
+}

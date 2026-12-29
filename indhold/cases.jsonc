@@ -1,0 +1,41 @@
+{
+  // =============================================================================
+  // CASES, FØR/EFTER-BILLEDER OG ANMELDELSER
+  //
+  // Sektionerne er skjult, så længe listerne er tomme, eller vis-felterne er false.
+  // Tilføj kun rigtige opgaver og rigtige anmeldelser. Opfind ikke citater eller kunder.
+  //
+  // Når I har en rigtig case:
+  // 1. Læg billederne i public/billeder
+  // 2. Kopiér eksemplet herunder ind i "cases" og ret teksten
+  // 3. Sæt "visCases" til true
+  //
+  // Eksempel på en case (fjern // foran linjerne, når den skal bruges):
+  // {
+  //   "titel": "Kort titel på opgaven",
+  //   "tekst": "Hvad der blev lavet.",
+  //   "foerBillede": "/billeder/foer.jpg",
+  //   "foerTekst": "Før",
+  //   "efterBillede": "/billeder/efter.jpg",
+  //   "efterTekst": "Efter"
+  // }
+  //
+  // Når I har en rigtig anmeldelse, med kundens tilladelse:
+  // 1. Kopiér eksemplet ind i "anmeldelser"
+  // 2. Sæt "visAnmeldelser" til true
+  //
+  // Eksempel på en anmeldelse:
+  // {
+  //   "citat": "Kundens egne ord.",
+  //   "navn": "Navn eller forening",
+  //   "rolle": "Fx bestyrelse"
+  // }
+  // =============================================================================
+
+  "visCases": false,
+  "visAnmeldelser": false,
+  "casesOverskrift": "Opgaver vi har løst",
+  "anmeldelserOverskrift": "Det siger kunderne",
+  "cases": [],
+  "anmeldelser": []
+}

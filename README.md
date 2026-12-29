@@ -1,1 +1,110 @@
-# Ejendoms-hjemmeside-
+# Sådan ændrer du tekst, ydelser, billeder og kontaktinfo
+
+Siden læser næsten alt indhold fra filerne i mappen `indhold`. Du behøver ikke rette i koden for at ændre tekst, ydelser, billeder eller kontaktoplysninger.
+
+Åbn filerne i en almindelig teksteditor. Ret kun teksten mellem anførselstegnene `"..."`. Lad kommaer, krøllede parenteser `{ }` og firkantede parenteser `[ ]` stå. Linjer, der starter med `//`, er kommentarer og vises ikke på siden.
+
+Når du har gemt, skal siden genindlæses. Hvis siden allerede er udgivet, skal den udgives igen, før ændringen kan ses på den offentlige adresse.
+
+## Firmanavn, logo, slogan og kontaktinfo
+
+Åbn `indhold/firma.jsonc`.
+
+Firmanavn, logo-tekst og slogan står kun i den fil. Hvis navnet skifter, fx til `SEJ Ejendomsservice`, retter du:
+
+- `navn` — det fulde firmanavn
+- `kortNavn` — navnet i logoet
+- `logoMaerke` — det korte mærke, fx `SJ` eller `SEJ`
+- `logoUndertekst` — linjen under navnet i logoet
+- `slogan` — hovedsætningen på forsiden
+
+Andre tekster bruger `{navn}`, `{slogan}` og lignende. Lad de krøllede parenteser stå, så det nye navn kommer med automatisk.
+
+I samme fil står også:
+
+- ejer
+- området, fx `Aarhus og omegn`
+- telefon, e-mail, CVR og adresse
+- teksterne i menuen
+
+Kontaktfelterne står lige nu som pladsholdere: `[Telefon]`, `[E-mail]`, `[CVR]` og `[Adresse]`. Erstat dem med de rigtige oplysninger, når I har dem. Opfind dem ikke. De vises i bunden af siden.
+
+Området rettes ét sted, i feltet `omraade`. Det bliver brugt i overskrifter, footer og søgetekster.
+
+Når telefonnummeret er udfyldt, ringer knappen `Ring nu` på mobil til det nummer. Indtil da fører knappen til kontaktsiden.
+
+## Tekster på siderne
+
+Åbn `indhold/tekster.jsonc`.
+
+Filen er delt op efter side: forside, ejendomsservice, faste aftaler, tømrerarbejde, om os og kontakt. Ret den sætning, du vil ændre.
+
+`{omraade}`, `{navn}`, `{slogan}` og `{ejer}` bliver automatisk erstattet med oplysningerne fra `firma.jsonc`. Lad dem stå.
+
+Privatlivspolitikken står også i `tekster.jsonc`, under `privatliv`. Ret teksten der, hvis jeres behandling af henvendelser ændrer sig. Kontaktformularen kræver et kryds i samtykke, før den kan sendes.
+
+## Cases og anmeldelser
+
+Åbn `indhold/cases.jsonc`.
+
+Sektionerne er skjult, indtil der er rigtigt indhold. Tilføj kun rigtige opgaver og anmeldelser, I har fået lov at vise. Sæt `visCases` eller `visAnmeldelser` til `true`, når listen er udfyldt. Filen har eksempler i kommentarerne.
+
+## Ydelser
+
+Åbn `indhold/ydelser.jsonc`.
+
+- Ret `titel` og `tekst` for at ændre en ydelse.
+- Sæt `visPaaSiden` til `false` for at skjule en ydelse uden at slette den.
+- Slet hele blokken fra `{` til `}` for at fjerne en ydelse. Der skal stå komma mellem blokkene, men ikke efter den sidste.
+- Kopiér en blok for at tilføje en ny ydelse. Giv den et nyt `id`.
+
+**Skal bekræftes:** Ydelserne er forslag. Især `Trappevask og fællesarealer` er kun et forslag. Fjern eller skjul de ydelser, I ikke tilbyder, før siden bruges over for kunder.
+
+Tømrerydelserne står nederst i samme fil under `tomrerarbejde`.
+
+## Billeder
+
+Billederne ligger i `public/billeder`. De nuværende billeder er neutrale pladsholdere.
+
+Sådan skifter du et billede:
+
+1. Læg den nye billedfil i `public/billeder`.
+2. Skriv filnavnet i den indholdsfil, hvor billedet bruges, fx `"/billeder/mit-foto.jpg"`.
+
+På forsiden står stien i `indhold/tekster.jsonc` under `heroBillede` og `tomrerBillede`. På ydelserne står stien i `indhold/ydelser.jsonc` under `billede`. Skriv også en kort `billedtekst`.
+
+Brug gerne liggende billeder. Hold filerne små, så siden loader hurtigt på mobil.
+
+## Maskinudlejning
+
+Åbn `indhold/maskiner.jsonc`.
+
+Her står maskinerne, priserne, depositum og lejebetingelserne.
+
+- Ret pris og depositum, når tallene er kendt. Opfind dem ikke. Lad pladsholderne stå indtil da.
+- Hver pris har et beløb og en enhed: `time`, `dag` eller `weekend`. Minigraveren står til `95 kr.` pr. time inkl. moms, og ukrudtsbrænderen står til `1.000 kr.` pr. dag inkl. moms. Skriv `"moms": "inkl. moms"` på prisen, så den vises som fx `1.000 kr./dag inkl. moms`.
+- Hvis moms ikke er afklaret, så lad `momsNote` stå som pladsholder. Sæt `momsNote` til `""`, når moms er skrevet på prisen.
+- Minigraverens minimumsleje står som `Minimum 1 dag (8 timer) = 760 kr.` og `minimumTimer` er `8`. Formularen accepterer ikke færre end 8 timer for den maskine.
+- For andre maskiner kan `minimumsleje` være en pladsholder. Sæt `minimumTimer` til `0`, hvis der ikke er et minimum.
+- Sæt `visPaaSiden` til `false` for at skjule en maskine, eller slet blokken.
+- Kopiér en maskinblok for at tilføje en ny. Giv den et nyt `id`.
+- Skift billede ved at lægge filen i `public/billeder` og rette `billede`.
+
+**Skal bekræftes:** Modelnavnet på ukrudtsbrænderen. På siden står `Ukrudtsbrænder (xWeed)`, indtil navnet er bekræftet.
+
+**Skal udfyldes:** Lejebetingelserne er en pladsholder. Erstat teksten i `betingelserTekst`, før udlejningen bruges over for kunder.
+
+En forespørgsel er ikke en booking. Der er ingen onlinebetaling. Ejeren bekræfter selv.
+
+## Henvendelser fra kontaktformularen
+
+Beskeder fra kontaktformularen og forespørgsler om maskinleje bliver gemt. De vises ikke offentligt.
+
+Ejeren kan se dem på siden `/henvendelser`. Adressen står ikke i den offentlige menu. Åbn den direkte, fx `https://jeres-side.dk/henvendelser`.
+
+- Mens siden kører lokalt til gennemsyn, er koden `lokal-udvikling`.
+- Når siden er udgivet, bruges den adgangskode, der ligger under appens hemmeligheder som `HENVENDELSER_TOKEN`.
+
+## Hvis en side ikke kan vises
+
+Så er der ofte en tastefejl i en af indholdsfilerne: et manglende komma, et anførselstegn der ikke er lukket, eller en parentes der er slettet. Ret filen tilbage, eller sammenlign med den seneste version der virkede.

@@ -1,0 +1,114 @@
+{
+  // =============================================================================
+  // MASKINUDLEJNING
+  //
+  // Maskinerne står kun i denne fil. Sådan retter du:
+  // - Ret navn, beskrivelse, nøgledata, pris og depositum mellem anførselstegnene.
+  // - Hver pris har "beloeb" og "enhed". Enhed skal være "time", "dag" eller "weekend".
+  // - "moms" på en pris kan være fx "inkl. moms". Så vises prisen som "95 kr./time inkl. moms".
+  // - "momsNote" bruges kun, når moms endnu ikke er afklaret. Sæt den til "", når moms står på prisen.
+  // - "minimumsleje" er teksten ved prisen. "minimumTimer" er det mindste antal timer, formularen accepterer.
+  //   Sæt "minimumTimer" til 0, hvis der ikke er et minimum.
+  // - Sæt "visPaaSiden" til false for at skjule en maskine.
+  // - Slet hele blokken fra { til } for at fjerne en maskine. Komma mellem blokkene.
+  // - Kopiér en blok for at tilføje en maskine. Giv den et nyt "id" uden mellemrum.
+  // - Skift billede ved at lægge en fil i public/billeder og skrive stien i "billede".
+  //
+  // Opfind ikke priser eller specifikationer. Lad pladsholderne i [firkantede parenteser]
+  // stå, indtil de rigtige tal er kendt.
+  //
+  // SKAL BEKRÆFTES: Modelnavnet på ukrudtsbrænderen. Ejeren kalder den
+  // "Purrets xweed ukrudtskoger". På siden står "Ukrudtsbrænder (xWeed)",
+  // indtil det rigtige navn er bekræftet. Ret "navn", når det er afklaret.
+  // =============================================================================
+
+  "side": {
+    "maerke": "Maskinudlejning",
+    "titel": "Lej en maskine",
+    "intro": "Vi udlejer egne maskiner. Send en forespørgsel med de datoer, du ønsker. Der er ingen onlinebetaling og ingen automatisk booking. Vi bekræfter selv, om maskinen er ledig.",
+    "prisLabel": "Pris",
+    "enhedTime": "time",
+    "enhedDag": "dag",
+    "enhedWeekend": "weekend",
+    "depositumLabel": "Depositum",
+    "momsLabel": "Moms",
+    "minimumslejeLabel": "Minimumsleje",
+    "forespoergKnap": "Forespørg leje",
+    "bekraeftMaerke": "Modelnavn skal bekræftes",
+    "betingelserOverskrift": "Lejebetingelser",
+    // PLADSHOLDER — SKAL UDFYLDES før maskinerne lejes ud.
+    "betingelserTekst": "[Lejebetingelser udfyldes her. Skriv fx hvem der må leje, hvordan afhentning og levering foregår, hvad depositum dækker, og hvad der gælder ved skader.]",
+    "betingelserNote": "Lejebetingelserne er en pladsholder og skal udfyldes, før udlejningen bruges over for kunder."
+  },
+
+  "formular": {
+    "overskrift": "Forespørg leje",
+    "intro": "Forespørgslen er ikke en bekræftet booking. Vi vender tilbage og bekræfter selv.",
+    "maskine": "Maskine",
+    "fra": "Ønsket fra",
+    "til": "Ønsket til",
+    "timer": "Forventet antal timer",
+    "timerMinimum": "Minimum {timer} timer",
+    "timerForLav": "Angiv mindst {timer} timer.",
+    "levering": "Afhentning eller levering",
+    "afhentning": "Afhentning",
+    "leveringValg": "Levering",
+    "navn": "Navn",
+    "telefon": "Telefon",
+    "email": "E-mail",
+    "besked": "Besked",
+    "send": "Send forespørgsel",
+    "sender": "Sender…",
+    "privatliv": "Oplysningerne gemmes, så vi kan svare på forespørgslen. De bliver ikke vist offentligt.",
+    "samtykke": "Jeg har læst privatlivspolitikken og giver samtykke til, at mine oplysninger gemmes, så forespørgslen kan blive besvaret.",
+    "samtykkeLink": "Læs privatlivspolitikken",
+    "samtykkeMangler": "Sæt kryds i samtykke, før forespørgslen kan sendes.",
+    "takTitel": "Tak for forespørgslen",
+    "takTekst": "Vi har gemt din forespørgsel. Den er ikke en bekræftet booking. Vi vender tilbage.",
+    "fejlTekst": "Forespørgslen kunne ikke sendes. Tjek datoerne, og prøv igen."
+  },
+
+  "maskiner": [
+    {
+      "id": "minigraver",
+      "navn": "Wacker Neuson minigraver 1800 kg",
+      "beskrivelse": "Minigraver til mindre graveopgaver. Skriv i forespørgslen, hvad maskinen skal bruges til.",
+      "billede": "/billeder/maskine-pladsholder.svg",
+      "billedtekst": "Pladsholder til billede af minigraveren",
+      "noegledata": [
+        { "label": "Vægt", "vaerdi": "1800 kg" },
+        { "label": "Øvrige nøgledata", "vaerdi": "[Nøgledata]" }
+      ],
+      "priser": [
+        { "beloeb": "95 kr.", "enhed": "time", "moms": "inkl. moms" }
+      ],
+      // Moms er afklaret for minigraveren: prisen er inkl. moms. Lad "momsNote" være tom.
+      "momsNote": "",
+      "minimumsleje": "Minimum 1 dag (8 timer) = 760 kr.",
+      "minimumTimer": 8,
+      "depositum": "[Depositum]",
+      "visPaaSiden": true
+    },
+    {
+      // SKAL BEKRÆFTES: modelnavnet. Ejeren kalder maskinen "Purrets xweed ukrudtskoger".
+      "id": "ukrudtsbraender",
+      "navn": "Ukrudtsbrænder (xWeed)",
+      "modelSkalBekraeftes": true,
+      "beskrivelse": "Ukrudtsbrænder til bekæmpelse af ukrudt. Skriv i forespørgslen, hvor og hvornår den skal bruges.",
+      "billede": "/billeder/maskine-pladsholder.svg",
+      "billedtekst": "Pladsholder til billede af ukrudtsbrænderen",
+      "noegledata": [
+        { "label": "Nøgledata", "vaerdi": "[Nøgledata]" }
+      ],
+      "priser": [
+        { "beloeb": "1.000 kr.", "enhed": "dag", "moms": "inkl. moms" }
+      ],
+      // Moms er afklaret: dagsprisen er inkl. moms. Lad "momsNote" være tom.
+      "momsNote": "",
+      "minimumsleje": "[Minimumsleje]",
+      "minimumTimer": 0,
+      "depositum": "[Depositum]",
+      "visPaaSiden": true
+    }
+  ]
+}

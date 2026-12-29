@@ -1,0 +1,114 @@
+{
+  // =============================================================================
+  // YDELSER OG BILLEDER
+  //
+  // Sådan retter du:
+  // - Ret "titel" og "tekst" for at ændre en ydelse.
+  // - Slet en hel blok { ... } for at fjerne en ydelse. Husk komma mellem blokkene.
+  // - Kopiér en blok for at tilføje en ydelse.
+  // - Skift billede ved at lægge en ny fil i mappen public/billeder og skrive
+  //   det nye filnavn i "billede", fx "/billeder/mit-foto.jpg".
+  //
+  // VIGTIGT — SKAL BEKRÆFTES FØR SIDEN GÅR LIVE:
+  // Ydelserne herunder er forslag. Især "Trappevask og fællesarealer" er kun et
+  // forslag og skal bekræftes eller slettes. Det samme gælder de øvrige ydelser,
+  // hvis I ikke tilbyder dem. Sæt "visPaaSiden" til false for at skjule en ydelse
+  // uden at slette teksten.
+  // =============================================================================
+
+  "ejendomsservice": [
+    {
+      "id": "tilsyn",
+      "titel": "Løbende tilsyn og vedligehold",
+      "tekst": "Vi følger ejendommen tæt, så små ting bliver opdaget, før de bliver store. Aftalen tilpasses ejendommens behov.",
+      "billede": "/billeder/forside-ejendom.jpg",
+      "billedtekst": "Boligblok — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
+      "id": "smaareparationer",
+      "titel": "Småreparationer",
+      "tekst": "Døre der binder, lister der er løse, og andre praktiske reparationer klares, så ejendommen holder sig i orden i hverdagen.",
+      "billede": "/billeder/vaerktoj.jpg",
+      "billedtekst": "Værktøj — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
+      // SKAL BEKRÆFTES: Trappevask og fællesarealer er kun et forslag.
+      // Slet blokken eller sæt visPaaSiden til false, hvis I ikke tilbyder det.
+      "id": "trappevask",
+      "titel": "Trappevask og fællesarealer",
+      "tekst": "Rengøring af trapper og fællesarealer, så opgangen fremstår pæn og indbydende.",
+      "billede": "/billeder/altaner.jpg",
+      "billedtekst": "Altaner på boligejendom — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
+      "id": "udearealer",
+      "titel": "Græsslåning og udearealer",
+      "tekst": "Pasning af græs og fælles udearealer, så området omkring ejendommen ser ordentligt ud året rundt.",
+      "billede": "/billeder/udeareal.jpg",
+      "billedtekst": "Græsplæne — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
+      "id": "snerydning",
+      "titel": "Snerydning og glatførebekæmpelse",
+      "tekst": "Rydning og saltning, når vejret kræver det, så adgangsveje og fællesarealer kan bruges sikkert.",
+      "billede": "/billeder/have.jpg",
+      "billedtekst": "Ejendom med have — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
+      "id": "affald",
+      "titel": "Affaldshåndtering",
+      "tekst": "Hjælp til den praktiske håndtering af affald ved ejendommen, så containere og standpladser fungerer i hverdagen.",
+      "billede": "/billeder/affald.jpg",
+      "billedtekst": "Affaldsbeholdere — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
+      "id": "fraflytning",
+      "titel": "Klargøring ved fraflytning",
+      "tekst": "Praktisk klargøring, når en bolig skal være klar til næste beboer. Omfanget aftales fra gang til gang.",
+      "billede": "/billeder/inde.jpg",
+      "billedtekst": "Lys bolig med trægulv — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
+      "id": "akut",
+      "titel": "Akut hjælp",
+      "tekst": "Når noget haster på ejendommen, er der én fast kontakt at ringe til. Vi aftaler, hvordan akutte henvendelser håndteres i jeres aftale.",
+      "billede": "/billeder/tomrer.jpg",
+      "billedtekst": "Værktøj på byggeplads — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    }
+  ],
+
+  "tomrerarbejde": [
+    {
+      "id": "reparationer",
+      "titel": "Reparationer",
+      "tekst": "Tømrerreparationer på ejendommen, så skader bliver udbedret uden at I skal finde en ny håndværker hver gang.",
+      "visPaaSiden": true
+    },
+    {
+      "id": "doere-vinduer",
+      "titel": "Døre og vinduer",
+      "tekst": "Justering, reparation og udskiftning af døre og vinduer, når de ikke længere lukker eller fungerer, som de skal.",
+      "visPaaSiden": true
+    },
+    {
+      "id": "gulve",
+      "titel": "Gulve",
+      "tekst": "Reparation og lægning af gulve i boliger og fællesarealer.",
+      "visPaaSiden": true
+    },
+    {
+      "id": "renovering",
+      "titel": "Renovering",
+      "tekst": "Mindre og større renoveringsopgaver, når ejendommen skal sættes i stand.",
+      "visPaaSiden": true
+    }
+  ]
+}

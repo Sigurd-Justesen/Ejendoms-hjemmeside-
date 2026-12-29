@@ -1,0 +1,54 @@
+{
+  // =============================================================================
+  // FIRMA, LOGO, SLOGAN OG KONTAKT
+  // Ret kun teksten mellem anførselstegnene. Lad kommaer og krøllede parenteser stå.
+  // Linjer der starter med // er kommentarer og vises ikke på siden.
+  //
+  // Firmanavn, logo-tekst og slogan står KUN her. Andre tekster skriver {navn},
+  // {kortNavn}, {slogan} eller {ejer}, og siden sætter den rigtige tekst ind.
+  // Hvis navnet skifter, fx til "SEJ Ejendomsservice", retter du felterne herunder.
+  // =============================================================================
+
+  "navn": "SJ Tømrer & Ejendomsservice",
+  "kortNavn": "SJ Tømrer",
+
+  // Det korte mærke i logoet, fx "SJ" eller "SEJ".
+  "logoMaerke": "SJ",
+  // Linjen under det korte navn i logoet.
+  "logoUndertekst": "Ejendomsservice",
+  // Slogan. Bruges som hovedoverskrift på forsiden og i bunden af siden.
+  "slogan": "Fast og pålidelig ejendomsservice",
+
+  "ejer": "Sigurd Emil Justesen",
+
+  // Området står i overskrifter, footer og søgetekster. Ret det her ét sted.
+  "omraade": "Aarhus og omegn",
+
+  // Udfyld kontaktoplysningerne, når I har dem. Pladsholderne i [firkantede parenteser]
+  // vises som de står, indtil de bliver erstattet med rigtige oplysninger.
+  "telefon": "[Telefon]",
+  "email": "[E-mail]",
+  "cvr": "[CVR]",
+  "adresse": "[Adresse]",
+
+  // Menuen øverst på alle sider. "sti" skal passe til sidens adresse.
+  "menu": [
+    { "tekst": "Forside", "sti": "/" },
+    { "tekst": "Ejendomsservice", "sti": "/ejendomsservice" },
+    { "tekst": "Faste aftaler", "sti": "/faste-aftaler" },
+    { "tekst": "Tømrerarbejde", "sti": "/tomrerarbejde" },
+    { "tekst": "Maskinudlejning", "sti": "/maskinudlejning" },
+    { "tekst": "Om os", "sti": "/om-os" },
+    { "tekst": "Kontakt", "sti": "/kontakt" }
+  ],
+
+  "menuKnap": "Få et tilbud",
+  "ringNuTekst": "Ring nu",
+
+  // Tekst i bunden af siden. Firmanavn, adresse, CVR og e-mail vises automatisk fra felterne ovenfor.
+  "footerTekst": "Fast ejendomsservice og tømrerarbejde. Én kontakt til både drift og reparation.",
+  "footerKontaktOverskrift": "Firmaoplysninger",
+  "footerSiderOverskrift": "Sider",
+  "privatlivLink": "Privatlivspolitik",
+  "henvendelserLink": "Se henvendelser"
+}

@@ -1,0 +1,52 @@
+import type { Metadata } from "next";
+import { KontaktFormular } from "@/components/KontaktFormular";
+import { emailLink, hentFirma, hentTekster, telefonLink } from "@/lib/indhold";
+
+export function generateMetadata(): Metadata {
+  const tekster = hentTekster();
+  return {
+    title: tekster.seo.kontaktTitel,
+    description: tekster.seo.kontaktBeskrivelse,
+  };
+}
+
+export default function KontaktSide() {
+  const t = hentTekster().kontakt;
+  const firma = hentFirma();
+  const tel = telefonLink(firma.telefon);
+  const mail = emailLink(firma.email);
+
+  return (
+    <>
+      <section className="side-top">
+        <div className="sektion" style={{ paddingTop: 0, paddingBottom: 0 }}>
+          <p className="maerke">{t.maerke}</p>
+          <h1>{t.titel}</h1>
+          <p className="lead">{t.intro}</p>
+        </div>
+      </section>
+
+      <section className="sektion kontakt-gitter">
+        <KontaktFormular tekster={t} />
+        <aside className="kontakt-kort">
+          <h2>{t.kontaktOverskrift}</h2>
+          <p>
+            <strong>{t.telefonLabel}:</strong> {tel ? <a href={tel}>{firma.telefon}</a> : firma.telefon}
+          </p>
+          <p>
+            <strong>{t.emailLabel}:</strong> {mail ? <a href={mail}>{firma.email}</a> : firma.email}
+          </p>
+          <p>
+            <strong>{t.cvrLabel}:</strong> {firma.cvr}
+          </p>
+          <p>
+            <strong>{t.adresseLabel}:</strong> {firma.adresse}
+          </p>
+          <p>
+            <strong>{t.omraadeLabel}:</strong> {firma.omraade}
+          </p>
+        </aside>
+      </section>
+    </>
+  );
+}

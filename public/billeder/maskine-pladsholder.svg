@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Pladsholder til maskinbillede">
+  <rect width="800" height="500" fill="#e7efe9"/>
+  <rect x="48" y="48" width="704" height="404" rx="28" fill="#f6f1e8" stroke="#c4a574" stroke-width="4" stroke-dasharray="14 12"/>
+  <text x="400" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#1c332c">Billede kommer</text>
+  <text x="400" y="286" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#5e584e">Pladsholder</text>
+</svg>

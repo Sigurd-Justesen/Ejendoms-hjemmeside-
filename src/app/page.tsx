@@ -1,0 +1,165 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Afslutning } from "@/components/Afslutning";
+import { hentCases, hentMaskiner, hentTekster, hentYdelser } from "@/lib/indhold";
+
+export function generateMetadata(): Metadata {
+  const tekster = hentTekster();
+  return {
+    title: tekster.seo.forsideTitel,
+    description: tekster.seo.forsideBeskrivelse,
+  };
+}
+
+export default function Forside() {
+  const t = hentTekster().forside;
+  const ydelser = hentYdelser().ejendomsservice.slice(0, 6);
+  const cases = hentCases();
+  const maskiner = hentMaskiner();
+
+  return (
+    <>
+      <section
+        className="hero"
+        style={{ backgroundImage: `url(${t.heroBillede})` }}
+        aria-label={t.heroBilledtekst}
+      >
+        <div className="hero-indre">
+          <p className="maerke">{t.heroMaerke}</p>
+          <h1>{t.heroTitel}</h1>
+          <p>{t.heroTekst}</p>
+          <div className="hero-knapper">
+            <Link className="knap knap-lys" href="/kontakt">
+              {t.heroKnap}
+            </Link>
+            <Link className="knap knap-hero-sekundaer" href="/ejendomsservice">
+              {t.heroKnapSekundaer}
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="sektion">
+        <h2>{t.maalgruppeOverskrift}</h2>
+        <p className="lead">{t.maalgruppeTekst}</p>
+        <div className="maalgruppe-gitter">
+          {t.maalgrupper.map((gruppe) => (
+            <article key={gruppe.titel}>
+              <h3>{gruppe.titel}</h3>
+              <p>{gruppe.tekst}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="baand">
+        <div className="sektion">
+          <h2>{t.ydelserOverskrift}</h2>
+          <p className="lead">{t.ydelserTekst}</p>
+          <div className="gitter">
+            {ydelser.map((ydelse) => (
+              <article className="kort" key={ydelse.id}>
+                {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
+                <div className="kort-tekst">
+                  <h3>{ydelse.titel}</h3>
+                  <p>{ydelse.tekst}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+          <div className="knap-raekke">
+            <Link className="knap" href="/ejendomsservice">
+              {t.ydelserLink}
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="sektion">
+        <h2>{t.aftaleOverskrift}</h2>
+        <p className="lead">{t.aftaleTekst}</p>
+        <div className="knap-raekke">
+          <Link className="knap" href="/faste-aftaler">
+            {t.aftaleLink}
+          </Link>
+        </div>
+      </section>
+
+      <section className="baand">
+        <div className="sektion split">
+          <div>
+            <h2>{t.tomrerOverskrift}</h2>
+            <p className="lead">{t.tomrerTekst}</p>
+            <div className="knap-raekke">
+              <Link className="knap knap-sekundaer" href="/tomrerarbejde">
+                {t.tomrerLink}
+              </Link>
+            </div>
+          </div>
+          <img src={t.tomrerBillede} alt={t.tomrerBilledtekst} />
+        </div>
+      </section>
+
+      <section className="sektion">
+        <h2>{t.hvorforOverskrift}</h2>
+        <div className="hvorfor">
+          {t.hvorfor.map((punkt) => (
+            <article key={punkt.titel}>
+              <h3>{punkt.titel}</h3>
+              <p>{punkt.tekst}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {cases.cases.length > 0 ? (
+        <section className="sektion">
+          <h2>{cases.casesOverskrift}</h2>
+          <div className="gitter">
+            {cases.cases.map((sag) => (
+              <article className="kort" key={sag.titel}>
+                <div className="foer-efter">
+                  {sag.foerBillede ? <img src={sag.foerBillede} alt={sag.foerTekst} /> : null}
+                  {sag.efterBillede ? <img src={sag.efterBillede} alt={sag.efterTekst} /> : null}
+                </div>
+                <div className="kort-tekst">
+                  <h3>{sag.titel}</h3>
+                  <p>{sag.tekst}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {cases.anmeldelser.length > 0 ? (
+        <section className="sektion baand">
+          <h2>{cases.anmeldelserOverskrift}</h2>
+          <div className="gitter">
+            {cases.anmeldelser.map((anmeldelse) => (
+              <blockquote className="kort anmeldelse" key={`${anmeldelse.navn}-${anmeldelse.citat}`}>
+                <p>{anmeldelse.citat}</p>
+                <footer>
+                  {anmeldelse.navn}
+                  {anmeldelse.rolle ? ` · ${anmeldelse.rolle}` : ""}
+                </footer>
+              </blockquote>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      <section className="sektion">
+        <h2>{maskiner.side.maerke}</h2>
+        <p className="lead">{maskiner.side.intro}</p>
+        <div className="knap-raekke">
+          <Link className="knap knap-sekundaer" href="/maskinudlejning">
+            Se maskinerne
+          </Link>
+        </div>
+      </section>
+
+      <Afslutning overskrift={t.afslutOverskrift} tekst={t.afslutTekst} knap={t.afslutKnap} />
+    </>
+  );
+}
