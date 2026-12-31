@@ -106,6 +106,10 @@ export type Tekster = {
     frekvensOverskrift: string;
     frekvens: { titel: string; tekst: string }[];
     frekvensNote: string;
+    trinOverskrift: string;
+    trin: { nummer: string; titel: string; tekst: string }[];
+    fordeleOverskrift: string;
+    fordele: string[];
     afslutOverskrift: string;
     afslutTekst: string;
     afslutKnap: string;

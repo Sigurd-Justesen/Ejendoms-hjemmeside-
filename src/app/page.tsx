@@ -93,7 +93,7 @@ export default function Forside() {
         <h2>{t.aftaleOverskrift}</h2>
         <p className="lead">{t.aftaleTekst}</p>
         <div className="knap-raekke">
-          <Link className="knap" href="/faste-aftaler">
+          <Link className="knap" href="/ejendomsservice#saadan-foregaar">
             {t.aftaleLink}
           </Link>
         </div>

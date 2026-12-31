@@ -39,7 +39,6 @@
   "menu": [
     { "tekst": "Forside", "sti": "/" },
     { "tekst": "Ejendomsservice", "sti": "/ejendomsservice" },
-    { "tekst": "Faste aftaler", "sti": "/faste-aftaler" },
     { "tekst": "Tømrerarbejde", "sti": "/tomrerarbejde" },
     { "tekst": "Maskinudlejning", "sti": "/maskinudlejning" },
     { "tekst": "Om os", "sti": "/om-os" },

@@ -116,6 +116,37 @@
       }
     ],
     "frekvensNote": "Frekvensen kan tilpasses efter sæson og behov, fx oftere besøg om sommeren og snerydning efter behov om vinteren. I kan også kombinere, fx ugentlig trappevask og månedligt tilsyn.",
+    "trinOverskrift": "Sådan foregår det",
+    "trin": [
+      {
+        "nummer": "1",
+        "titel": "Besigtigelse",
+        "tekst": "Vi ser udearealer og opgange og hører, hvad der fylder i hverdagen: græs, hæk, fejning, ukrudt, trapper og vinterføre."
+      },
+      {
+        "nummer": "2",
+        "titel": "Skræddersyet aftale",
+        "tekst": "I får et forslag til, hvad der skal klares på udearealer og trapper, og hvor ofte. Aftalen bliver skrevet efter ejendommen — ikke efter en standardpakke."
+      },
+      {
+        "nummer": "3",
+        "titel": "Fast kontaktperson",
+        "tekst": "I har én kontakt. Det gør det enkelt at melde en opgave ind og at følge op, når noget er udført."
+      },
+      {
+        "nummer": "4",
+        "titel": "Løbende rapportering",
+        "tekst": "I får besked om det, der er lavet, og om ting vi har lagt mærke til undervejs. Så bestyrelse eller administrator kan følge med."
+      }
+    ],
+    "fordeleOverskrift": "Det får I ud af en fast aftale",
+    "fordele": [
+      "Udearealer og trapper bliver passet løbende, ikke kun når noget bliver akut.",
+      "Græsslåning, hækklipning, fejning, ukrudt og snerydning kan samles i samme aftale.",
+      "I ved, hvem I skal kontakte.",
+      "Tilsyn, småreparationer og viceværtsservice kan komme med, hvis ejendommen har brug for det.",
+      "Omfanget kan tilpasses, hvis ejendommens behov ændrer sig."
+    ],
     "afslutOverskrift": "Skal vi se på jeres ejendom?",
     "afslutTekst": "En fast aftale starter med en uforpligtende snak og en besigtigelse.",
     "afslutKnap": "Få et uforpligtende tilbud på en fast serviceaftale"

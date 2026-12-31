@@ -346,6 +346,8 @@ h3 { font-size: 1.25rem; }
 
 .frekvens-note { margin-top: 22px; }
 
+#hvor-ofte, #saadan-foregaar { scroll-margin-top: 96px; }
+
 .kort {
   background: white;
   border: 1px solid var(--line);

@@ -38,7 +38,7 @@ Når telefonnummeret er udfyldt, ringer knappen `Ring nu` på mobil til det numm
 
 Åbn `indhold/tekster.jsonc`.
 
-Filen er delt op efter side: forside, ejendomsservice, faste aftaler, tømrerarbejde, om os og kontakt. Ret den sætning, du vil ændre.
+Filen er delt op efter side: forside, ejendomsservice, tømrerarbejde, om os og kontakt. Indholdet om den faste aftale, herunder hvor ofte vi kommer, de fire trin og fordelene, står under `ejendomsservice`. Den gamle adresse `/faste-aftaler` sender videre til `/ejendomsservice`. Ret den sætning, du vil ændre.
 
 `{omraade}`, `{navn}`, `{slogan}` og `{ejer}` bliver automatisk erstattet med oplysningerne fra `firma.jsonc`. Lad dem stå.
 
