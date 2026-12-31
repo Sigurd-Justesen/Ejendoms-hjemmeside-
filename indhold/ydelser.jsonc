@@ -66,7 +66,7 @@
     {
       "id": "akut",
       "titel": "Akut hjælp",
-      "tekst": "Når noget haster på ejendommen, er der én fast kontakt at ringe til. Vi aftaler, hvordan akutte henvendelser håndteres i jeres aftale.",
+      "tekst": "Hvis der opstår noget akut, er der en fast kontakt at ringe til. Vi aftaler, hvordan akutte henvendelser håndteres i jeres aftale.",
       "billede": "/billeder/tomrer.jpg",
       "billedtekst": "Værktøj på byggeplads — neutralt pladsholderbillede",
       "visPaaSiden": true
