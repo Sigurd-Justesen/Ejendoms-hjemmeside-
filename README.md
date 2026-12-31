@@ -60,7 +60,7 @@ Sektionerne er skjult, indtil der er rigtigt indhold. Tilføj kun rigtige opgave
 - Slet hele blokken fra `{` til `}` for at fjerne en ydelse. Der skal stå komma mellem blokkene, men ikke efter den sidste.
 - Kopiér en blok for at tilføje en ny ydelse. Giv den et nyt `id`.
 
-Hovedfokus er udearealer og trappevask. Trappevask er bekræftet. Øvrige ydelser som tilsyn, småreparationer og affald står som sekundære.
+Hovedfokus er udearealer og trappevask. Trappevask er bekræftet. Øvrige ydelser som tilsyn, småreparationer og viceværtsservice står som sekundære.
 
 Tømrerydelserne står nederst i samme fil under `tomrerarbejde`.
 

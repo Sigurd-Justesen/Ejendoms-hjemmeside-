@@ -56,11 +56,11 @@
       "visPaaSiden": true
     },
     {
-      "id": "affald",
-      "titel": "Affaldshåndtering",
-      "tekst": "Hjælp til den praktiske håndtering af affald ved ejendommen, så containere og standpladser fungerer i hverdagen.",
-      "billede": "/billeder/affald.jpg",
-      "billedtekst": "Affaldsbeholdere — neutralt pladsholderbillede",
+      "id": "vicevaertsservice",
+      "titel": "Viceværtsservice",
+      "tekst": "Viceværtsservice dækker de praktiske vicevært-opgaver i hverdagen. Det gælder fx udskiftning af pærer i fællesarealer, renholdelse af områder, cykeloprydning, håndtering af storskrald og andre små løbende opgaver.",
+      "billede": "/billeder/forside-ejendom.jpg",
+      "billedtekst": "Boligblok — neutralt pladsholderbillede",
       "visPaaSiden": true
     },
     {
