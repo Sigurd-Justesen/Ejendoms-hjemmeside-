@@ -64,6 +64,14 @@
       "visPaaSiden": true
     },
     {
+      "id": "gaardmandsservice",
+      "titel": "Gårdmandsservice",
+      "tekst": "Fast gårdmand til ejendommens udendørs arealer. Vi passer gårde og grønne områder med fx bed- og plantepleje, beskæring af buske og træer, hækklipning, løvrivning og oprydning, så udearealerne altid fremstår indbydende.",
+      "billede": "/billeder/have.jpg",
+      "billedtekst": "Ejendom med have — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
       "id": "akut",
       "titel": "Akut hjælp",
       "tekst": "Hvis der opstår noget akut, er der en fast kontakt at ringe til. Vi aftaler, hvordan akutte henvendelser håndteres i jeres aftale.",
