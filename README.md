@@ -10,13 +10,14 @@ Når du har gemt, skal siden genindlæses. Hvis siden allerede er udgivet, skal 
 
 Åbn `indhold/firma.jsonc`.
 
-Firmanavn, logo-tekst og slogan står kun i den fil. Hvis navnet skifter, fx til `SEJ Ejendomsservice`, retter du:
+Firmanavn, logo og slogan står kun i den fil. Hvis navnet skifter, fx til `SEJ Ejendomsservice`, retter du:
 
-- `navn` — det fulde firmanavn
-- `kortNavn` — navnet i logoet
-- `logoMaerke` — det korte mærke, fx `SJ` eller `SEJ`
-- `logoUndertekst` — linjen under navnet i logoet
+- `navn` — det fulde firmanavn. Det bruges også som alt-tekst på logoet.
+- `logo` — stien til logoet på lys baggrund, fx `"/logo.svg"`
+- `logoHvid` — stien til den hvide logo-fil til mørk baggrund, fx `"/logo-hvid.svg"`
 - `slogan` — hovedsætningen på forsiden
+
+Logo-filerne ligger i `public/`. Når logoet skiftes, så erstat `public/logo.svg` og `public/logo-hvid.svg`. Favicon er rundsav-delen og ligger som `public/favicon.svg`.
 
 Andre tekster bruger `{navn}`, `{slogan}` og lignende. Lad de krøllede parenteser stå, så det nye navn kommer med automatisk.
 

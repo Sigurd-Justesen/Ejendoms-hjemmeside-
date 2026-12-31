@@ -9,7 +9,7 @@ export function Footer({ firma }: { firma: Firma }) {
     <footer className="fod">
       <div className="fod-indre">
         <div>
-          <p className="fod-navn">{firma.navn}</p>
+          <img className="fod-logo" src={firma.logoHvid} alt={firma.navn} />
           <p>{firma.slogan}</p>
           <p>{firma.footerTekst}</p>
           <p>{firma.omraade}</p>

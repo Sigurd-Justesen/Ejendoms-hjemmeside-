@@ -13,7 +13,7 @@ export function generateMetadata(): Metadata {
   return {
     title: tekster.seo.forsideTitel,
     description: tekster.seo.forsideBeskrivelse,
-    icons: { icon: "/favicon.svg" },
+    icons: { icon: "/favicon.svg", apple: "/favicon.svg" },
     openGraph: {
       title: tekster.seo.forsideTitel,
       description: tekster.seo.forsideBeskrivelse,

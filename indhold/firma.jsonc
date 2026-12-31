@@ -12,9 +12,13 @@
   "navn": "SJ Tømrer & Ejendomsservice",
   "kortNavn": "SJ Tømrer",
 
-  // Det korte mærke i logoet, fx "SJ" eller "SEJ".
+  // Logo-filer i public/. Skift logo ved at erstatte filerne og beholde stierne,
+  // eller ret stierne her. logoHvid bruges på mørk baggrund, fx i footeren.
+  "logo": "/logo.svg",
+  "logoHvid": "/logo-hvid.svg",
+  // Det korte mærke, fx "SJ" eller "SEJ". Bruges kun, hvis logo-filen mangler.
   "logoMaerke": "SJ",
-  // Linjen under det korte navn i logoet.
+  // Linjen under det korte navn, hvis logo-filen mangler.
   "logoUndertekst": "Ejendomsservice",
   // Slogan. Bruges som hovedoverskrift på forsiden og i bunden af siden.
   "slogan": "Fast og pålidelig ejendomsservice",

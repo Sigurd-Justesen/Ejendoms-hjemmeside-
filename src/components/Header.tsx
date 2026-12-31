@@ -13,13 +13,7 @@ export function Header({ firma }: { firma: Firma }) {
     <header className="top">
       <div className="top-indre">
         <Link href="/" className="logo" onClick={() => setAaben(false)}>
-          <span className="logo-maerke" aria-hidden="true">
-            {firma.logoMaerke}
-          </span>
-          <span className="logo-tekst">
-            <strong>{firma.kortNavn}</strong>
-            <small>{firma.logoUndertekst}</small>
-          </span>
+          <img className="logo-billede" src={firma.logo} alt={firma.navn} />
         </Link>
 
         <button

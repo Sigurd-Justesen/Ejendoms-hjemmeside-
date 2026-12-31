@@ -7,6 +7,8 @@ export type MenuPunkt = { tekst: string; sti: string };
 export type Firma = {
   navn: string;
   kortNavn: string;
+  logo: string;
+  logoHvid: string;
   logoMaerke: string;
   logoUndertekst: string;
   slogan: string;

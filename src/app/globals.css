@@ -67,37 +67,22 @@ a { color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  min-height: 74px;
+  min-height: 78px;
 }
 
 .logo {
   display: flex;
   align-items: center;
-  gap: 10px;
   text-decoration: none;
+  flex: 0 1 auto;
+  min-width: 0;
 }
 
-.logo-maerke {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
-  background: var(--green);
-  color: var(--wood);
-  font-weight: 700;
-  letter-spacing: 0.04em;
-}
-
-.logo-tekst {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-}
-
-.logo-tekst small {
-  color: var(--muted);
-  font-size: 0.82rem;
+.logo-billede {
+  display: block;
+  height: 60px;
+  width: auto;
+  max-width: min(320px, 58vw);
 }
 
 .menu {
@@ -554,6 +539,14 @@ h3 { font-size: 1.25rem; }
   margin: 0 0 8px;
 }
 
+.fod-logo {
+  display: block;
+  height: 64px;
+  width: auto;
+  max-width: min(280px, 100%);
+  margin: 0 0 12px;
+}
+
 .fod-liste {
   list-style: none;
   padding: 0;
@@ -597,12 +590,17 @@ h3 { font-size: 1.25rem; }
 
   .menu-knap { display: inline-flex; }
 
+  .logo-billede {
+    height: 46px;
+    max-width: min(230px, calc(100vw - 120px));
+  }
+
   .menu {
     display: none;
     position: absolute;
     left: 16px;
     right: 16px;
-    top: 74px;
+    top: 68px;
     background: var(--paper);
     border: 1px solid var(--line);
     border-radius: 16px;
