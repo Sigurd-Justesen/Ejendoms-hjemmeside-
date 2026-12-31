@@ -100,6 +100,22 @@
     "intro": "Hovedfokus er pasning af udearealer og trappevask. Græsslåning, hækklipning, fejning, miljøvenlig ukrudtsbekæmpelse og snerydning kan samles i en fast aftale, så I ved, hvem der kommer, og hvad der bliver gjort.",
 
     "bekraeftNote": "",
+    "frekvensOverskrift": "Hvor ofte kommer vi?",
+    "frekvens": [
+      {
+        "titel": "Ugentligt",
+        "tekst": "Til større ejendomme og fællesarealer med mange beboere og meget trafik, hvor trapper, udearealer og affaldsområder skal holdes løbende. I sæsonen passer det godt til græsslåning."
+      },
+      {
+        "titel": "Hver 14. dag",
+        "tekst": "Et godt mellemniveau til mellemstore ejendomme, hvor der skal være pænt hele tiden uden ugentlige besøg."
+      },
+      {
+        "titel": "Månedligt",
+        "tekst": "Til mindre ejendomme eller som fast tilsyn, hvor vi går ejendommen igennem, holder øje med begyndende skader og klarer de opgaver, der har samlet sig."
+      }
+    ],
+    "frekvensNote": "Frekvensen kan tilpasses efter sæson og behov, fx oftere besøg om sommeren og snerydning efter behov om vinteren. I kan også kombinere, fx ugentlig trappevask og månedligt tilsyn.",
     "afslutOverskrift": "Skal vi se på jeres ejendom?",
     "afslutTekst": "En fast aftale starter med en uforpligtende snak og en besigtigelse.",
     "afslutKnap": "Få et uforpligtende tilbud på en fast serviceaftale"

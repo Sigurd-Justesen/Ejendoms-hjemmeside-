@@ -53,6 +53,19 @@ export default function EjendomsserviceSide() {
         </div>
       </section>
 
+      <section className="sektion baand">
+        <h2>{t.frekvensOverskrift}</h2>
+        <div className="hovedfokus">
+          {t.frekvens.map((punkt) => (
+            <article key={punkt.titel}>
+              <h3>{punkt.titel}</h3>
+              <p>{punkt.tekst}</p>
+            </article>
+          ))}
+        </div>
+        <p className="lead frekvens-note">{t.frekvensNote}</p>
+      </section>
+
       <Afslutning overskrift={t.afslutOverskrift} tekst={t.afslutTekst} knap={t.afslutKnap} />
     </>
   );
