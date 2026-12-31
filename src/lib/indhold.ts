@@ -351,7 +351,10 @@ export function erUdfyldt(vaerdi: string): boolean {
 export function telefonLink(telefon: string): string | null {
   if (!erUdfyldt(telefon)) return null;
   const cifre = telefon.replace(/[^\d+]/g, "");
-  return cifre ? `tel:${cifre}` : null;
+  if (!cifre) return null;
+  // Danske 8-cifrede numre ringes op med landekode.
+  if (/^\d{8}$/.test(cifre)) return `tel:+45${cifre}`;
+  return `tel:${cifre}`;
 }
 
 export function emailLink(email: string): string | null {

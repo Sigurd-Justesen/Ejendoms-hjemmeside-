@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { hentTekster } from "@/lib/indhold";
+import { erUdfyldt, hentFirma, hentTekster } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
@@ -11,6 +11,10 @@ export function generateMetadata(): Metadata {
 
 export default function PrivatlivSide() {
   const t = hentTekster().privatliv;
+  const firma = hentFirma();
+  const afsnit = t.afsnit.map((punkt) =>
+    erUdfyldt(firma.email) ? punkt : { ...punkt, tekst: punkt.tekst.replace(/\s*E-mail:\s*\S+\.?/, "") },
+  );
 
   return (
     <>
@@ -23,10 +27,10 @@ export default function PrivatlivSide() {
       </section>
 
       <section className="sektion sektion-smal">
-        {t.afsnit.map((afsnit) => (
-          <article key={afsnit.titel} className="privatliv-afsnit">
-            <h2>{afsnit.titel}</h2>
-            <p>{afsnit.tekst}</p>
+        {afsnit.map((punkt) => (
+          <article key={punkt.titel} className="privatliv-afsnit">
+            <h2>{punkt.titel}</h2>
+            <p>{punkt.tekst}</p>
           </article>
         ))}
       </section>

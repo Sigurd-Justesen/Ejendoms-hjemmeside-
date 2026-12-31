@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { KontaktFormular } from "@/components/KontaktFormular";
-import { emailLink, hentFirma, hentTekster, telefonLink } from "@/lib/indhold";
+import { emailLink, erUdfyldt, hentFirma, hentTekster, telefonLink } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
@@ -15,6 +15,7 @@ export default function KontaktSide() {
   const firma = hentFirma();
   const tel = telefonLink(firma.telefon);
   const mail = emailLink(firma.email);
+  const visEmail = erUdfyldt(firma.email);
 
   return (
     <>
@@ -33,9 +34,11 @@ export default function KontaktSide() {
           <p>
             <strong>{t.telefonLabel}:</strong> {tel ? <a href={tel}>{firma.telefon}</a> : firma.telefon}
           </p>
-          <p>
-            <strong>{t.emailLabel}:</strong> {mail ? <a href={mail}>{firma.email}</a> : firma.email}
-          </p>
+          {visEmail ? (
+            <p>
+              <strong>{t.emailLabel}:</strong> {mail ? <a href={mail}>{firma.email}</a> : firma.email}
+            </p>
+          ) : null}
           <p>
             <strong>{t.cvrLabel}:</strong> {firma.cvr}
           </p>

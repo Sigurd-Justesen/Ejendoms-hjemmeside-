@@ -28,7 +28,7 @@ I samme fil står også:
 - telefon, e-mail, CVR og adresse
 - teksterne i menuen
 
-Kontaktfelterne står lige nu som pladsholdere: `[Telefon]`, `[E-mail]`, `[CVR]` og `[Adresse]`. Erstat dem med de rigtige oplysninger, når I har dem. Opfind dem ikke. De vises i bunden af siden.
+Telefon, CVR og adresse er udfyldt. E-mail står stadig som pladsholderen `[E-mail]`, indtil den rigtige adresse er kendt. Så længe e-mail er en pladsholder, vises den ikke på kontaktsiden, i footeren eller i privatlivspolitikken. Erstat pladsholderen i `indhold/firma.jsonc`, når e-mailen er klar. Opfind den ikke.
 
 Området rettes ét sted, i feltet `omraade`. Det bliver brugt i overskrifter, footer og søgetekster.
 

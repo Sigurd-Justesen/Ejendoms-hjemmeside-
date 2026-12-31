@@ -30,10 +30,10 @@
 
   // Udfyld kontaktoplysningerne, når I har dem. Pladsholderne i [firkantede parenteser]
   // vises som de står, indtil de bliver erstattet med rigtige oplysninger.
-  "telefon": "[Telefon]",
+  "telefon": "22 42 65 29",
   "email": "[E-mail]",
-  "cvr": "[CVR]",
-  "adresse": "[Adresse]",
+  "cvr": "43408097",
+  "adresse": "Skyttehusvej 13, 8464 Skivholme",
 
   // Menuen øverst på alle sider. "sti" skal passe til sidens adresse.
   "menu": [

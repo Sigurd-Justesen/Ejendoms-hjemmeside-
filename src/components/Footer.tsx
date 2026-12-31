@@ -1,9 +1,10 @@
 import Link from "next/link";
-import { emailLink, telefonLink, type Firma } from "@/lib/indhold";
+import { emailLink, erUdfyldt, telefonLink, type Firma } from "@/lib/indhold";
 
 export function Footer({ firma }: { firma: Firma }) {
   const tel = telefonLink(firma.telefon);
   const mail = emailLink(firma.email);
+  const visEmail = erUdfyldt(firma.email);
 
   return (
     <footer className="fod">
@@ -20,7 +21,7 @@ export function Footer({ firma }: { firma: Firma }) {
             <li>{firma.navn}</li>
             <li>Adresse: {firma.adresse}</li>
             <li>CVR: {firma.cvr}</li>
-            <li>E-mail: {mail ? <a href={mail}>{firma.email}</a> : firma.email}</li>
+            {visEmail ? <li>E-mail: {mail ? <a href={mail}>{firma.email}</a> : firma.email}</li> : null}
             <li>Telefon: {tel ? <a href={tel}>{firma.telefon}</a> : firma.telefon}</li>
           </ul>
         </div>
