@@ -66,9 +66,17 @@
     {
       "id": "gaardmandsservice",
       "titel": "Gårdmandsservice",
-      "tekst": "Fast gårdmand til ejendommens udendørs arealer. Vi passer gårde og grønne områder med fx bed- og plantepleje, beskæring af buske og træer, hækklipning, løvrivning og oprydning, så udearealerne altid fremstår indbydende.",
+      "tekst": "Fast gårdmand til ejendommens udendørs arealer. Vi passer gårde og grønne områder med fx bed- og plantepleje, beskæring af buske og træer, hækklipning, løvrivning, vinduespudsning og oprydning, så udearealerne altid fremstår indbydende.",
       "billede": "/billeder/have.jpg",
       "billedtekst": "Ejendom med have — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
+      "id": "tagrenderens",
+      "titel": "Tagrenderens",
+      "tekst": "Vi renser tagrender og nedløb, så vandet kan løbe frit, og I undgår fugtskader og overløb. Vi når helt op til 5. sal fra jorden, uden stillads eller lift.",
+      "billede": "/billeder/forside-ejendom.jpg",
+      "billedtekst": "Boligblok — neutralt pladsholderbillede",
       "visPaaSiden": true
     },
     {
