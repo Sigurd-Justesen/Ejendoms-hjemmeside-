@@ -71,8 +71,8 @@
       "id": "minigraver",
       "navn": "Wacker Neuson minigraver 1800 kg",
       "beskrivelse": "Minigraver til mindre graveopgaver. Skriv i forespørgslen, hvad maskinen skal bruges til.",
-      "billede": "/billeder/maskine-pladsholder.svg",
-      "billedtekst": "Pladsholder til billede af minigraveren",
+      "billede": "/billeder/minigraver.jpg",
+      "billedtekst": "Minigraver på trailer",
       "noegledata": [
         { "label": "Vægt", "vaerdi": "1800 kg" },
         { "label": "Øvrige nøgledata", "vaerdi": "[Nøgledata]" }

@@ -355,6 +355,7 @@ h3 { font-size: 1.25rem; }
   background: #e7efe9;
 }
 
+
 .noegledata {
   padding-left: 18px;
   margin: 12px 0;
@@ -464,6 +465,14 @@ main a:not(.knap) {
   height: 170px;
   object-fit: cover;
   transition: transform var(--ease);
+}
+
+.kort.maskin-kort img {
+  height: 300px;
+}
+
+.kort.maskin-kort img[src$="minigraver.jpg"] {
+  object-position: center 42%;
 }
 
 .kort-tekst { padding: 18px; }

@@ -43,14 +43,14 @@
     "tomrerBannerOverskrift": "Reparationer, renovering og tømreropgaver",
     "tomrerBannerTekst": "Se mere under Tømrerarbejde.",
     "tomrerBannerKnap": "Gå til Tømrerarbejde",
-    "tomrerBannerBillede": "/billeder/tomrer.jpg",
-    "tomrerBannerBilledtekst": "Værktøj på byggeplads — neutralt pladsholderbillede",
+    "tomrerBannerBillede": "/billeder/tomrer-2.jpg",
+    "tomrerBannerBilledtekst": "Hænder der markerer et bræt med blyant",
 
     "maskinBannerOverskrift": "Maskinudlejning",
     "maskinBannerTekst": "Minigraver, ukrudtskoger, tagrenderenser – se mere under udlejning.",
     "maskinBannerKnap": "Gå til Maskinudlejning",
-    "maskinBannerBillede": "/billeder/vaerktoj.jpg",
-    "maskinBannerBilledtekst": "Værktøj — neutralt pladsholderbillede",
+    "maskinBannerBillede": "/billeder/minigraver.jpg",
+    "maskinBannerBilledtekst": "Minigraver på trailer",
 
     "hvemOverskrift": "Hvem er vi",
     "hvemTekst": "Bag {navn} står {ejer}, tømrer. Jeg er selv med ude på opgaverne, så I har én fast kontakt, der kender jeres ejendom. Vi dækker {omraade}.",

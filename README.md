@@ -81,6 +81,10 @@ Sådan skifter du et billede:
 1. Læg den nye billedfil i `public/billeder`.
 2. Skriv filnavnet i den indholdsfil, hvor billedet bruges, fx `"/billeder/mit-foto.jpg"`.
 
+Billedet ved Tømrerarbejde på forsiden er `public/billeder/tomrer-2.jpg`. Det er hentet fra Unsplash: foto af Craft Kitties, "Person marking wooden board with pencil", https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI. Unsplash-licensen tillader gratis kommerciel brug: https://unsplash.com/license.
+
+Minigraverens billede er ejerens eget foto og ligger som `public/billeder/minigraver.jpg`. Det bruges både på Maskinudlejning og ved Maskinudlejning-sektionen på forsiden.
+
 På forsiden står billedstien i `indhold/tekster.jsonc` under `heroBillede`. Billederne ved siden af de tre kategorier står samme sted under `bannerBillede`, `tomrerBannerBillede` og `maskinBannerBillede`. Skift dem ved at lægge et nyt billede i `public/billeder` og rette stien. Teksterne står under `bannerOverskrift`, `tomrerBannerOverskrift` og `maskinBannerOverskrift`. Under Maskinudlejning er den korte linje `maskinBannerTekst`.
 
 Portrættet i rubrikken "Hvem er vi" står i `indhold/tekster.jsonc` under `hvemBillede`. Indtil ejerens eget billede er klar, vises en neutral pladsholder med initialerne SJ. Læg portrættet i `public/billeder`, fx `ejer.jpg`, og ret `hvemBillede` til `"/billeder/ejer.jpg"`. Overskriften og den korte tekst står under `hvemOverskrift` og `hvemTekst`.
