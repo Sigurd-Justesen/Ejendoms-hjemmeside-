@@ -73,8 +73,8 @@ export type Tekster = {
     heroMaerke: string;
     heroTitel: string;
     heroTekst: string;
+    heroTekstMobil: string;
     heroKnap: string;
-    heroKnapSekundaer: string;
     heroBillede: string;
     heroBilledtekst: string;
     maalgruppeOverskrift: string;

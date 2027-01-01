@@ -2,17 +2,34 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { Firma } from "@/lib/indhold";
 import { telefonLink } from "@/lib/kontaktlink";
 
 export function Header({ firma }: { firma: Firma }) {
   const sti = usePathname();
   const [aaben, setAaben] = useState(false);
+  const [rullet, setRullet] = useState(false);
   const tel = telefonLink(firma.telefon);
+  const forside = sti === "/";
+
+  useEffect(() => {
+    if (!forside) {
+      setRullet(false);
+      return;
+    }
+    const opdater = () => setRullet(window.scrollY > 28);
+    opdater();
+    window.addEventListener("scroll", opdater, { passive: true });
+    return () => window.removeEventListener("scroll", opdater);
+  }, [forside]);
+
+  const klasse = ["top", forside ? "top-forside" : "", rullet ? "top-rullet" : ""]
+    .filter(Boolean)
+    .join(" ");
 
   return (
-    <header className="top">
+    <header className={klasse}>
       <div className="top-indre">
         <Link href="/" className="logo" onClick={() => setAaben(false)}>
           <img className="logo-billede" src={firma.logo} alt={firma.navn} />

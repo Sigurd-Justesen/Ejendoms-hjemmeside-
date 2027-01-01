@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Afslutning } from "@/components/Afslutning";
+import { MobilFold } from "@/components/MobilFold";
 import { hentTekster, hentYdelser } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
@@ -28,7 +29,7 @@ export default function EjendomsserviceSide() {
       </section>
 
       <section className="sektion">
-        <div className="ydelser-fremhaevet">
+        <div className="ydelser-fremhaevet kun-desktop">
           {fremhaevede.map((ydelse) => (
             <article className="kort kort-fremhaevet" key={ydelse.id}>
               {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
@@ -39,8 +40,15 @@ export default function EjendomsserviceSide() {
             </article>
           ))}
         </div>
+        <div className="kun-mobil mobil-liste">
+          {fremhaevede.map((ydelse) => (
+            <MobilFold key={ydelse.id} titel={ydelse.titel}>
+              <p>{ydelse.tekst}</p>
+            </MobilFold>
+          ))}
+        </div>
         <h2 className="ovrige-overskrift">{forside.ovrigeYdelserOverskrift}</h2>
-        <div className="gitter">
+        <div className="gitter kun-desktop">
           {ovrige.map((ydelse) => (
             <article className="kort" key={ydelse.id}>
               {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
@@ -51,11 +59,18 @@ export default function EjendomsserviceSide() {
             </article>
           ))}
         </div>
+        <div className="kun-mobil mobil-liste">
+          {ovrige.map((ydelse) => (
+            <MobilFold key={ydelse.id} titel={ydelse.titel}>
+              <p>{ydelse.tekst}</p>
+            </MobilFold>
+          ))}
+        </div>
       </section>
 
       <section className="sektion baand" id="hvor-ofte">
         <h2>{t.frekvensOverskrift}</h2>
-        <div className="hovedfokus">
+        <div className="hovedfokus kun-desktop">
           {t.frekvens.map((punkt) => (
             <article key={punkt.titel}>
               <h3>{punkt.titel}</h3>
@@ -63,18 +78,32 @@ export default function EjendomsserviceSide() {
             </article>
           ))}
         </div>
+        <div className="kun-mobil mobil-liste">
+          {t.frekvens.map((punkt) => (
+            <MobilFold key={punkt.titel} titel={punkt.titel}>
+              <p>{punkt.tekst}</p>
+            </MobilFold>
+          ))}
+        </div>
         <p className="lead frekvens-note">{t.frekvensNote}</p>
       </section>
 
       <section className="sektion" id="saadan-foregaar">
         <h2>{t.trinOverskrift}</h2>
-        <div className="trin">
+        <div className="trin kun-desktop">
           {t.trin.map((trin) => (
             <article key={trin.nummer}>
               <p className="nummer">{trin.nummer}</p>
               <h3>{trin.titel}</h3>
               <p>{trin.tekst}</p>
             </article>
+          ))}
+        </div>
+        <div className="kun-mobil mobil-liste">
+          {t.trin.map((trin) => (
+            <MobilFold key={trin.nummer} titel={`${trin.nummer}. ${trin.titel}`}>
+              <p>{trin.tekst}</p>
+            </MobilFold>
           ))}
         </div>
       </section>
