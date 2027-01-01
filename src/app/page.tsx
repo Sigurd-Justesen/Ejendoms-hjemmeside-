@@ -35,39 +35,33 @@ export default function Forside() {
         </div>
       </section>
 
-      <section className="aftale-banner banner-ejendom">
-        <div className="aftale-banner-indre">
-          <h2>{t.bannerOverskrift}</h2>
-          <p>{t.bannerTekst}</p>
-          <div className="knap-raekke">
-            <Link className="knap knap-lys" href="/ejendomsservice">
-              {t.bannerKnap}
-            </Link>
-          </div>
+      <section className="sektion">
+        <h2>{t.bannerOverskrift}</h2>
+        <p className="lead">{t.bannerTekst}</p>
+        <div className="knap-raekke">
+          <Link className="knap" href="/ejendomsservice">
+            {t.bannerKnap}
+          </Link>
         </div>
       </section>
 
-      <section className="aftale-banner banner-tomrer">
-        <div className="aftale-banner-indre">
-          <h2>{t.tomrerBannerOverskrift}</h2>
-          <p>{t.tomrerBannerTekst}</p>
-          <div className="knap-raekke">
-            <Link className="knap knap-lys" href="/tomrerarbejde">
-              {t.tomrerBannerKnap}
-            </Link>
-          </div>
+      <section className="sektion baand">
+        <h2>{t.tomrerBannerOverskrift}</h2>
+        <p className="lead">{t.tomrerBannerTekst}</p>
+        <div className="knap-raekke">
+          <Link className="knap" href="/tomrerarbejde">
+            {t.tomrerBannerKnap}
+          </Link>
         </div>
       </section>
 
-      <section className="aftale-banner banner-maskin">
-        <div className="aftale-banner-indre">
-          <h2>{t.maskinBannerOverskrift}</h2>
-          <p>{t.maskinBannerTekst}</p>
-          <div className="knap-raekke">
-            <Link className="knap knap-lys" href="/maskinudlejning">
-              {t.maskinBannerKnap}
-            </Link>
-          </div>
+      <section className="sektion">
+        <h2>{t.maskinBannerOverskrift}</h2>
+        <p className="lead">{t.maskinBannerTekst}</p>
+        <div className="knap-raekke">
+          <Link className="knap" href="/maskinudlejning">
+            {t.maskinBannerKnap}
+          </Link>
         </div>
       </section>
 

@@ -75,7 +75,7 @@ Sådan skifter du et billede:
 1. Læg den nye billedfil i `public/billeder`.
 2. Skriv filnavnet i den indholdsfil, hvor billedet bruges, fx `"/billeder/mit-foto.jpg"`.
 
-På forsiden står billedstien i `indhold/tekster.jsonc` under `heroBillede`. Bannerne til Ejendomsservice, Tømrerarbejde og Maskinudlejning har ensfarvet baggrund og ingen billeder. Teksterne til bannerne står under `bannerOverskrift`, `tomrerBannerOverskrift` og `maskinBannerOverskrift`. På ydelserne står billedstien i `indhold/ydelser.jsonc` under `billede`. Skriv også en kort `billedtekst`.
+På forsiden står billedstien i `indhold/tekster.jsonc` under `heroBillede`. Sektionerne til Ejendomsservice, Tømrerarbejde og Maskinudlejning har ingen billeder. Teksterne står under `bannerOverskrift`, `tomrerBannerOverskrift` og `maskinBannerOverskrift`. På ydelserne står billedstien i `indhold/ydelser.jsonc` under `billede`. Skriv også en kort `billedtekst`.
 
 Målgruppekasserne, ydelseslisten og "Hvorfor vælge os" står på Ejendomsservice-siden. Den længere tømrertekst fra forsiden står på Tømrerarbejde. Teksterne ligger stadig i `tekster.jsonc`.
 
