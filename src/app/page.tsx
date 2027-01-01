@@ -69,7 +69,7 @@ export default function Forside() {
         <div className="kategori">
           <div>
             <h2>{t.maskinBannerOverskrift}</h2>
-            <p className="lead">{t.maskinBannerTekst}</p>
+            <p className="kategori-note">{t.maskinBannerTekst}</p>
             <div className="knap-raekke">
               <Link className="knap" href="/maskinudlejning">
                 {t.maskinBannerKnap}
@@ -116,6 +116,16 @@ export default function Forside() {
           </div>
         </section>
       ) : null}
+
+      <section className="sektion baand">
+        <div className="hvem">
+          <img src={t.hvemBillede} alt={t.hvemBilledtekst} />
+          <div>
+            <h2>{t.hvemOverskrift}</h2>
+            <p>{t.hvemTekst}</p>
+          </div>
+        </div>
+      </section>
 
       <Afslutning overskrift={t.afslutOverskrift} tekst={t.afslutTekst} knap={t.afslutKnap} />
     </>
