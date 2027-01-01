@@ -206,6 +206,39 @@ h3 { font-size: 1.25rem; }
 
 .baand { background: var(--cream); }
 
+.aftale-banner {
+  position: relative;
+  min-height: 420px;
+  display: grid;
+  align-items: center;
+  color: var(--cream);
+  background: var(--green-deep) center / cover no-repeat;
+}
+
+.aftale-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 36, 30, 0.72);
+}
+
+.aftale-banner-indre {
+  position: relative;
+  width: min(760px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 80px 0;
+}
+
+.aftale-banner h2 {
+  font-size: clamp(1.8rem, 3.2vw, 2.7rem);
+}
+
+.aftale-banner p {
+  margin: 0;
+  font-size: 1.12rem;
+  color: #e7efe9;
+}
+
 .maalgruppe-gitter {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -607,6 +640,8 @@ h3 { font-size: 1.25rem; }
   .hero { min-height: 70vh; }
   .split img { height: 240px; }
   .sektion { padding: 52px 0; }
+  .aftale-banner { min-height: 360px; }
+  .aftale-banner-indre { padding: 64px 0; }
 }
 
 .kun-mobil { display: none; }

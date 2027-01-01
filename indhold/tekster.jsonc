@@ -34,6 +34,12 @@
     "heroBillede": "/billeder/udeareal.jpg",
     "heroBilledtekst": "Græsplæne ved ejendom — neutralt pladsholderbillede",
 
+    "bannerOverskrift": "En fast aftale, der kan strikkes sammen efter lige præcis de behov, I har",
+    "bannerTekst": "Se mere under Ejendomsservice.",
+    "bannerKnap": "Gå til Ejendomsservice",
+    "bannerBillede": "/billeder/forside-ejendom.jpg",
+    "bannerBilledtekst": "Boligblok — neutralt pladsholderbillede",
+
     "maalgruppeOverskrift": "Til foreninger, udlejere og erhverv",
     "maalgruppeTekst": "En fast aftale, der kan strikkes sammen efter lige præcis de behov, I har.",
     "maalgrupper": [

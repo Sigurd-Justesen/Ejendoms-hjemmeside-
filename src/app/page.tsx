@@ -39,16 +39,19 @@ export default function Forside() {
         </div>
       </section>
 
-      <section className="sektion">
-        <h2>{t.maalgruppeOverskrift}</h2>
-        <p className="lead">{t.maalgruppeTekst}</p>
-        <div className="maalgruppe-gitter">
-          {t.maalgrupper.map((gruppe) => (
-            <article key={gruppe.titel}>
-              <h3>{gruppe.titel}</h3>
-              <p>{gruppe.tekst}</p>
-            </article>
-          ))}
+      <section
+        className="aftale-banner"
+        style={{ backgroundImage: `url(${t.bannerBillede})` }}
+        aria-label={t.bannerBilledtekst}
+      >
+        <div className="aftale-banner-indre">
+          <h2>{t.bannerOverskrift}</h2>
+          <p>{t.bannerTekst}</p>
+          <div className="knap-raekke">
+            <Link className="knap knap-lys" href="/ejendomsservice">
+              {t.bannerKnap}
+            </Link>
+          </div>
         </div>
       </section>
 

@@ -75,7 +75,9 @@ Sådan skifter du et billede:
 1. Læg den nye billedfil i `public/billeder`.
 2. Skriv filnavnet i den indholdsfil, hvor billedet bruges, fx `"/billeder/mit-foto.jpg"`.
 
-På forsiden står stien i `indhold/tekster.jsonc` under `heroBillede` og `tomrerBillede`. På ydelserne står stien i `indhold/ydelser.jsonc` under `billede`. Skriv også en kort `billedtekst`.
+På forsiden står stien i `indhold/tekster.jsonc` under `heroBillede`, `bannerBillede` og `tomrerBillede`. Banneret under heroen bruger `public/billeder/forside-ejendom.jpg`, som allerede ligger i projektet. På ydelserne står stien i `indhold/ydelser.jsonc` under `billede`. Skriv også en kort `billedtekst`.
+
+Målgruppeoverskriften og de fire målgruppekasser står på Ejendomsservice-siden. Teksterne ligger stadig under `forside` i `tekster.jsonc`.
 
 Brug gerne liggende billeder. Hold filerne små, så siden loader hurtigt på mobil.
 

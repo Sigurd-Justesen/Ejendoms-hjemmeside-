@@ -53,7 +53,20 @@ export default function EjendomsserviceSide() {
         </div>
       </section>
 
-      <section className="sektion baand" id="hvor-ofte">
+      <section className="sektion baand">
+        <h2>{forside.maalgruppeOverskrift}</h2>
+        <p className="lead">{forside.maalgruppeTekst}</p>
+        <div className="maalgruppe-gitter">
+          {forside.maalgrupper.map((gruppe) => (
+            <article key={gruppe.titel}>
+              <h3>{gruppe.titel}</h3>
+              <p>{gruppe.tekst}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="sektion" id="hvor-ofte">
         <h2>{t.frekvensOverskrift}</h2>
         <div className="hovedfokus">
           {t.frekvens.map((punkt) => (
@@ -66,7 +79,7 @@ export default function EjendomsserviceSide() {
         <p className="lead frekvens-note">{t.frekvensNote}</p>
       </section>
 
-      <section className="sektion" id="saadan-foregaar">
+      <section className="sektion baand" id="saadan-foregaar">
         <h2>{t.trinOverskrift}</h2>
         <div className="trin">
           {t.trin.map((trin) => (
@@ -79,7 +92,7 @@ export default function EjendomsserviceSide() {
         </div>
       </section>
 
-      <section className="sektion baand">
+      <section className="sektion">
         <h2>{t.fordeleOverskrift}</h2>
         <ul className="liste">
           {t.fordele.map((fordel) => (

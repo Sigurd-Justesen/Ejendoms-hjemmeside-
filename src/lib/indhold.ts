@@ -77,6 +77,11 @@ export type Tekster = {
     heroKnap: string;
     heroBillede: string;
     heroBilledtekst: string;
+    bannerOverskrift: string;
+    bannerTekst: string;
+    bannerKnap: string;
+    bannerBillede: string;
+    bannerBilledtekst: string;
     maalgruppeOverskrift: string;
     maalgruppeTekst: string;
     maalgrupper: { titel: string; tekst: string }[];
