@@ -77,8 +77,6 @@ export type Tekster = {
     heroKnap: string;
     heroBillede: string;
     heroBilledtekst: string;
-    tilbudOverskrift: string;
-    tilbud: { titel: string; tekst: string; link: string; sti: string; fremhaevet?: boolean }[];
     maalgruppeOverskrift: string;
     maalgruppeTekst: string;
     maalgrupper: { titel: string; tekst: string }[];

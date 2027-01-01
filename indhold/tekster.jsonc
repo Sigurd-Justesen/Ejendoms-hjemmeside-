@@ -34,29 +34,6 @@
     "heroBillede": "/billeder/udeareal.jpg",
     "heroBilledtekst": "Græsplæne ved ejendom — neutralt pladsholderbillede",
 
-    "tilbudOverskrift": "Det tilbyder vi",
-    "tilbud": [
-      {
-        "titel": "Ejendomsservice",
-        "tekst": "Pasning af udearealer og fællesarealer, så ejendommen fremstår pæn og i orden.",
-        "link": "Se ejendomsservice",
-        "sti": "/ejendomsservice",
-        "fremhaevet": true
-      },
-      {
-        "titel": "Tømrerarbejde",
-        "tekst": "Reparationer og tømreropgaver fra den samme virksomhed.",
-        "link": "Se tømrerarbejde",
-        "sti": "/tomrerarbejde"
-      },
-      {
-        "titel": "Maskinudlejning",
-        "tekst": "Leje af minigraver og ukrudtskoger.",
-        "link": "Se maskinerne",
-        "sti": "/maskinudlejning"
-      }
-    ],
-
     "maalgruppeOverskrift": "Til foreninger, udlejere og erhverv",
     "maalgruppeTekst": "En fast aftale, der kan strikkes sammen efter lige præcis de behov, I har.",
     "maalgrupper": [
