@@ -70,13 +70,20 @@ export type Ydelser = {
 export type Tekster = {
   seo: Record<string, string>;
   forside: {
-    heroMaerke: string;
-    heroTitel: string;
-    heroTekst: string;
-    heroTekstMobil: string;
-    heroKnap: string;
-    heroBillede: string;
-    heroBilledtekst: string;
+    heroKarruselLabel: string;
+    heroSlideKnapLabel: string;
+    heroSlides: {
+      maerke: string;
+      titel: string;
+      tekst: string;
+      tekstMobil: string;
+      knap: string;
+      knapStil: string;
+      link: string;
+      billede: string;
+      billedtekst: string;
+      billedePosition: string;
+    }[];
     bannerOverskrift: string;
     bannerTekst: string;
     bannerKnap: string;

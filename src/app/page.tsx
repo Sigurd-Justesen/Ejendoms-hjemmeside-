@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Afslutning } from "@/components/Afslutning";
+import { HeroSlider } from "@/components/HeroSlider";
 import { hentCases, hentTekster } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
@@ -17,23 +18,11 @@ export default function Forside() {
 
   return (
     <>
-      <section
-        className="hero"
-        style={{ backgroundImage: `url(${t.heroBillede})` }}
-        aria-label={t.heroBilledtekst}
-      >
-        <div className="hero-indre">
-          <p className="maerke">{t.heroMaerke}</p>
-          <h1>{t.heroTitel}</h1>
-          <p className="kun-desktop">{t.heroTekst}</p>
-          <p className="kun-mobil">{t.heroTekstMobil}</p>
-          <div className="hero-knapper">
-            <Link className="knap knap-lys" href="/kontakt">
-              {t.heroKnap}
-            </Link>
-          </div>
-        </div>
-      </section>
+      <HeroSlider
+        slides={t.heroSlides}
+        karruselLabel={t.heroKarruselLabel}
+        slideKnapLabel={t.heroSlideKnapLabel}
+      />
 
       <section className="sektion">
         <div className="kategori">

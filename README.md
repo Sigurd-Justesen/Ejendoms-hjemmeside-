@@ -40,7 +40,7 @@ Når telefonnummeret er udfyldt, kan man ringe ved at trykke på nummeret i menu
 
 Filen er delt op efter side: forside, ejendomsservice, tømrerarbejde, om os og kontakt. Indholdet om den faste aftale, herunder hvor ofte vi kommer, de fire trin og fordelene, står under `ejendomsservice`. Den gamle adresse `/faste-aftaler` sender videre til `/ejendomsservice`. Ret den sætning, du vil ændre.
 
-På forsiden er `heroTekst` den fulde sætning på desktop. `heroTekstMobil` er den kortere sætning, der vises på mobil.
+På forsiden skifter hero-sektionen mellem slides i `heroSlides`. Hvert slide har overskrift, tekst, knap, link og billede. `tekst` vises på desktop. `tekstMobil` er den kortere sætning på mobil. `billedePosition` styrer beskæringen, fx `"center 42%"`. `knapStil` er `"tilbud"` for den træfarvede knap og `"almindelig"` for den skovgrønne.
 
 `{omraade}`, `{navn}`, `{slogan}` og `{ejer}` bliver automatisk erstattet med oplysningerne fra `firma.jsonc`. Lad dem stå.
 
@@ -89,7 +89,7 @@ Minigraverens billede er ejerens eget foto og ligger som `public/billeder/minigr
 
 Ukrudtskogerens billede er også ejerens eget foto. Den gennemsigtige fil ligger som `public/billeder/ukrudtskoger.png` og bruges på Maskinudlejning. Samme maskine på den varme baggrund `#faf8f4` ligger som `public/billeder/ukrudtskoger-lys.jpg`. På maskinkortet vises den gennemsigtige fil uden beskæring, centreret på den lyse baggrund, så hele maskinen ses.
 
-På forsiden står billedstien i `indhold/tekster.jsonc` under `heroBillede`. Billederne ved siden af de tre kategorier står samme sted under `bannerBillede`, `tomrerBannerBillede` og `maskinBannerBillede`. Skift dem ved at lægge et nyt billede i `public/billeder` og rette stien. Teksterne står under `bannerOverskrift`, `tomrerBannerOverskrift` og `maskinBannerOverskrift`. Under Maskinudlejning er den korte linje `maskinBannerTekst`.
+På forsiden står hero-billederne i `indhold/tekster.jsonc` under `heroSlides`, feltet `billede`. Billederne ved siden af de tre kategorier står samme sted under `bannerBillede`, `tomrerBannerBillede` og `maskinBannerBillede`. Skift dem ved at lægge et nyt billede i `public/billeder` og rette stien. Teksterne står under `bannerOverskrift`, `tomrerBannerOverskrift` og `maskinBannerOverskrift`. Under Maskinudlejning er den korte linje `maskinBannerTekst`.
 
 Portrættet i rubrikken "Hvem er vi" står i `indhold/tekster.jsonc` under `hvemBillede`. Indtil ejerens eget billede er klar, vises en neutral pladsholder med initialerne SJ. Læg portrættet i `public/billeder`, fx `ejer.jpg`, og ret `hvemBillede` til `"/billeder/ejer.jpg"`. Overskriften og den korte tekst står under `hvemOverskrift` og `hvemTekst`.
 
