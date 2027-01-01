@@ -46,7 +46,9 @@ export default function Forside() {
               </Link>
             </div>
           </div>
-          <img src={t.bannerBillede} alt={t.bannerBilledtekst} />
+          <div className="billede-ramme">
+            <img src={t.bannerBillede} alt={t.bannerBilledtekst} />
+          </div>
         </div>
       </section>
 
@@ -61,7 +63,9 @@ export default function Forside() {
               </Link>
             </div>
           </div>
-          <img src={t.tomrerBannerBillede} alt={t.tomrerBannerBilledtekst} />
+          <div className="billede-ramme">
+            <img src={t.tomrerBannerBillede} alt={t.tomrerBannerBilledtekst} />
+          </div>
         </div>
       </section>
 
@@ -76,7 +80,9 @@ export default function Forside() {
               </Link>
             </div>
           </div>
-          <img src={t.maskinBannerBillede} alt={t.maskinBannerBilledtekst} />
+          <div className="billede-ramme">
+            <img src={t.maskinBannerBillede} alt={t.maskinBannerBilledtekst} />
+          </div>
         </div>
       </section>
 
@@ -119,7 +125,9 @@ export default function Forside() {
 
       <section className="sektion baand">
         <div className="hvem">
-          <img src={t.hvemBillede} alt={t.hvemBilledtekst} />
+          <div className="billede-ramme">
+            <img src={t.hvemBillede} alt={t.hvemBilledtekst} />
+          </div>
           <div>
             <h2>{t.hvemOverskrift}</h2>
             <p>{t.hvemTekst}</p>

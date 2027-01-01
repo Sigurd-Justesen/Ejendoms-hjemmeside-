@@ -31,7 +31,9 @@ export default function TomrerSide() {
           <p className="lead">{t.pointeTekst}</p>
           <p className="lead">{forside.tomrerTekst}</p>
         </div>
-        <img src={t.billede} alt={t.billedtekst} />
+        <div className="billede-ramme">
+          <img src={t.billede} alt={t.billedtekst} />
+        </div>
       </section>
 
       <section className="baand">

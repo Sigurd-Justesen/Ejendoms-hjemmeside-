@@ -36,7 +36,9 @@ export default function OmSide() {
             {firma.navn} · {firma.omraade}
           </p>
         </div>
-        <img src={t.billede} alt={t.billedtekst} />
+        <div className="billede-ramme">
+          <img src={t.billede} alt={t.billedtekst} />
+        </div>
       </section>
 
       <Afslutning overskrift={t.afslutOverskrift} knap={t.afslutKnap} />
