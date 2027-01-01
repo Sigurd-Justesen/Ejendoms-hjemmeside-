@@ -28,6 +28,8 @@ export default function EjendomsserviceSide() {
       </section>
 
       <section className="sektion">
+        <h2>{forside.ydelserOverskrift}</h2>
+        <p className="lead">{forside.ydelserTekst}</p>
         <div className="ydelser-fremhaevet">
           {fremhaevede.map((ydelse) => (
             <article className="kort kort-fremhaevet" key={ydelse.id}>
@@ -81,6 +83,7 @@ export default function EjendomsserviceSide() {
 
       <section className="sektion baand" id="saadan-foregaar">
         <h2>{t.trinOverskrift}</h2>
+        <p className="lead">{forside.aftaleTekst}</p>
         <div className="trin">
           {t.trin.map((trin) => (
             <article key={trin.nummer}>
@@ -99,6 +102,18 @@ export default function EjendomsserviceSide() {
             <li key={fordel}>{fordel}</li>
           ))}
         </ul>
+      </section>
+
+      <section className="sektion baand">
+        <h2>{forside.hvorforOverskrift}</h2>
+        <div className="hvorfor">
+          {forside.hvorfor.map((punkt) => (
+            <article key={punkt.titel}>
+              <h3>{punkt.titel}</h3>
+              <p>{punkt.tekst}</p>
+            </article>
+          ))}
+        </div>
       </section>
 
       <Afslutning overskrift={t.afslutOverskrift} tekst={t.afslutTekst} knap={t.afslutKnap} />

@@ -12,6 +12,7 @@ export function generateMetadata(): Metadata {
 
 export default function TomrerSide() {
   const t = hentTekster().tomrer;
+  const forside = hentTekster().forside;
   const ydelser = hentYdelser().tomrerarbejde;
 
   return (
@@ -28,6 +29,7 @@ export default function TomrerSide() {
         <div>
           <h2>{t.pointeOverskrift}</h2>
           <p className="lead">{t.pointeTekst}</p>
+          <p className="lead">{forside.tomrerTekst}</p>
         </div>
         <img src={t.billede} alt={t.billedtekst} />
       </section>

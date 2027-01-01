@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Afslutning } from "@/components/Afslutning";
-import { hentCases, hentMaskiner, hentTekster, hentYdelser } from "@/lib/indhold";
+import { hentCases, hentTekster } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
@@ -13,11 +13,7 @@ export function generateMetadata(): Metadata {
 
 export default function Forside() {
   const t = hentTekster().forside;
-  const ydelser = hentYdelser().ejendomsservice;
-  const fremhaevede = ydelser.filter((ydelse) => ydelse.fremhaevet);
-  const ovrige = ydelser.filter((ydelse) => !ydelse.fremhaevet);
   const cases = hentCases();
-  const maskiner = hentMaskiner();
 
   return (
     <>
@@ -39,11 +35,7 @@ export default function Forside() {
         </div>
       </section>
 
-      <section
-        className="aftale-banner"
-        style={{ backgroundImage: `url(${t.bannerBillede})` }}
-        aria-label={t.bannerBilledtekst}
-      >
+      <section className="aftale-banner banner-ejendom">
         <div className="aftale-banner-indre">
           <h2>{t.bannerOverskrift}</h2>
           <p>{t.bannerTekst}</p>
@@ -55,75 +47,27 @@ export default function Forside() {
         </div>
       </section>
 
-      <section className="baand">
-        <div className="sektion">
-          <h2>{t.ydelserOverskrift}</h2>
-          <p className="lead">{t.ydelserTekst}</p>
-          <div className="ydelser-fremhaevet">
-            {fremhaevede.map((ydelse) => (
-              <article className="kort kort-fremhaevet" key={ydelse.id}>
-                {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
-                <div className="kort-tekst">
-                  <h3>{ydelse.titel}</h3>
-                  <p>{ydelse.tekst}</p>
-                </div>
-              </article>
-            ))}
-          </div>
-          <h3 className="ovrige-overskrift">{t.ovrigeYdelserOverskrift}</h3>
-          <div className="gitter">
-            {ovrige.map((ydelse) => (
-              <article className="kort" key={ydelse.id}>
-                {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
-                <div className="kort-tekst">
-                  <h3>{ydelse.titel}</h3>
-                  <p>{ydelse.tekst}</p>
-                </div>
-              </article>
-            ))}
-          </div>
+      <section className="aftale-banner banner-tomrer">
+        <div className="aftale-banner-indre">
+          <h2>{t.tomrerBannerOverskrift}</h2>
+          <p>{t.tomrerBannerTekst}</p>
           <div className="knap-raekke">
-            <Link className="knap" href="/ejendomsservice">
-              {t.ydelserLink}
+            <Link className="knap knap-lys" href="/tomrerarbejde">
+              {t.tomrerBannerKnap}
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="sektion">
-        <h2>{t.aftaleOverskrift}</h2>
-        <p className="lead">{t.aftaleTekst}</p>
-        <div className="knap-raekke">
-          <Link className="knap" href="/ejendomsservice#saadan-foregaar">
-            {t.aftaleLink}
-          </Link>
-        </div>
-      </section>
-
-      <section className="baand">
-        <div className="sektion split">
-          <div>
-            <h2>{t.tomrerOverskrift}</h2>
-            <p className="lead">{t.tomrerTekst}</p>
-            <div className="knap-raekke">
-              <Link className="knap knap-sekundaer" href="/tomrerarbejde">
-                {t.tomrerLink}
-              </Link>
-            </div>
+      <section className="aftale-banner banner-maskin">
+        <div className="aftale-banner-indre">
+          <h2>{t.maskinBannerOverskrift}</h2>
+          <p>{t.maskinBannerTekst}</p>
+          <div className="knap-raekke">
+            <Link className="knap knap-lys" href="/maskinudlejning">
+              {t.maskinBannerKnap}
+            </Link>
           </div>
-          <img src={t.tomrerBillede} alt={t.tomrerBilledtekst} />
-        </div>
-      </section>
-
-      <section className="sektion">
-        <h2>{t.hvorforOverskrift}</h2>
-        <div className="hvorfor">
-          {t.hvorfor.map((punkt) => (
-            <article key={punkt.titel}>
-              <h3>{punkt.titel}</h3>
-              <p>{punkt.tekst}</p>
-            </article>
-          ))}
         </div>
       </section>
 
@@ -163,16 +107,6 @@ export default function Forside() {
           </div>
         </section>
       ) : null}
-
-      <section className="sektion">
-        <h2>{maskiner.side.maerke}</h2>
-        <p className="lead">{maskiner.side.intro}</p>
-        <div className="knap-raekke">
-          <Link className="knap knap-sekundaer" href="/maskinudlejning">
-            Se maskinerne
-          </Link>
-        </div>
-      </section>
 
       <Afslutning overskrift={t.afslutOverskrift} tekst={t.afslutTekst} knap={t.afslutKnap} />
     </>

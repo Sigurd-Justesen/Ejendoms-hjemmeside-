@@ -37,8 +37,14 @@
     "bannerOverskrift": "En fast aftale, der kan strikkes sammen efter lige præcis de behov, I har",
     "bannerTekst": "Se mere under Ejendomsservice.",
     "bannerKnap": "Gå til Ejendomsservice",
-    "bannerBillede": "/billeder/forside-ejendom.jpg",
-    "bannerBilledtekst": "Boligblok — neutralt pladsholderbillede",
+
+    "tomrerBannerOverskrift": "Reparationer, renovering og tømreropgaver",
+    "tomrerBannerTekst": "Se mere under Tømrerarbejde.",
+    "tomrerBannerKnap": "Gå til Tømrerarbejde",
+
+    "maskinBannerOverskrift": "Minigraver og ukrudtskoger til leje",
+    "maskinBannerTekst": "Se mere under Maskinudlejning.",
+    "maskinBannerKnap": "Gå til Maskinudlejning",
 
     "maalgruppeOverskrift": "Til foreninger, udlejere og erhverv",
     "maalgruppeTekst": "En fast aftale, der kan strikkes sammen efter lige præcis de behov, I har.",

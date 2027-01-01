@@ -207,23 +207,16 @@ h3 { font-size: 1.25rem; }
 .baand { background: var(--cream); }
 
 .aftale-banner {
-  position: relative;
-  min-height: 420px;
-  display: grid;
-  align-items: center;
   color: var(--cream);
-  background: var(--green-deep) center / cover no-repeat;
 }
 
-.aftale-banner::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(18, 36, 30, 0.72);
-}
+.banner-ejendom { background: var(--green); }
+
+.banner-tomrer { background: var(--navy); }
+
+.banner-maskin { background: #2c4034; }
 
 .aftale-banner-indre {
-  position: relative;
   width: min(760px, calc(100% - 32px));
   margin: 0 auto;
   padding: 80px 0;
@@ -640,7 +633,6 @@ h3 { font-size: 1.25rem; }
   .hero { min-height: 70vh; }
   .split img { height: 240px; }
   .sektion { padding: 52px 0; }
-  .aftale-banner { min-height: 360px; }
   .aftale-banner-indre { padding: 64px 0; }
 }
 
