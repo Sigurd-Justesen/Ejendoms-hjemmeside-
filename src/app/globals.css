@@ -383,6 +383,54 @@ h3 { font-size: 1.25rem; }
 
 .maalgruppe-gitter p { color: var(--muted); margin: 0; }
 
+.foer-efter-liste {
+  display: grid;
+  gap: 48px;
+  margin-top: 36px;
+}
+
+.foer-efter-sag { margin: 0; }
+
+.foer-efter-par {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.foer-efter-par-flere {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.foer-efter-billede {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  background: var(--cream);
+}
+
+.foer-efter-billede img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.foer-efter-billede span {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  background: rgba(250, 248, 244, 0.92);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.foer-efter-sag figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+}
+
 .foer-efter {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -531,6 +579,17 @@ main a:not(.knap) {
 
 .kort.maskin-kort img[src$="minigraver.jpg"] {
   object-position: center 42%;
+}
+
+.kort img[src$="tagrenderens.jpg"] {
+  height: 320px;
+  object-fit: cover;
+  object-position: center 4%;
+}
+
+.kort.maskin-kort img[src$="tagrenderens.jpg"] {
+  height: 440px;
+  object-position: center 2%;
 }
 
 .kort.maskin-kort img[src$="ukrudtskoger.png"] {
@@ -781,6 +840,13 @@ main a:not(.knap) {
   .kategori-omvendt .billede-ramme img {
     height: 240px;
   }
+
+  .foer-efter-par,
+  .foer-efter-par-flere {
+    grid-template-columns: 1fr;
+  }
+
+  .foer-efter-billede img { height: 240px; }
 
   .maskin-kort .knap { scroll-margin-bottom: 24px; }
 

@@ -66,6 +66,8 @@ Hovedfokus er udearealer og trappevask. Trappevask er bekræftet. Øvrige ydelse
 
 Tømrerydelserne står nederst i samme fil under `tomrerarbejde`.
 
+Før og efter-billederne på Tømrerarbejde står i `indhold/tekster.jsonc` under `tomrer.foerEfter`. Overskriften og den korte intro står under `foerEfterOverskrift` og `foerEfterIntro`. Hvert par har et før-billede og et eller flere efter-billeder. Billederne ligger i `public/billeder/foer-efter`. Skriv ingen kundenavne i teksterne.
+
 ## Farve og udtryk
 
 Accentfarven står i `src/app/globals.css` som `--accent`. Den bruges på knapper, links og små detaljer. Nu er den dyb skovgrøn, `#2f5d46`. Hvis farven skiftes, så ret også `--accent-hover` til en lidt mørkere tone, og tjek at hvid tekst på knapperne stadig kan læses.
@@ -86,6 +88,8 @@ Sådan skifter du et billede:
 Billedet ved Tømrerarbejde på forsiden er `public/billeder/tomrer-2.jpg`. Det er hentet fra Unsplash: foto af Craft Kitties, "Person marking wooden board with pencil", https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI. Unsplash-licensen tillader gratis kommerciel brug: https://unsplash.com/license.
 
 Minigraverens billede er ejerens eget foto og ligger som `public/billeder/minigraver.jpg`. Det bruges både på Maskinudlejning og ved Maskinudlejning-sektionen på forsiden.
+
+Tagrenderenserens billede er ejerens eget foto og ligger som `public/billeder/tagrenderens.jpg`. Det bruges både på Maskinudlejning i `indhold/maskiner.jsonc` og ved ydelsen Tagrenderens i `indhold/ydelser.jsonc`. Beskæringen er sat, så stængerne og bygningens højde ses.
 
 Ukrudtskogerens billede er også ejerens eget foto. Den gennemsigtige fil ligger som `public/billeder/ukrudtskoger.png` og bruges på Maskinudlejning. Samme maskine på den varme baggrund `#faf8f4` ligger som `public/billeder/ukrudtskoger-lys.jpg`. På maskinkortet vises den gennemsigtige fil uden beskæring, centreret på den lyse baggrund, så hele maskinen ses.
 

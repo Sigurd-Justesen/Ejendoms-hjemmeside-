@@ -51,6 +51,30 @@ export default function TomrerSide() {
         </div>
       </section>
 
+      <section className="sektion">
+        <h2>{t.foerEfterOverskrift}</h2>
+        <p className="lead">{t.foerEfterIntro}</p>
+        <div className="foer-efter-liste">
+          {t.foerEfter.map((par) => (
+            <figure className="foer-efter-sag" key={par.tekst}>
+              <div className={par.efter.length > 1 ? "foer-efter-par foer-efter-par-flere" : "foer-efter-par"}>
+                <div className="foer-efter-billede">
+                  <img src={par.foer} alt={par.foerTekst} loading="lazy" decoding="async" />
+                  <span>{t.foerLabel}</span>
+                </div>
+                {par.efter.map((billede) => (
+                  <div className="foer-efter-billede" key={billede.billede}>
+                    <img src={billede.billede} alt={billede.billedtekst} loading="lazy" decoding="async" />
+                    <span>{t.efterLabel}</span>
+                  </div>
+                ))}
+              </div>
+              <figcaption>{par.tekst}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
       <Afslutning overskrift={t.afslutOverskrift} tekst={t.afslutTekst} knap={t.afslutKnap} />
     </>
   );

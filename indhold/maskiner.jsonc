@@ -110,8 +110,8 @@
       "id": "tagrenderenser",
       "navn": "Tagrenderenser",
       "beskrivelse": "Tagrenderenseren kan nå tagrender helt op til 5. sal, så tagrender kan renses fra jorden uden stillads eller lift. Skriv i forespørgslen, hvor og hvornår den skal bruges.",
-      "billede": "/billeder/maskine-pladsholder.svg",
-      "billedtekst": "Pladsholder til billede af tagrenderenseren",
+      "billede": "/billeder/tagrenderens.jpg",
+      "billedtekst": "Tagrenderenser med lange stænger op langs en høj murstensfacade",
       "noegledata": [
         { "label": "Rækkevidde", "vaerdi": "Op til 5. sal" }
       ],

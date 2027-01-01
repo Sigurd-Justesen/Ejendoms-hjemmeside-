@@ -161,6 +161,16 @@ export type Tekster = {
     pointeTekst: string;
     billede: string;
     billedtekst: string;
+    foerEfterOverskrift: string;
+    foerEfterIntro: string;
+    foerLabel: string;
+    efterLabel: string;
+    foerEfter: {
+      tekst: string;
+      foer: string;
+      foerTekst: string;
+      efter: { billede: string; billedtekst: string }[];
+    }[];
     afslutOverskrift: string;
     afslutTekst: string;
     afslutKnap: string;

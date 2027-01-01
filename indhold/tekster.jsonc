@@ -52,9 +52,9 @@
         "knap": "Se tømrerarbejde",
         "knapStil": "almindelig",
         "link": "/tomrerarbejde",
-        "billede": "/billeder/tomrer.jpg",
-        "billedtekst": "Boremaskine på et gulv med træspåner",
-        "billedePosition": "center"
+        "billede": "/billeder/foer-efter/par4-efter.jpg",
+        "billedtekst": "Spisesal med rumdeler i træspiler",
+        "billedePosition": "58% 42%"
       },
       {
         "maerke": "Maskinudlejning i {omraade}",
@@ -275,6 +275,46 @@
     "pointeTekst": "Når døren binder, gulvet skal rettes, eller en reparation ikke kan vente, behøver I ikke starte forfra med at finde en håndværker. Opgaven kan gå til den samme kontakt, som allerede kender ejendommen.",
     "billede": "/billeder/tomrer.jpg",
     "billedtekst": "Værktøj på byggeplads — neutralt pladsholderbillede",
+    "foerEfterOverskrift": "Før og efter",
+    "foerEfterIntro": "Et udpluk af vores tømrerarbejde, her fra ombygningen af en butik til restaurant.",
+    "foerLabel": "Før",
+    "efterLabel": "Efter",
+    // Hvert par har ét før-billede og ét eller flere efter-billeder. Ingen kundenavne.
+    "foerEfter": [
+      {
+        "tekst": "Fra råt butikslokale til færdig restaurant",
+        "foer": "/billeder/foer-efter/par1-foer.jpg",
+        "foerTekst": "Råt butikslokale under ombygning",
+        "efter": [
+          { "billede": "/billeder/foer-efter/par1-efter.jpg", "billedtekst": "Færdig restaurant med gulv og siddepladser" }
+        ]
+      },
+      {
+        "tekst": "Bar med grøn marmorfront",
+        "foer": "/billeder/foer-efter/par2-foer.jpg",
+        "foerTekst": "Barreol i reglar",
+        "efter": [
+          { "billede": "/billeder/foer-efter/par2-efter.jpg", "billedtekst": "Færdig bar med grøn marmorfront" }
+        ]
+      },
+      {
+        "tekst": "Bar bygget fra bunden",
+        "foer": "/billeder/foer-efter/par3-foer.jpg",
+        "foerTekst": "Bardisk i reglar og plader",
+        "efter": [
+          { "billede": "/billeder/foer-efter/par3-efter.jpg", "billedtekst": "Færdig bar set fra gæstesiden" },
+          { "billede": "/billeder/foer-efter/par3-efter2.jpg", "billedtekst": "Færdig bar set fra arbejdssiden" }
+        ]
+      },
+      {
+        "tekst": "Rumdeler i træspiler",
+        "foer": "/billeder/foer-efter/par4-foer.jpg",
+        "foerTekst": "Råt lokale med bjælker",
+        "efter": [
+          { "billede": "/billeder/foer-efter/par4-efter.jpg", "billedtekst": "Spisesal med rumdeler i træspiler" }
+        ]
+      }
+    ],
     "afslutOverskrift": "Har I en opgave, eller vil I høre om en fast aftale?",
     "afslutTekst": "Skriv kort, hvad det drejer sig om. Vi vender tilbage.",
     "afslutKnap": "Kontakt os"
