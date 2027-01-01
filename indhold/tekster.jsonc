@@ -34,7 +34,7 @@
     "heroBillede": "/billeder/udeareal.jpg",
     "heroBilledtekst": "Græsplæne ved ejendom — neutralt pladsholderbillede",
 
-    "bannerOverskrift": "En fast aftale, der kan strikkes sammen efter lige præcis de behov, I har",
+    "bannerOverskrift": "En fast aftale, der kan strikkes sammen efter jeres behov",
     "bannerTekst": "Se mere under Ejendomsservice.",
     "bannerKnap": "Gå til Ejendomsservice",
     "bannerBillede": "/billeder/forside-ejendom.jpg",
@@ -59,7 +59,7 @@
     "hvemBilledtekst": "Pladsholder til portræt af ejeren",
 
     "maalgruppeOverskrift": "Til foreninger, udlejere og erhverv",
-    "maalgruppeTekst": "En fast aftale, der kan strikkes sammen efter lige præcis de behov, I har.",
+    "maalgruppeTekst": "En fast aftale, der kan strikkes sammen efter jeres behov.",
     "maalgrupper": [
       {
         "titel": "Boligforeninger og andelsforeninger",
