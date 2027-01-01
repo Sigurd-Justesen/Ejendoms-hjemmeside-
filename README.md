@@ -92,7 +92,7 @@ Brug gerne liggende billeder. Hold filerne små, så siden loader hurtigt på mo
 Her står maskinerne, priserne, depositum og lejebetingelserne.
 
 - Ret pris og depositum, når tallene er kendt. Opfind dem ikke. Lad pladsholderne stå indtil da.
-- Hver pris har et beløb og en enhed: `time`, `dag` eller `weekend`. Minigraveren står til `95 kr.` pr. time inkl. moms, og ukrudtskogeren står til `1.000 kr.` pr. dag inkl. moms. Skriv `"moms": "inkl. moms"` på prisen, så den vises som fx `1.000 kr./dag inkl. moms`.
+- Hver pris har et beløb og en enhed: `time`, `dag` eller `weekend`. Minigraveren står til `95 kr.` pr. time inkl. moms, ukrudtskogeren står til `1.000 kr.` pr. dag inkl. moms, og tagrenderenseren står til `800 kr.` pr. dag inkl. moms. Skriv `"moms": "inkl. moms"` på prisen, så den vises som fx `1.000 kr./dag inkl. moms`.
 - Hvis moms ikke er afklaret, så lad `momsNote` stå som pladsholder. Sæt `momsNote` til `""`, når moms er skrevet på prisen.
 - Minigraverens minimumsleje står som `Minimum 1 dag (8 timer) = 760 kr.` og `minimumTimer` er `8`. Formularen accepterer ikke færre end 8 timer for den maskine.
 - For andre maskiner kan `minimumsleje` være en pladsholder. Sæt `minimumTimer` til `0`, hvis der ikke er et minimum.

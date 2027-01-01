@@ -20,8 +20,8 @@
     "omBeskrivelse": "Lokal ejendomsservice i {omraade} med fokus på udearealer og trappevask. Én fast kontakt til både drift og håndværk.",
     "kontaktTitel": "Kontakt | tilbud på fast ejendomsservice i {omraade}",
     "kontaktBeskrivelse": "Skriv efter et uforpligtende tilbud på en fast aftale om udearealer og trappevask i {omraade}.",
-    "maskinTitel": "Maskinudlejning i {omraade} | minigraver og ukrudtskoger",
-    "maskinBeskrivelse": "Forespørg leje af minigraver og Purewash xWeed ukrudtskoger hos {navn}. Ukrudtskogeren bekæmper ukrudt uden sprøjtemidler. Ingen onlinebetaling. Vi bekræfter selv, om maskinen er ledig."
+    "maskinTitel": "Maskinudlejning i {omraade} | minigraver, ukrudtskoger og tagrenderenser",
+    "maskinBeskrivelse": "Forespørg leje af minigraver, Purewash xWeed ukrudtskoger og tagrenderenser hos {navn}. Tagrenderenseren kan nå tagrender op til 5. sal. Ingen onlinebetaling. Vi bekræfter selv, om maskinen er ledig."
   },
 
   "forside": {
@@ -47,7 +47,7 @@
     "tomrerBannerBilledtekst": "Værktøj på byggeplads — neutralt pladsholderbillede",
 
     "maskinBannerOverskrift": "Maskinudlejning",
-    "maskinBannerTekst": "Minigraver, ukrudtskoger – se mere under udlejning.",
+    "maskinBannerTekst": "Minigraver, ukrudtskoger, tagrenderenser – se mere under udlejning.",
     "maskinBannerKnap": "Gå til Maskinudlejning",
     "maskinBannerBillede": "/billeder/vaerktoj.jpg",
     "maskinBannerBilledtekst": "Værktøj — neutralt pladsholderbillede",

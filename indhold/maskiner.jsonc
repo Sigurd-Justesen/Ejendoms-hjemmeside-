@@ -23,7 +23,7 @@
   "side": {
     "maerke": "Maskinudlejning",
     "titel": "Lej en maskine",
-    "intro": "Vi udlejer egne maskiner, blandt andet minigraver og Purewash xWeed ukrudtskoger. Send en forespørgsel med de datoer, du ønsker. Der er ingen onlinebetaling og ingen automatisk booking. Vi bekræfter selv, om maskinen er ledig.",
+    "intro": "Vi udlejer egne maskiner, blandt andet minigraver, Purewash xWeed ukrudtskoger og tagrenderenser. Send en forespørgsel med de datoer, du ønsker. Der er ingen onlinebetaling og ingen automatisk booking. Vi bekræfter selv, om maskinen er ledig.",
     "prisLabel": "Pris",
     "enhedTime": "time",
     "enhedDag": "dag",
@@ -98,6 +98,25 @@
       ],
       "priser": [
         { "beloeb": "1.000 kr.", "enhed": "dag", "moms": "inkl. moms" }
+      ],
+      // Moms er afklaret: dagsprisen er inkl. moms. Lad "momsNote" være tom.
+      "momsNote": "",
+      "minimumsleje": "[Minimumsleje]",
+      "minimumTimer": 0,
+      "depositum": "[Depositum]",
+      "visPaaSiden": true
+    },
+    {
+      "id": "tagrenderenser",
+      "navn": "Tagrenderenser",
+      "beskrivelse": "Tagrenderenseren kan nå tagrender helt op til 5. sal, så tagrender kan renses fra jorden uden stillads eller lift. Skriv i forespørgslen, hvor og hvornår den skal bruges.",
+      "billede": "/billeder/maskine-pladsholder.svg",
+      "billedtekst": "Pladsholder til billede af tagrenderenseren",
+      "noegledata": [
+        { "label": "Rækkevidde", "vaerdi": "Op til 5. sal" }
+      ],
+      "priser": [
+        { "beloeb": "800 kr.", "enhed": "dag", "moms": "inkl. moms" }
       ],
       // Moms er afklaret: dagsprisen er inkl. moms. Lad "momsNote" være tom.
       "momsNote": "",
