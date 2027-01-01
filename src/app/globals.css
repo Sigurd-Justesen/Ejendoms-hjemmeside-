@@ -8,7 +8,9 @@
   --accent-hover: #264c39;
   --accent-soft: #e7efe9;
   --wood: #c4a574;
+  --wood-hover: #b89563;
   --wood-dark: #8a6840;
+  --wood-ink: #12241e;
   --cream: #f6f1e8;
   --paper: #faf8f4;
   --ink: #1c1915;
@@ -177,13 +179,14 @@ main a:focus-visible {
 }
 
 .knap-lys {
-  background: #fff;
-  color: var(--accent);
+  background: var(--wood);
+  color: var(--wood-ink);
 }
 
 .knap-lys:hover {
-  background: #f7f4ee;
-  color: var(--accent-hover);
+  background: var(--wood-hover);
+  color: var(--wood-ink);
+  box-shadow: 0 8px 18px rgba(138, 104, 64, 0.22);
 }
 
 .hero {

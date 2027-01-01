@@ -68,7 +68,9 @@ Tømrerydelserne står nederst i samme fil under `tomrerarbejde`.
 
 ## Farve og udtryk
 
-Accentfarven står i `src/app/globals.css` som `--accent`. Den bruges på knapper, links og små detaljer. Nu er den dyb skovgrøn, `#2f5d46`. Alternativet var en varm trætone, fx `#8a6840`. Hvis farven skiftes, så ret også `--accent-hover` til en lidt mørkere tone, og tjek at hvid tekst på knapperne stadig kan læses.
+Accentfarven står i `src/app/globals.css` som `--accent`. Den bruges på knapper, links og små detaljer. Nu er den dyb skovgrøn, `#2f5d46`. Hvis farven skiftes, så ret også `--accent-hover` til en lidt mørkere tone, og tjek at hvid tekst på knapperne stadig kan læses.
+
+Tilbudsknapperne, altså "Få et uforpligtende tilbud …", bruger den tidligere træfarve. Den står som `--wood`, `#c4a574`, med mørk tekst `--wood-ink` og hover `--wood-hover`. Øvrige knapper bliver ved med at være skovgrønne.
 
 Sidens baggrund er den varme off-white `--paper`, `#faf8f4`.
 
