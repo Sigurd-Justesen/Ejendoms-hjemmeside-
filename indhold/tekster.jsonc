@@ -40,9 +40,9 @@
         "knap": "Få et uforpligtende tilbud på en serviceaftale",
         "knapStil": "tilbud",
         "link": "/kontakt",
-        "billede": "/billeder/udeareal.jpg",
-        "billedtekst": "Græsplæne ved ejendom — neutralt pladsholderbillede",
-        "billedePosition": "center"
+        "billede": "/billeder/forside-have.jpg",
+        "billedtekst": "Velholdt græsplæne i en gård med blomstrende træ og etageejendom",
+        "billedePosition": "40% 36%"
       },
       {
         "maerke": "Tømrerarbejde i {omraade}",

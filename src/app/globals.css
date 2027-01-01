@@ -587,6 +587,14 @@ main a:not(.knap) {
   object-position: center 4%;
 }
 
+.kort img[src$="snerydning.jpg"] {
+  object-position: center 48%;
+}
+
+.kort img[src$="gaardmand.jpg"] {
+  object-position: center 42%;
+}
+
 .kort.maskin-kort img[src$="tagrenderens.jpg"] {
   height: 440px;
   object-position: center 2%;

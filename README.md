@@ -93,6 +93,12 @@ Tagrenderenserens billede er ejerens eget foto og ligger som `public/billeder/ta
 
 Ukrudtskogerens billede er også ejerens eget foto. Den gennemsigtige fil ligger som `public/billeder/ukrudtskoger.png` og bruges på Maskinudlejning. Samme maskine på den varme baggrund `#faf8f4` ligger som `public/billeder/ukrudtskoger-lys.jpg`. På maskinkortet vises den gennemsigtige fil uden beskæring, centreret på den lyse baggrund, så hele maskinen ses.
 
+Hero-slide 1 på forsiden bruger ejerens eget foto `public/billeder/forside-have.jpg`. `udeareal.jpg` bliver liggende, fordi det stadig bruges ved ydelsen Udearealer.
+
+Snerydning bruger ejerens eget foto `public/billeder/snerydning.jpg` i `indhold/ydelser.jsonc`. Beskæringen er sat, så det ryddede fortov og etageejendommen ses.
+
+Gårdmandsservice bruger ejerens eget foto `public/billeder/gaardmand.jpg` i `indhold/ydelser.jsonc`. Beskæringen er sat, så belægningssten, støttemur, krukker og grønt ses. `have.jpg` bliver liggende i mappen.
+
 På forsiden står hero-billederne i `indhold/tekster.jsonc` under `heroSlides`, feltet `billede`. Billederne ved siden af de tre kategorier står samme sted under `bannerBillede`, `tomrerBannerBillede` og `maskinBannerBillede`. Skift dem ved at lægge et nyt billede i `public/billeder` og rette stien. Teksterne står under `bannerOverskrift`, `tomrerBannerOverskrift` og `maskinBannerOverskrift`. Under Maskinudlejning er den korte linje `maskinBannerTekst`.
 
 Portrættet i rubrikken "Hvem er vi" står i `indhold/tekster.jsonc` under `hvemBillede`. Indtil ejerens eget billede er klar, vises en neutral pladsholder med initialerne SJ. Læg portrættet i `public/billeder`, fx `ejer.jpg`, og ret `hvemBillede` til `"/billeder/ejer.jpg"`. Overskriften og den korte tekst står under `hvemOverskrift` og `hvemTekst`.
