@@ -36,32 +36,47 @@ export default function Forside() {
       </section>
 
       <section className="sektion">
-        <h2>{t.bannerOverskrift}</h2>
-        <p className="lead">{t.bannerTekst}</p>
-        <div className="knap-raekke">
-          <Link className="knap" href="/ejendomsservice">
-            {t.bannerKnap}
-          </Link>
+        <div className="kategori">
+          <div>
+            <h2>{t.bannerOverskrift}</h2>
+            <p className="lead">{t.bannerTekst}</p>
+            <div className="knap-raekke">
+              <Link className="knap" href="/ejendomsservice">
+                {t.bannerKnap}
+              </Link>
+            </div>
+          </div>
+          <img src={t.bannerBillede} alt={t.bannerBilledtekst} />
         </div>
       </section>
 
       <section className="sektion baand">
-        <h2>{t.tomrerBannerOverskrift}</h2>
-        <p className="lead">{t.tomrerBannerTekst}</p>
-        <div className="knap-raekke">
-          <Link className="knap" href="/tomrerarbejde">
-            {t.tomrerBannerKnap}
-          </Link>
+        <div className="kategori kategori-omvendt">
+          <div>
+            <h2>{t.tomrerBannerOverskrift}</h2>
+            <p className="lead">{t.tomrerBannerTekst}</p>
+            <div className="knap-raekke">
+              <Link className="knap" href="/tomrerarbejde">
+                {t.tomrerBannerKnap}
+              </Link>
+            </div>
+          </div>
+          <img src={t.tomrerBannerBillede} alt={t.tomrerBannerBilledtekst} />
         </div>
       </section>
 
       <section className="sektion">
-        <h2>{t.maskinBannerOverskrift}</h2>
-        <p className="lead">{t.maskinBannerTekst}</p>
-        <div className="knap-raekke">
-          <Link className="knap" href="/maskinudlejning">
-            {t.maskinBannerKnap}
-          </Link>
+        <div className="kategori">
+          <div>
+            <h2>{t.maskinBannerOverskrift}</h2>
+            <p className="lead">{t.maskinBannerTekst}</p>
+            <div className="knap-raekke">
+              <Link className="knap" href="/maskinudlejning">
+                {t.maskinBannerKnap}
+              </Link>
+            </div>
+          </div>
+          <img src={t.maskinBannerBillede} alt={t.maskinBannerBilledtekst} />
         </div>
       </section>
 

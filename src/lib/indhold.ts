@@ -80,12 +80,18 @@ export type Tekster = {
     bannerOverskrift: string;
     bannerTekst: string;
     bannerKnap: string;
+    bannerBillede: string;
+    bannerBilledtekst: string;
     tomrerBannerOverskrift: string;
     tomrerBannerTekst: string;
     tomrerBannerKnap: string;
+    tomrerBannerBillede: string;
+    tomrerBannerBilledtekst: string;
     maskinBannerOverskrift: string;
     maskinBannerTekst: string;
     maskinBannerKnap: string;
+    maskinBannerBillede: string;
+    maskinBannerBilledtekst: string;
     maalgruppeOverskrift: string;
     maalgruppeTekst: string;
     maalgrupper: { titel: string; tekst: string }[];

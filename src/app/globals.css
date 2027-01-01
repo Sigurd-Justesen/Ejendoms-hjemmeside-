@@ -202,6 +202,22 @@ h3 { font-size: 1.25rem; }
 
 .sektion { padding: 72px 0; }
 
+.kategori {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.kategori img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.kategori-omvendt img { order: -1; }
+
 .sektion-smal { width: min(800px, calc(100% - 32px)); }
 
 .baand { background: var(--cream); }
@@ -557,8 +573,14 @@ h3 { font-size: 1.25rem; }
 .fod-note { color: #cbbfae; font-size: 0.92rem; }
 
 @media (max-width: 900px) {
-  .gitter, .trin, .hvorfor, .split, .kontakt-gitter, .fod-indre, .formular, .maalgruppe-gitter, .maskin-gitter, .ydelser-fremhaevet, .hovedfokus {
+  .gitter, .trin, .hvorfor, .split, .kategori, .kontakt-gitter, .fod-indre, .formular, .maalgruppe-gitter, .maskin-gitter, .ydelser-fremhaevet, .hovedfokus {
     grid-template-columns: 1fr;
+  }
+
+  .kategori img,
+  .kategori-omvendt img {
+    order: -1;
+    height: 240px;
   }
 
   .maskin-kort .knap { scroll-margin-bottom: 24px; }
