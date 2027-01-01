@@ -559,81 +559,54 @@ h3 { font-size: 1.25rem; }
 
 .kun-mobil { display: none; }
 
-.mobil-liste {
+.tilbud-gitter {
   display: grid;
-  gap: 8px;
-  margin-top: 16px;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 18px;
+  margin-top: 24px;
 }
 
-.mobil-fold {
+.tilbud-kort {
   background: white;
   border: 1px solid var(--line);
-  border-radius: 12px;
-}
-
-.mobil-fold-knap {
-  width: 100%;
+  border-radius: 18px;
+  padding: 24px;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 12px;
-  padding: 12px 14px;
-  border: 0;
-  background: transparent;
-  font: inherit;
-  font-weight: 700;
-  text-align: left;
-  color: var(--ink);
-  cursor: pointer;
 }
 
-.mobil-fold-krop {
-  padding: 0 14px 12px;
+.tilbud-kort p { margin: 0; color: var(--muted); }
+
+.tilbud-kort .knap { margin-top: auto; }
+
+.tilbud-kort-hoved {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--cream);
 }
 
-.mobil-fold-krop p { margin: 0; color: var(--muted); }
+.tilbud-kort-hoved p { color: #e7efe9; }
 
-.hero-logo { display: none; }
+.maalgruppe-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+}
 
-@media (min-width: 901px) {
-  .top-forside:not(.top-rullet) {
-    background: transparent;
-    border-bottom-color: transparent;
-    backdrop-filter: none;
-  }
-
-  .top-forside:not(.top-rullet) .logo {
-    visibility: hidden;
-  }
-
-  .top-forside:not(.top-rullet) .menu a {
-    color: var(--cream);
-  }
-
-  .top-forside:not(.top-rullet) .menu a.aktiv {
-    background: rgba(255, 253, 249, 0.16);
-  }
-
-  .hero {
-    margin-top: -78px;
-    min-height: calc(78vh + 78px);
-  }
-
-  .hero::before {
-    background: linear-gradient(180deg, rgba(18, 36, 30, 0.5), rgba(18, 36, 30, 0.84));
-  }
-
-  .hero-logo {
-    display: block;
-    height: 124px;
-    width: auto;
-    max-width: min(520px, 100%);
-    margin: 0 0 22px;
-  }
+.maalgruppe-tags li {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 14px;
 }
 
 @media (max-width: 900px) {
-  .gitter, .trin, .hvorfor, .split, .kontakt-gitter, .fod-indre, .formular, .maalgruppe-gitter, .maskin-gitter, .ydelser-fremhaevet, .hovedfokus {
+  .gitter, .trin, .hvorfor, .split, .kontakt-gitter, .fod-indre, .formular, .maalgruppe-gitter, .maskin-gitter, .ydelser-fremhaevet, .hovedfokus, .tilbud-gitter {
     grid-template-columns: 1fr;
   }
 
@@ -688,53 +661,11 @@ h3 { font-size: 1.25rem; }
 @media (max-width: 767px) {
   .kun-desktop { display: none !important; }
   .kun-mobil { display: block; }
-  .kun-mobil.mobil-liste { display: grid; }
-
-  .top-indre { min-height: 68px; }
 
   .logo-billede {
     height: 52px;
     max-width: min(210px, calc(100vw - 156px));
   }
 
-  .menu { top: 64px; }
-
-  .hero {
-    min-height: 0;
-    margin-top: 0;
-  }
-
-  .hero-indre { padding: 28px 0 22px; }
-
-  .hero h1 { font-size: 1.85rem; }
-  .hero p, .lead { font-size: 1rem; }
-
-  h1 { font-size: 1.85rem; }
-  h2 { font-size: 1.4rem; }
-  h3 { font-size: 1.08rem; }
-
-  .hero-knapper {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-    margin-top: 16px;
-  }
-
-  .hero-knapper .knap-lys {
-    width: 100%;
-  }
-
-  .sektion { padding: 28px 0; }
-  .side-top { padding: 28px 0 22px; }
-  .ovrige-overskrift { margin-top: 22px; }
-  .maalgruppe-gitter, .ydelser-fremhaevet, .gitter, .hovedfokus, .hvorfor, .trin {
-    margin-top: 14px;
-    gap: 8px;
-  }
-
-  .liste { margin-top: 10px; }
-  .liste li { margin: 4px 0; }
-  .frekvens-note { margin-top: 12px; }
-  .afslut { padding: 22px; border-radius: 18px; }
-  .knap-raekke { margin-top: 14px; }
+  .menu { top: 74px; }
 }

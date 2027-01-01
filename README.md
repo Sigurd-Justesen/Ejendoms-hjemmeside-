@@ -40,7 +40,7 @@ Når telefonnummeret er udfyldt, kan man ringe ved at trykke på nummeret i menu
 
 Filen er delt op efter side: forside, ejendomsservice, tømrerarbejde, om os og kontakt. Indholdet om den faste aftale, herunder hvor ofte vi kommer, de fire trin og fordelene, står under `ejendomsservice`. Den gamle adresse `/faste-aftaler` sender videre til `/ejendomsservice`. Ret den sætning, du vil ændre.
 
-På forsiden er `heroTekst` den fulde sætning på desktop. `heroTekstMobil` er den kortere sætning, der vises på mobil.
+På forsiden er `heroTekst` den fulde sætning på desktop. `heroTekstMobil` er den kortere sætning, der vises på mobil. Oversigten "Det tilbyder vi" står under `tilbud`. De længere tekster om målgrupper, ydelser og fordele står stadig i filen og vises på Ejendomsservice og Tømrerarbejde.
 
 `{omraade}`, `{navn}`, `{slogan}` og `{ejer}` bliver automatisk erstattet med oplysningerne fra `firma.jsonc`. Lad dem stå.
 

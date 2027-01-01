@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Afslutning } from "@/components/Afslutning";
-import { MobilFold } from "@/components/MobilFold";
 import { hentTekster, hentYdelser } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
@@ -29,48 +28,49 @@ export default function EjendomsserviceSide() {
       </section>
 
       <section className="sektion">
-        <div className="ydelser-fremhaevet kun-desktop">
+        <h2>{forside.ydelserOverskrift}</h2>
+        <p className="lead">{forside.ydelserTekst}</p>
+        <div className="ydelser-fremhaevet">
           {fremhaevede.map((ydelse) => (
             <article className="kort kort-fremhaevet" key={ydelse.id}>
               {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
               <div className="kort-tekst">
-                <h2>{ydelse.titel}</h2>
+                <h3>{ydelse.titel}</h3>
                 <p>{ydelse.tekst}</p>
               </div>
             </article>
           ))}
         </div>
-        <div className="kun-mobil mobil-liste">
-          {fremhaevede.map((ydelse) => (
-            <MobilFold key={ydelse.id} titel={ydelse.titel}>
-              <p>{ydelse.tekst}</p>
-            </MobilFold>
-          ))}
-        </div>
         <h2 className="ovrige-overskrift">{forside.ovrigeYdelserOverskrift}</h2>
-        <div className="gitter kun-desktop">
+        <div className="gitter">
           {ovrige.map((ydelse) => (
             <article className="kort" key={ydelse.id}>
               {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
               <div className="kort-tekst">
-                <h2>{ydelse.titel}</h2>
+                <h3>{ydelse.titel}</h3>
                 <p>{ydelse.tekst}</p>
               </div>
             </article>
           ))}
         </div>
-        <div className="kun-mobil mobil-liste">
-          {ovrige.map((ydelse) => (
-            <MobilFold key={ydelse.id} titel={ydelse.titel}>
-              <p>{ydelse.tekst}</p>
-            </MobilFold>
+      </section>
+
+      <section className="sektion baand">
+        <h2>{forside.maalgruppeOverskrift}</h2>
+        <p className="lead">{forside.maalgruppeTekst}</p>
+        <div className="maalgruppe-gitter">
+          {forside.maalgrupper.map((gruppe) => (
+            <article key={gruppe.titel}>
+              <h3>{gruppe.titel}</h3>
+              <p>{gruppe.tekst}</p>
+            </article>
           ))}
         </div>
       </section>
 
-      <section className="sektion baand" id="hvor-ofte">
+      <section className="sektion" id="hvor-ofte">
         <h2>{t.frekvensOverskrift}</h2>
-        <div className="hovedfokus kun-desktop">
+        <div className="hovedfokus">
           {t.frekvens.map((punkt) => (
             <article key={punkt.titel}>
               <h3>{punkt.titel}</h3>
@@ -78,19 +78,13 @@ export default function EjendomsserviceSide() {
             </article>
           ))}
         </div>
-        <div className="kun-mobil mobil-liste">
-          {t.frekvens.map((punkt) => (
-            <MobilFold key={punkt.titel} titel={punkt.titel}>
-              <p>{punkt.tekst}</p>
-            </MobilFold>
-          ))}
-        </div>
         <p className="lead frekvens-note">{t.frekvensNote}</p>
       </section>
 
-      <section className="sektion" id="saadan-foregaar">
+      <section className="sektion baand" id="saadan-foregaar">
         <h2>{t.trinOverskrift}</h2>
-        <div className="trin kun-desktop">
+        <p className="lead">{forside.aftaleTekst}</p>
+        <div className="trin">
           {t.trin.map((trin) => (
             <article key={trin.nummer}>
               <p className="nummer">{trin.nummer}</p>
@@ -99,22 +93,27 @@ export default function EjendomsserviceSide() {
             </article>
           ))}
         </div>
-        <div className="kun-mobil mobil-liste">
-          {t.trin.map((trin) => (
-            <MobilFold key={trin.nummer} titel={`${trin.nummer}. ${trin.titel}`}>
-              <p>{trin.tekst}</p>
-            </MobilFold>
-          ))}
-        </div>
       </section>
 
-      <section className="sektion baand">
+      <section className="sektion">
         <h2>{t.fordeleOverskrift}</h2>
         <ul className="liste">
           {t.fordele.map((fordel) => (
             <li key={fordel}>{fordel}</li>
           ))}
         </ul>
+      </section>
+
+      <section className="sektion baand">
+        <h2>{forside.hvorforOverskrift}</h2>
+        <div className="hvorfor">
+          {forside.hvorfor.map((punkt) => (
+            <article key={punkt.titel}>
+              <h3>{punkt.titel}</h3>
+              <p>{punkt.tekst}</p>
+            </article>
+          ))}
+        </div>
       </section>
 
       <Afslutning overskrift={t.afslutOverskrift} tekst={t.afslutTekst} knap={t.afslutKnap} />
