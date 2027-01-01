@@ -92,6 +92,10 @@ export type Tekster = {
     maskinBannerKnap: string;
     maskinBannerBillede: string;
     maskinBannerBilledtekst: string;
+    hvemOverskrift: string;
+    hvemTekst: string;
+    hvemBillede: string;
+    hvemBilledtekst: string;
     maalgruppeOverskrift: string;
     maalgruppeTekst: string;
     maalgrupper: { titel: string; tekst: string }[];

@@ -46,11 +46,17 @@
     "tomrerBannerBillede": "/billeder/tomrer.jpg",
     "tomrerBannerBilledtekst": "Værktøj på byggeplads — neutralt pladsholderbillede",
 
-    "maskinBannerOverskrift": "Minigraver og ukrudtskoger til leje",
-    "maskinBannerTekst": "Se mere under Maskinudlejning.",
+    "maskinBannerOverskrift": "Maskinudlejning",
+    "maskinBannerTekst": "Minigraver, ukrudtskoger – se mere under udlejning.",
     "maskinBannerKnap": "Gå til Maskinudlejning",
     "maskinBannerBillede": "/billeder/vaerktoj.jpg",
     "maskinBannerBilledtekst": "Værktøj — neutralt pladsholderbillede",
+
+    "hvemOverskrift": "Hvem er vi",
+    "hvemTekst": "Bag {navn} står {ejer}, tømrer. Jeg er selv med ude på opgaverne, så I har én fast kontakt, der kender jeres ejendom. Vi dækker {omraade}.",
+    // Portræt af ejeren. Skift stien, når det rigtige billede ligger i public/billeder.
+    "hvemBillede": "/billeder/ejer-pladsholder.svg",
+    "hvemBilledtekst": "Pladsholder til portræt af ejeren",
 
     "maalgruppeOverskrift": "Til foreninger, udlejere og erhverv",
     "maalgruppeTekst": "En fast aftale, der kan strikkes sammen efter lige præcis de behov, I har.",
