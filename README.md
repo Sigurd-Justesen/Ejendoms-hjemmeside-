@@ -85,7 +85,7 @@ Sådan skifter du et billede:
 1. Læg den nye billedfil i `public/billeder`.
 2. Skriv filnavnet i den indholdsfil, hvor billedet bruges, fx `"/billeder/mit-foto.jpg"`.
 
-Billedet ved Tømrerarbejde på forsiden er `public/billeder/tomrer-2.jpg`. Det er hentet fra Unsplash: foto af Craft Kitties, "Person marking wooden board with pencil", https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI. Unsplash-licensen tillader gratis kommerciel brug: https://unsplash.com/license.
+Billedet ved Tømrer på forsiden er ejerens eget foto `public/billeder/terrasse.jpg`. Hero-slide 2 bruger stadig `public/billeder/foer-efter/par4-efter.jpg`.
 
 Minigraverens billede er ejerens eget foto og ligger som `public/billeder/minigraver.jpg`. Det bruges både på Maskinudlejning og ved Maskinudlejning-sektionen på forsiden.
 
