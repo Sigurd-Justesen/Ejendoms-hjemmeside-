@@ -208,6 +208,8 @@ main a:focus-visible {
   opacity: 0;
   transition: opacity 700ms ease;
   pointer-events: none;
+  filter: none;
+  backdrop-filter: none;
 }
 
 .hero-slide.aktiv {
@@ -220,7 +222,22 @@ main a:focus-visible {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(18, 36, 30, 0.28), rgba(18, 36, 30, 0.82));
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 28, 22, 0.76) 0%,
+      rgba(12, 28, 22, 0.64) 38%,
+      rgba(12, 28, 22, 0.44) 60%,
+      rgba(12, 28, 22, 0.14) 78%,
+      rgba(12, 28, 22, 0) 90%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(12, 28, 22, 0) 28%,
+      rgba(12, 28, 22, 0.22) 54%,
+      rgba(12, 28, 22, 0.56) 100%
+    );
 }
 
 .hero-indre {
@@ -228,6 +245,20 @@ main a:focus-visible {
   padding: 72px 0 72px;
   max-width: 760px;
   margin-left: max(16px, calc((100% - 1120px) / 2));
+  background: none;
+  backdrop-filter: none;
+  filter: none;
+}
+
+.hero .maerke,
+.hero h1,
+.hero .hero-titel,
+.hero-indre p {
+  text-shadow: 0 1px 1px rgba(8, 18, 14, 0.88), 0 2px 10px rgba(8, 18, 14, 0.5);
+}
+
+.hero .maerke {
+  color: #fffdf9;
 }
 
 .hero .hero-titel {
@@ -900,6 +931,23 @@ main a:not(.knap) {
   .menu.aaben { display: flex; }
 
   .hero { min-height: 70vh; }
+
+  .hero-slide::before {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(12, 28, 22, 0) 12%,
+        rgba(12, 28, 22, 0.42) 32%,
+        rgba(12, 28, 22, 0.68) 62%,
+        rgba(12, 28, 22, 0.74) 100%
+      ),
+      linear-gradient(
+        90deg,
+        rgba(12, 28, 22, 0.46) 0%,
+        rgba(12, 28, 22, 0.34) 68%,
+        rgba(12, 28, 22, 0.24) 100%
+      );
+  }
   .split .billede-ramme img { height: 240px; }
   .sektion { padding: 52px 0; }
 }

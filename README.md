@@ -93,7 +93,7 @@ Tagrenderenserens billede er ejerens eget foto og ligger som `public/billeder/ta
 
 Ukrudtskogerens billede er også ejerens eget foto. Den gennemsigtige fil ligger som `public/billeder/ukrudtskoger.png` og bruges på Maskinudlejning. Samme maskine på den varme baggrund `#faf8f4` ligger som `public/billeder/ukrudtskoger-lys.jpg`. På maskinkortet vises den gennemsigtige fil uden beskæring, centreret på den lyse baggrund, så hele maskinen ses.
 
-Hero-slide 1 på forsiden bruger ejerens eget foto `public/billeder/forside-have.jpg`. `udeareal.jpg` bliver liggende, fordi det stadig bruges ved ydelsen Udearealer.
+Hero-slide 1 på forsiden bruger ejerens lysere gårdfoto `public/billeder/forside-have.jpg`. Overlayet er en blød gradient bag teksten, så resten af billedet står lyst og skarpt. `udeareal.jpg` bliver liggende, fordi det stadig bruges ved ydelsen Udearealer.
 
 Snerydning bruger ejerens eget foto `public/billeder/snerydning.jpg` i `indhold/ydelser.jsonc`. Beskæringen er sat, så det ryddede fortov og etageejendommen ses.
 
