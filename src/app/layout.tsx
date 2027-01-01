@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { RingNu } from "@/components/RingNu";
 import { hentFirma, hentTekster, telefonLink } from "@/lib/indhold";
 import "./globals.css";
 
@@ -54,7 +53,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header firma={firma} />
         <main id="indhold">{children}</main>
         <Footer firma={firma} />
-        <RingNu firma={firma} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

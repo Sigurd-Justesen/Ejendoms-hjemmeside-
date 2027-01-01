@@ -32,7 +32,7 @@ Telefon, CVR og adresse er udfyldt. E-mail står stadig som pladsholderen `[E-ma
 
 Området rettes ét sted, i feltet `omraade`. Det bliver brugt i overskrifter, footer og søgetekster.
 
-Når telefonnummeret er udfyldt, ringer knappen `Ring nu` på mobil til det nummer. Indtil da fører knappen til kontaktsiden.
+Når telefonnummeret er udfyldt, kan man ringe ved at trykke på nummeret i menuen, i footeren og på kontaktsiden.
 
 ## Tekster på siderne
 
