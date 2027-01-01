@@ -85,6 +85,8 @@ Billedet ved Tømrerarbejde på forsiden er `public/billeder/tomrer-2.jpg`. Det 
 
 Minigraverens billede er ejerens eget foto og ligger som `public/billeder/minigraver.jpg`. Det bruges både på Maskinudlejning og ved Maskinudlejning-sektionen på forsiden.
 
+Ukrudtskogerens billede er også ejerens eget foto. Den gennemsigtige fil ligger som `public/billeder/ukrudtskoger.png` og bruges på Maskinudlejning. Samme maskine på den varme baggrund `#faf8f4` ligger som `public/billeder/ukrudtskoger-lys.jpg`. På maskinkortet vises den gennemsigtige fil uden beskæring, centreret på den lyse baggrund, så hele maskinen ses.
+
 På forsiden står billedstien i `indhold/tekster.jsonc` under `heroBillede`. Billederne ved siden af de tre kategorier står samme sted under `bannerBillede`, `tomrerBannerBillede` og `maskinBannerBillede`. Skift dem ved at lægge et nyt billede i `public/billeder` og rette stien. Teksterne står under `bannerOverskrift`, `tomrerBannerOverskrift` og `maskinBannerOverskrift`. Under Maskinudlejning er den korte linje `maskinBannerTekst`.
 
 Portrættet i rubrikken "Hvem er vi" står i `indhold/tekster.jsonc` under `hvemBillede`. Indtil ejerens eget billede er klar, vises en neutral pladsholder med initialerne SJ. Læg portrættet i `public/billeder`, fx `ejer.jpg`, og ret `hvemBillede` til `"/billeder/ejer.jpg"`. Overskriften og den korte tekst står under `hvemOverskrift` og `hvemTekst`.

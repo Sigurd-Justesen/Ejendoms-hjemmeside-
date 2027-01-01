@@ -475,6 +475,17 @@ main a:not(.knap) {
   object-position: center 42%;
 }
 
+.kort.maskin-kort img[src$="ukrudtskoger.png"] {
+  object-fit: contain;
+  object-position: center;
+  background: var(--paper);
+  padding: 14px 18px;
+}
+
+.kort:hover img[src$="ukrudtskoger.png"] {
+  transform: none;
+}
+
 .kort-tekst { padding: 18px; }
 
 .kort p, .muted { color: var(--muted); }

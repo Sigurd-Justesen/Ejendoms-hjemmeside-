@@ -91,8 +91,8 @@
       "id": "ukrudtsbraender",
       "navn": "Purewash xWeed ukrudtskoger",
       "beskrivelse": "Purewash xWeed er en ukrudtskoger. Den bekæmper ukrudt på en grønnere og sundere måde uden sprøjtemidler eller kemi, og den holder ukrudtet nede i længere tid end fx mekanisk ukrudtsbekæmpelse. Skriv i forespørgslen, hvor og hvornår den skal bruges.",
-      "billede": "/billeder/maskine-pladsholder.svg",
-      "billedtekst": "Pladsholder til billede af ukrudtskogeren",
+      "billede": "/billeder/ukrudtskoger.png",
+      "billedtekst": "Purewash xWeed ukrudtskoger",
       "noegledata": [
         { "label": "Nøgledata", "vaerdi": "[Nøgledata]" }
       ],
