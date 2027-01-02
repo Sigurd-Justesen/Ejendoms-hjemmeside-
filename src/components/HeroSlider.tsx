@@ -16,7 +16,7 @@ export type HeroSlide = {
   billedePosition: string;
 };
 
-const SKIFT_MS = 6000;
+const SKIFT_MS = 8000;
 
 export function HeroSlider({
   slides,
@@ -29,21 +29,25 @@ export function HeroSlider({
 }) {
   const [aktiv, setAktiv] = useState(0);
   const [pause, setPause] = useState(false);
+  const [rundeFaerdig, setRundeFaerdig] = useState(false);
+  const autoSkift = useRef(0);
   const startX = useRef<number | null>(null);
   const startY = useRef<number | null>(null);
 
   useEffect(() => {
-    if (slides.length < 2 || pause) return;
+    if (rundeFaerdig || slides.length < 2 || pause) return;
     const medie = window.matchMedia("(prefers-reduced-motion: reduce)");
     if (medie.matches) return;
 
     const id = window.setInterval(() => {
       if (document.hidden) return;
       setAktiv((nu) => (nu + 1) % slides.length);
+      autoSkift.current += 1;
+      if (autoSkift.current >= slides.length) setRundeFaerdig(true);
     }, SKIFT_MS);
 
     return () => window.clearInterval(id);
-  }, [pause, slides.length, aktiv]);
+  }, [pause, rundeFaerdig, slides.length, aktiv]);
 
   function gaaTil(index: number) {
     setAktiv((index + slides.length) % slides.length);
