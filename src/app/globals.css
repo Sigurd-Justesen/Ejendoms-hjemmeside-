@@ -773,6 +773,95 @@ main a:not(.knap) {
 
 .side-top h1 { font-size: clamp(2rem, 4vw, 3.2rem); }
 
+.side-top-foto {
+  position: relative;
+  min-height: 66vh;
+  display: grid;
+  align-items: end;
+  overflow: hidden;
+  padding: 0;
+  color: #fffdf9;
+  background: var(--green-deep);
+}
+
+.side-top-foto > img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.side-top-foto::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 28, 22, 0.76) 0%,
+      rgba(12, 28, 22, 0.64) 38%,
+      rgba(12, 28, 22, 0.44) 60%,
+      rgba(12, 28, 22, 0.14) 78%,
+      rgba(12, 28, 22, 0) 90%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(12, 28, 22, 0) 28%,
+      rgba(12, 28, 22, 0.22) 54%,
+      rgba(12, 28, 22, 0.56) 100%
+    );
+}
+
+.side-top-foto-tekst {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+  margin-left: max(16px, calc((100% - 1120px) / 2));
+  margin-right: auto;
+  padding: 48px 0 52px;
+}
+
+.side-top-foto .lead,
+.side-top-foto h1,
+.side-top-foto .maerke {
+  color: #fffdf9;
+  text-shadow: 0 1px 1px rgba(8, 18, 14, 0.88), 0 2px 10px rgba(8, 18, 14, 0.5);
+}
+
+@media (max-width: 767px) {
+  .side-top-foto {
+    min-height: 52vh;
+  }
+
+  .side-top-foto::before {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(12, 28, 22, 0) 12%,
+        rgba(12, 28, 22, 0.42) 32%,
+        rgba(12, 28, 22, 0.68) 62%,
+        rgba(12, 28, 22, 0.74) 100%
+      ),
+      linear-gradient(
+        90deg,
+        rgba(12, 28, 22, 0.46) 0%,
+        rgba(12, 28, 22, 0.34) 68%,
+        rgba(12, 28, 22, 0.24) 100%
+      );
+  }
+
+  .side-top-foto-tekst {
+    margin-left: auto;
+    padding: 36px 0 32px;
+  }
+}
+
 .kort h2 { font-size: 1.25rem; }
 
 .formular {

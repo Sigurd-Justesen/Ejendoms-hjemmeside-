@@ -18,8 +18,9 @@ export default function EjendomsserviceSide() {
 
   return (
     <>
-      <section className="side-top">
-        <div className="sektion" style={{ paddingTop: 0, paddingBottom: 0 }}>
+      <section className="side-top side-top-foto">
+        <img src="/billeder/ejendomsservice-top.jpg" alt="Villa med stor flisebelagt indkørsel" />
+        <div className="sektion side-top-foto-tekst">
           <p className="maerke">{t.maerke}</p>
           <h1>{t.titel}</h1>
           <p className="lead">{t.intro}</p>
