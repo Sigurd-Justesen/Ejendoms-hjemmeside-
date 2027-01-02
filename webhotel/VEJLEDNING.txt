@@ -9,10 +9,11 @@ SJ Tømrer & Ejendomsservice – upload til Nordicway
 
 3. PHP: brug PHP 8.1 eller nyere. Formularerne sender mail med PHP mail().
 
-4. Opret afsenderen hjemmeside@sj-service.dk hos Nordicway.
-   Henvendelser sendes til sj.multiservice2@gmail.com med Reply-To sat til kundens e-mail.
+4. Brug mailkontoen info@sj-service.dk som både modtager og afsender.
+   Henvendelser sendes til info@sj-service.dk med Reply-To sat til kundens e-mail.
+   Der skal ikke oprettes en ekstra konto til hjemmesiden.
 
-5. Sæt SPF og DKIM op for sj-service.dk hos Nordicway, så mails fra hjemmeside@sj-service.dk ikke havner i spam.
+5. Sæt SPF og DKIM op for sj-service.dk hos Nordicway, så mails fra info@sj-service.dk ikke havner i spam.
    Følg Nordicways vejledning for e-mail-godkendelse.
 
 6. Adgangslås indtil lancering
@@ -28,6 +29,6 @@ SJ Tømrer & Ejendomsservice – upload til Nordicway
    - https://sj-service.dk
    - kontaktformularen
    - en forespørgsel om maskinleje
-   Tjek at mailen kommer frem til sj.multiservice2@gmail.com.
+   Tjek at mailen kommer frem til info@sj-service.dk.
 
 Grok Build-udgaven er en anden udgave og skal ikke uploades hertil.

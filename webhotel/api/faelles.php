@@ -1,8 +1,8 @@
 <?php
 declare(strict_types=1);
 
-const MODTAGER = "sj.multiservice2@gmail.com";
-const AFSENDER = "SJ Hjemmeside <hjemmeside@sj-service.dk>";
+const MODTAGER = "info@sj-service.dk";
+const AFSENDER = "SJ Hjemmeside <info@sj-service.dk>";
 const GRAENSE_PR_TIME = 5;
 
 function svar(bool $ok, int $status = 200): void
