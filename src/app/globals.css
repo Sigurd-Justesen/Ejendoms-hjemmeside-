@@ -438,24 +438,24 @@ h3 { font-size: 1.25rem; }
 }
 
 .maalgruppe-gitter {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 24px;
-}
-
-.maalgruppe-under + .maalgruppe-gitter {
-  margin-top: 16px;
 }
 
 .maalgruppe-gitter article {
   background: white;
   border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 20px;
+  border-radius: 999px;
+  padding: 12px 18px;
 }
 
-.maalgruppe-gitter p { color: var(--muted); margin: 0; }
+.maalgruppe-gitter h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
 
 .foer-efter-liste {
   display: grid;
@@ -894,7 +894,7 @@ main a:not(.knap) {
 .fod-note { color: #cbbfae; font-size: 0.92rem; }
 
 @media (max-width: 900px) {
-  .gitter, .trin, .hvorfor, .split, .kategori, .hvem, .kontakt-gitter, .fod-indre, .formular, .maalgruppe-gitter, .maskin-gitter, .ydelser-fremhaevet, .hovedfokus {
+  .gitter, .trin, .hvorfor, .split, .kategori, .hvem, .kontakt-gitter, .fod-indre, .formular, .maskin-gitter, .ydelser-fremhaevet, .hovedfokus {
     grid-template-columns: 1fr;
   }
 

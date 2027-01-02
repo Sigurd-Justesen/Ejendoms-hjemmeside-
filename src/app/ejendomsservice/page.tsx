@@ -60,7 +60,6 @@ export default function EjendomsserviceSide() {
           {forside.maalgrupper.map((gruppe) => (
             <article key={gruppe.titel}>
               <h3>{gruppe.titel}</h3>
-              <p>{gruppe.tekst}</p>
             </article>
           ))}
         </div>
