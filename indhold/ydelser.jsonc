@@ -32,30 +32,6 @@
       "visPaaSiden": true
     },
     {
-      "id": "snerydning",
-      "titel": "Snerydning og glatførebekæmpelse",
-      "tekst": "Rydning og saltning, når vejret kræver det, så adgangsveje og fællesarealer kan bruges sikkert.",
-      "billede": "/billeder/snerydning.jpg",
-      "billedtekst": "Ryddet fortov ved etageejendom om vinteren",
-      "visPaaSiden": true
-    },
-    {
-      "id": "tilsyn",
-      "titel": "Løbende tilsyn og vedligehold",
-      "tekst": "Vi følger ejendommen tæt ved de faste besøg, så små ting bliver opdaget, før de bliver store og dyre. Vi holder fx øje med begyndende tegn på rørskader og fugt, utætte tagrender og nedløb, revner og slid på døre og vinduer. Aftalen tilpasses ejendommens behov.",
-      "billede": "/billeder/forside-ejendom.jpg",
-      "billedtekst": "Boligblok — neutralt pladsholderbillede",
-      "visPaaSiden": true
-    },
-    {
-      "id": "smaareparationer",
-      "titel": "Småreparationer",
-      "tekst": "Døre der binder, lister der er løse, og andre praktiske reparationer klares, så ejendommen holder sig i orden i hverdagen. I slipper for at tilkalde et eksternt firma til de små opgaver og sparer udgiften til kørsel, fordi vi allerede er på stedet.",
-      "billede": "/billeder/vaerktoj.jpg",
-      "billedtekst": "Værktøj — neutralt pladsholderbillede",
-      "visPaaSiden": true
-    },
-    {
       "id": "vicevaertsservice",
       "titel": "Viceværtsservice",
       "tekst": "Viceværtsservice dækker de praktiske vicevært-opgaver i hverdagen. Det gælder fx udskiftning af pærer i fællesarealer, renholdelse af områder, cykeloprydning, håndtering af storskrald og andre små løbende opgaver.",
@@ -72,11 +48,35 @@
       "visPaaSiden": true
     },
     {
+      "id": "tilsyn",
+      "titel": "Løbende tilsyn og vedligehold",
+      "tekst": "Vi følger ejendommen tæt ved de faste besøg, så små ting bliver opdaget, før de bliver store og dyre. Vi holder fx øje med begyndende tegn på rørskader og fugt, utætte tagrender og nedløb, revner og slid på døre og vinduer. Aftalen tilpasses ejendommens behov.",
+      "billede": "/billeder/forside-ejendom.jpg",
+      "billedtekst": "Boligblok — neutralt pladsholderbillede",
+      "visPaaSiden": true
+    },
+    {
+      "id": "snerydning",
+      "titel": "Snerydning og glatførebekæmpelse",
+      "tekst": "Rydning og saltning, når vejret kræver det, så adgangsveje og fællesarealer kan bruges sikkert.",
+      "billede": "/billeder/snerydning.jpg",
+      "billedtekst": "Ryddet fortov ved etageejendom om vinteren",
+      "visPaaSiden": true
+    },
+    {
       "id": "tagrenderens",
       "titel": "Tagrenderens",
       "tekst": "Vi renser tagrender og nedløb, så vandet kan løbe frit, og I undgår fugtskader og overløb. Vi når helt op til 5. sal fra jorden, uden stillads eller lift.",
       "billede": "/billeder/tagrenderens.jpg",
       "billedtekst": "Tagrenderens på en høj murstensejendom",
+      "visPaaSiden": true
+    },
+    {
+      "id": "groen-ukrudt",
+      "titel": "Grøn ukrudtsbekæmpelse",
+      "tekst": "Miljøvenlig bekæmpelse af ukrudt med varmt vand, uden sprøjtemidler. Til fliser, grus, kantsten og bede.",
+      "billede": "/billeder/ukrudtskoger-lys.jpg",
+      "billedtekst": "Purewash xWeed ukrudtskoger",
       "visPaaSiden": true
     },
     {

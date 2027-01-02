@@ -665,6 +665,17 @@ main a:not(.knap) {
   object-position: center 42%;
 }
 
+.kort img[src$="ukrudtskoger-lys.jpg"] {
+  object-fit: contain;
+  object-position: center;
+  background: var(--paper);
+  padding: 10px 14px;
+}
+
+.kort:hover img[src$="ukrudtskoger-lys.jpg"] {
+  transform: none;
+}
+
 .kort.maskin-kort img[src$="tagrenderens.jpg"] {
   height: 440px;
   object-position: center 2%;
