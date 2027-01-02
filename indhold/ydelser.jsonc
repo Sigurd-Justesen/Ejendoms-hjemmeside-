@@ -19,16 +19,16 @@
       "tekst": "Pasning af fælles udearealer: græsslåning, hækklipning, fejning og miljøvenlig ukrudtsbekæmpelse med ukrudtskoger uden sprøjtemidler eller kemi. Om vinteren også snerydning og glatførebekæmpelse, så området omkring ejendommen kan bruges året rundt.",
       "billede": "/billeder/udeareal.jpg",
       "billedtekst": "Græsplæne — neutralt pladsholderbillede",
-      "fremhaevet": true,
+      "fremhaevet": false,
       "visPaaSiden": true
     },
     {
       "id": "trappevask",
-      "titel": "Fællesarealer",
-      "tekst": "Vi holder ejendommens fællesarealer pæne og i orden. Det dækker blandt andet trappevask, renholdelse af vaskeri, kælder- og cykelrum, opgange og indgangspartier, områder ved postkasser og dørtelefon samt affaldsrum og skralderum.",
+      "titel": "Trappevask og renholdelse af fællesområder",
+      "tekst": "Fast trappevask og rengøring af ejendommens fællesområder, fx opgange, vaskeri, tørrerum og kældergange.",
       "billede": "/billeder/altaner.jpg",
       "billedtekst": "Altaner på boligejendom — neutralt pladsholderbillede",
-      "fremhaevet": true,
+      "fremhaevet": false,
       "visPaaSiden": true
     },
     {

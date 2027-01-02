@@ -14,8 +14,6 @@ export default function EjendomsserviceSide() {
   const t = hentTekster().ejendomsservice;
   const forside = hentTekster().forside;
   const ydelser = hentYdelser().ejendomsservice;
-  const fremhaevede = ydelser.filter((ydelse) => ydelse.fremhaevet);
-  const ovrige = ydelser.filter((ydelse) => !ydelse.fremhaevet);
 
   return (
     <>
@@ -30,7 +28,7 @@ export default function EjendomsserviceSide() {
       <section className="sektion">
         <h2>{forside.ovrigeYdelserOverskrift}</h2>
         <div className="gitter">
-          {ovrige.map((ydelse) => (
+          {ydelser.map((ydelse) => (
             <article className="kort" key={ydelse.id}>
               {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
               <div className="kort-tekst">
@@ -57,20 +55,7 @@ export default function EjendomsserviceSide() {
       </section>
 
       <section className="sektion">
-        <h2>{forside.ydelserOverskrift}</h2>
-        <p className="lead">{forside.ydelserTekst}</p>
-        <div className="ydelser-fremhaevet">
-          {fremhaevede.map((ydelse) => (
-            <article className="kort kort-fremhaevet" key={ydelse.id}>
-              {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
-              <div className="kort-tekst">
-                <h2>{ydelse.titel}</h2>
-                <p>{ydelse.tekst}</p>
-              </div>
-            </article>
-          ))}
-        </div>
-        <h3 className="maalgruppe-under">{forside.maalgruppeOverskrift}</h3>
+        <h2>{forside.maalgruppeOverskrift}</h2>
         <div className="maalgruppe-gitter">
           {forside.maalgrupper.map((gruppe) => (
             <article key={gruppe.titel}>
