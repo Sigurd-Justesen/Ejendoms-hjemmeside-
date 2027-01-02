@@ -10,7 +10,7 @@ export function YdelsesGitter({ children }: { children: React.ReactNode }) {
     if (!rod) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    const kort = [...rod.querySelectorAll<HTMLElement>(":scope > .kort")];
+    const kort = [...rod.querySelectorAll<HTMLElement>(":scope > .kort")].slice(3);
     const raekker = new Map<number, HTMLElement[]>();
     for (const el of kort) {
       const top = Math.round(el.getBoundingClientRect().top);
