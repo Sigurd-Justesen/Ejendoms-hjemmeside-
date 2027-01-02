@@ -71,19 +71,6 @@ export default function EjendomsserviceSide() {
         </p>
       </section>
 
-      <section className="sektion" id="hvor-ofte">
-        <h2>{t.frekvensOverskrift}</h2>
-        <div className="hovedfokus">
-          {t.frekvens.map((punkt) => (
-            <article key={punkt.titel}>
-              <h3>{punkt.titel}</h3>
-              <p>{punkt.tekst}</p>
-            </article>
-          ))}
-        </div>
-        <p className="lead frekvens-note">{t.frekvensNote}</p>
-      </section>
-
       <section className="sektion baand">
         <h2>{forside.hvorforOverskrift}</h2>
         <div className="hvorfor">

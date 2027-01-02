@@ -78,6 +78,14 @@
       "billede": "/billeder/tomrer.jpg",
       "billedtekst": "Værktøj klar til akut hjælp og mindre reparationer",
       "visPaaSiden": true
+    },
+    {
+      "id": "fleksibel-aftale",
+      "titel": "Fleksibel aftale",
+      "tekst": "I bestemmer selv, hvor ofte vi kommer: ugentligt, hver 14. dag, månedligt eller efter sæson. Aftalen kan justeres hen over året, hvis behovet ændrer sig.",
+      "billede": "/billeder/udeareal.jpg",
+      "billedtekst": "Velholdt græsplæne ved en ejendom, der kan passes efter aftale",
+      "visPaaSiden": true
     }
   ],
 
