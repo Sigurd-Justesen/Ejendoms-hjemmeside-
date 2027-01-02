@@ -28,11 +28,10 @@ export default function EjendomsserviceSide() {
       </section>
 
       <section className="sektion">
-        <h2>{forside.ydelserOverskrift}</h2>
-        <p className="lead">{forside.ydelserTekst}</p>
-        <div className="ydelser-fremhaevet">
-          {fremhaevede.map((ydelse) => (
-            <article className="kort kort-fremhaevet" key={ydelse.id}>
+        <h2>{forside.ovrigeYdelserOverskrift}</h2>
+        <div className="gitter">
+          {ovrige.map((ydelse) => (
+            <article className="kort" key={ydelse.id}>
               {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
               <div className="kort-tekst">
                 <h2>{ydelse.titel}</h2>
@@ -41,10 +40,28 @@ export default function EjendomsserviceSide() {
             </article>
           ))}
         </div>
-        <h2 className="ovrige-overskrift">{forside.ovrigeYdelserOverskrift}</h2>
-        <div className="gitter">
-          {ovrige.map((ydelse) => (
-            <article className="kort" key={ydelse.id}>
+      </section>
+
+      <section className="sektion baand" id="saadan-foregaar">
+        <h2>{t.trinOverskrift}</h2>
+        <p className="lead">{forside.aftaleTekst}</p>
+        <div className="trin">
+          {t.trin.map((trin) => (
+            <article key={trin.nummer}>
+              <p className="nummer">{trin.nummer}</p>
+              <h3>{trin.titel}</h3>
+              <p>{trin.tekst}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="sektion">
+        <h2>{forside.ydelserOverskrift}</h2>
+        <p className="lead">{forside.ydelserTekst}</p>
+        <div className="ydelser-fremhaevet">
+          {fremhaevede.map((ydelse) => (
+            <article className="kort kort-fremhaevet" key={ydelse.id}>
               {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
               <div className="kort-tekst">
                 <h2>{ydelse.titel}</h2>
@@ -79,20 +96,6 @@ export default function EjendomsserviceSide() {
           ))}
         </div>
         <p className="lead frekvens-note">{t.frekvensNote}</p>
-      </section>
-
-      <section className="sektion baand" id="saadan-foregaar">
-        <h2>{t.trinOverskrift}</h2>
-        <p className="lead">{forside.aftaleTekst}</p>
-        <div className="trin">
-          {t.trin.map((trin) => (
-            <article key={trin.nummer}>
-              <p className="nummer">{trin.nummer}</p>
-              <h3>{trin.titel}</h3>
-              <p>{trin.tekst}</p>
-            </article>
-          ))}
-        </div>
       </section>
 
       <section className="sektion">
