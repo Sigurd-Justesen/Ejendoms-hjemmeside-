@@ -70,11 +70,7 @@ export default function EjendomsserviceSide() {
             </article>
           ))}
         </div>
-      </section>
-
-      <section className="sektion baand">
-        <h2>{forside.maalgruppeOverskrift}</h2>
-        <p className="lead">{forside.maalgruppeTekst}</p>
+        <h3 className="maalgruppe-under">{forside.maalgruppeOverskrift}</h3>
         <div className="maalgruppe-gitter">
           {forside.maalgrupper.map((gruppe) => (
             <article key={gruppe.titel}>
