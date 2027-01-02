@@ -13,7 +13,14 @@ export function telefonLink(telefon: string): string | null {
   return `tel:${cifre}`;
 }
 
-export function emailLink(email: string): string | null {
+export function emailLink(
+  email: string,
+  valg?: { emne?: string; tekst?: string },
+): string | null {
   if (!erUdfyldt(email) || !email.includes("@")) return null;
-  return `mailto:${email.trim()}`;
+  const adresse = email.trim();
+  const dele: string[] = [];
+  if (valg?.emne) dele.push(`subject=${encodeURIComponent(valg.emne)}`);
+  if (valg?.tekst) dele.push(`body=${encodeURIComponent(valg.tekst)}`);
+  return dele.length > 0 ? `mailto:${adresse}?${dele.join("&")}` : `mailto:${adresse}`;
 }

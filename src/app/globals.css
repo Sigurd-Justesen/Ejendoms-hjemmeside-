@@ -178,6 +178,18 @@ main a:focus-visible {
   color: var(--accent-hover);
 }
 
+.knap-paa-groen {
+  background: transparent;
+  color: #fffdf9;
+  border: 1px solid rgba(255, 253, 249, 0.72);
+}
+
+.knap-paa-groen:hover {
+  background: rgba(255, 253, 249, 0.12);
+  color: #fff;
+  box-shadow: none;
+}
+
 .knap-lys {
   background: var(--wood);
   color: var(--wood-ink);
@@ -331,6 +343,7 @@ h3 { font-size: 1.25rem; }
 .sektion { padding: 72px 0; }
 
 .kategori {
+  position: relative;
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: 40px;
@@ -347,6 +360,27 @@ h3 { font-size: 1.25rem; }
   height: 340px;
   object-fit: cover;
   transition: transform var(--ease);
+}
+
+.kategori .billede-ramme {
+  aspect-ratio: 4 / 3;
+}
+
+.kategori .billede-ramme img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.kategori .billede-ramme img[src$="forside-ejendom.jpg"] {
+  object-position: center 42%;
+}
+
+.kategori .billede-ramme img[src$="terrasse.jpg"] {
+  object-position: center 48%;
+}
+
+.kategori .billede-ramme img[src$="minigraver.jpg"] {
+  object-position: center 46%;
 }
 
 .kategori-omvendt .billede-ramme { order: -1; }
@@ -809,6 +843,8 @@ main a:not(.knap) {
 
 .kontakt-kort p { margin: 0 0 10px; }
 
+.kontakt-mail-knap { margin-top: 16px; }
+
 .henvendelse {
   background: white;
   border: 1px solid var(--line);
@@ -877,7 +913,7 @@ main a:not(.knap) {
 
   .kategori .billede-ramme img,
   .kategori-omvendt .billede-ramme img {
-    height: 240px;
+    height: 100%;
   }
 
   .foer-efter-par,
@@ -950,6 +986,15 @@ main a:not(.knap) {
   }
   .split .billede-ramme img { height: 240px; }
   .sektion { padding: 52px 0; }
+}
+
+@media (max-width: 1023px) {
+  .kategori-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
 }
 
 .kun-mobil { display: none; }

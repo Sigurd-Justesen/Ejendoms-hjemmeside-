@@ -28,11 +28,11 @@ I samme fil står også:
 - telefon, e-mail, CVR og adresse
 - teksterne i menuen
 
-Telefon, CVR og adresse er udfyldt. E-mail står stadig som pladsholderen `[E-mail]`, indtil den rigtige adresse er kendt. Så længe e-mail er en pladsholder, vises den ikke på kontaktsiden, i footeren eller i privatlivspolitikken. Erstat pladsholderen i `indhold/firma.jsonc`, når e-mailen er klar. Opfind den ikke.
+Telefon, e-mail, CVR og adresse er udfyldt. E-mailen står kun i feltet `email` i `indhold/firma.jsonc`. Når den er udfyldt, vises den som klikbart link i footeren og på kontaktsiden, og knappen "Skriv en mail" åbner en ny mail med emnet og den korte skabelon fra `tekster.jsonc`. Hvis e-mail igen sættes til en pladsholder i `[firkantede parenteser]`, skjules den.
 
 Området rettes ét sted, i feltet `omraade`. Det bliver brugt i overskrifter, footer og søgetekster.
 
-Når telefonnummeret er udfyldt, kan man ringe ved at trykke på nummeret i menuen, i footeren og på kontaktsiden.
+Når telefonnummeret er udfyldt, kan man ringe ved at trykke på nummeret i menuen, i footeren og på kontaktsiden. Knappen "Skriv en mail" står på kontaktsiden og nederst på forsiden. Teksten på knappen står under `skrivMailKnap` og `afslutMailKnap`. Emnet og mail-skabelonen står under `skrivMailEmne` og `skrivMailTekst`.
 
 ## Tekster på siderne
 
@@ -99,7 +99,7 @@ Snerydning bruger ejerens eget foto `public/billeder/snerydning.jpg` i `indhold/
 
 Gårdmandsservice bruger ejerens eget foto `public/billeder/gaardmand.jpg` i `indhold/ydelser.jsonc`. Beskæringen er sat, så belægningssten, støttemur, krukker og grønt ses. `have.jpg` bliver liggende i mappen.
 
-På forsiden står hero-billederne i `indhold/tekster.jsonc` under `heroSlides`, feltet `billede`. Billederne ved siden af de tre kategorier står samme sted under `bannerBillede`, `tomrerBannerBillede` og `maskinBannerBillede`. Skift dem ved at lægge et nyt billede i `public/billeder` og rette stien. Teksterne står under `bannerOverskrift`, `tomrerBannerOverskrift` og `maskinBannerOverskrift`. Under Maskinudlejning er den korte linje `maskinBannerTekst`.
+På forsiden står hero-billederne i `indhold/tekster.jsonc` under `heroSlides`, feltet `billede`. De tre kategorier har samme opbygning: overskrift, lille tekst og knap. Overskrifterne står under `bannerOverskrift`, `tomrerBannerOverskrift` og `maskinBannerOverskrift`. De små tekster står under `bannerTekst`, `tomrerBannerTekst` og `maskinBannerTekst`. Knapperne står under `bannerKnap`, `tomrerBannerKnap` og `maskinBannerKnap`. Billederne står under `bannerBillede`, `tomrerBannerBillede` og `maskinBannerBillede`. Skift dem ved at lægge et nyt billede i `public/billeder` og rette stien.
 
 Portrættet i rubrikken "Hvem er vi" står i `indhold/tekster.jsonc` under `hvemBillede`. Indtil ejerens eget billede er klar, vises en neutral pladsholder med initialerne SJ. Læg portrættet i `public/billeder`, fx `ejer.jpg`, og ret `hvemBillede` til `"/billeder/ejer.jpg"`. Overskriften og den korte tekst står under `hvemOverskrift` og `hvemTekst`.
 

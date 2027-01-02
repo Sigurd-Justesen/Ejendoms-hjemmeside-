@@ -123,6 +123,7 @@ export type Tekster = {
     afslutOverskrift: string;
     afslutTekst: string;
     afslutKnap: string;
+    afslutMailKnap: string;
   };
   ejendomsservice: {
     maerke: string;
@@ -213,6 +214,9 @@ export type Tekster = {
     cvrLabel: string;
     adresseLabel: string;
     omraadeLabel: string;
+    skrivMailKnap: string;
+    skrivMailEmne: string;
+    skrivMailTekst: string;
   };
   henvendelser: {
     titel: string;

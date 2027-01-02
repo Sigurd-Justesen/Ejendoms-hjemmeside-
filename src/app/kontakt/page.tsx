@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { KontaktFormular } from "@/components/KontaktFormular";
+import { SkrivMail } from "@/components/SkrivMail";
 import { emailLink, erUdfyldt, hentFirma, hentTekster, telefonLink } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
@@ -37,6 +38,17 @@ export default function KontaktSide() {
           {visEmail ? (
             <p>
               <strong>{t.emailLabel}:</strong> {mail ? <a href={mail}>{firma.email}</a> : firma.email}
+            </p>
+          ) : null}
+          {visEmail ? (
+            <p className="kontakt-mail-knap">
+              <SkrivMail
+                email={firma.email}
+                tekst={t.skrivMailKnap}
+                emne={t.skrivMailEmne}
+                skabelon={t.skrivMailTekst}
+                className="knap knap-sekundaer"
+              />
             </p>
           ) : null}
           <p>

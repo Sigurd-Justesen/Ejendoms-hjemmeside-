@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Afslutning } from "@/components/Afslutning";
 import { HeroSlider } from "@/components/HeroSlider";
-import { hentCases, hentTekster } from "@/lib/indhold";
+import { hentCases, hentFirma, hentTekster } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
@@ -13,7 +13,10 @@ export function generateMetadata(): Metadata {
 }
 
 export default function Forside() {
-  const t = hentTekster().forside;
+  const tekster = hentTekster();
+  const t = tekster.forside;
+  const kontakt = tekster.kontakt;
+  const firma = hentFirma();
   const cases = hentCases();
 
   return (
@@ -28,9 +31,9 @@ export default function Forside() {
         <div className="kategori">
           <div>
             <h2>{t.bannerOverskrift}</h2>
-            <p className="lead">{t.bannerTekst}</p>
+            <p className="kategori-note">{t.bannerTekst}</p>
             <div className="knap-raekke">
-              <Link className="knap" href="/ejendomsservice">
+              <Link className="knap kategori-link" href="/ejendomsservice">
                 {t.bannerKnap}
               </Link>
             </div>
@@ -45,9 +48,9 @@ export default function Forside() {
         <div className="kategori kategori-omvendt">
           <div>
             <h2>{t.tomrerBannerOverskrift}</h2>
-            <p className="lead">{t.tomrerBannerTekst}</p>
+            <p className="kategori-note">{t.tomrerBannerTekst}</p>
             <div className="knap-raekke">
-              <Link className="knap" href="/tomrerarbejde">
+              <Link className="knap kategori-link" href="/tomrerarbejde">
                 {t.tomrerBannerKnap}
               </Link>
             </div>
@@ -64,7 +67,7 @@ export default function Forside() {
             <h2>{t.maskinBannerOverskrift}</h2>
             <p className="kategori-note">{t.maskinBannerTekst}</p>
             <div className="knap-raekke">
-              <Link className="knap" href="/maskinudlejning">
+              <Link className="knap kategori-link" href="/maskinudlejning">
                 {t.maskinBannerKnap}
               </Link>
             </div>
@@ -124,7 +127,17 @@ export default function Forside() {
         </div>
       </section>
 
-      <Afslutning overskrift={t.afslutOverskrift} tekst={t.afslutTekst} knap={t.afslutKnap} />
+      <Afslutning
+        overskrift={t.afslutOverskrift}
+        tekst={t.afslutTekst}
+        knap={t.afslutKnap}
+        mail={{
+          email: firma.email,
+          knap: t.afslutMailKnap,
+          emne: kontakt.skrivMailEmne,
+          skabelon: kontakt.skrivMailTekst,
+        }}
+      />
     </>
   );
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { hentFirma, hentTekster, telefonLink } from "@/lib/indhold";
+import { erUdfyldt, hentFirma, hentTekster, telefonLink } from "@/lib/indhold";
 import "./globals.css";
 
 export const dynamic = "force-dynamic";
@@ -34,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     areaServed: firma.omraade,
     founder: firma.ejer,
     telephone: telefonLink(firma.telefon)?.replace(/^tel:/, ""),
+    email: erUdfyldt(firma.email) ? firma.email : undefined,
     vatID: firma.cvr,
     address: {
       "@type": "PostalAddress",
