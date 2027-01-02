@@ -129,6 +129,7 @@ export type Tekster = {
     maerke: string;
     titel: string;
     intro: string;
+    ydelserUndertekst: string;
     bekraeftNote: string;
     frekvensOverskrift: string;
     frekvens: { titel: string; tekst: string }[];

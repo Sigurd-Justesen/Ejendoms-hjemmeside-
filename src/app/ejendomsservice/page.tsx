@@ -30,6 +30,7 @@ export default function EjendomsserviceSide() {
 
       <section className="sektion">
         <h2>{forside.ovrigeYdelserOverskrift}</h2>
+        <p className="lead muted">{t.ydelserUndertekst}</p>
         <YdelsesGitter>
           {ydelser.map((ydelse) => (
             <article className="kort" key={ydelse.id}>
@@ -59,17 +60,6 @@ export default function EjendomsserviceSide() {
             {t.tilbudKnap}
           </Link>
         </p>
-      </section>
-
-      <section className="sektion">
-        <h2>{forside.maalgruppeOverskrift}</h2>
-        <div className="maalgruppe-gitter">
-          {forside.maalgrupper.map((gruppe) => (
-            <article key={gruppe.titel}>
-              <h3>{gruppe.titel}</h3>
-            </article>
-          ))}
-        </div>
       </section>
 
       <section className="sektion" id="hvor-ofte">

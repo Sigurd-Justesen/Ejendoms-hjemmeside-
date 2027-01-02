@@ -437,26 +437,6 @@ h3 { font-size: 1.25rem; }
   font-size: 1.25rem;
 }
 
-.maalgruppe-gitter {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 24px;
-}
-
-.maalgruppe-gitter article {
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 12px 18px;
-}
-
-.maalgruppe-gitter h3 {
-  margin: 0;
-  font-size: 1.05rem;
-  font-weight: 650;
-}
-
 .foer-efter-liste {
   display: grid;
   gap: 48px;
