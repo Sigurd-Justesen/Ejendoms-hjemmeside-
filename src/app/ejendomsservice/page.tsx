@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Afslutning } from "@/components/Afslutning";
+import { YdelsesGitter } from "@/components/YdelsesGitter";
 import { hentTekster, hentYdelser } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
@@ -27,7 +28,7 @@ export default function EjendomsserviceSide() {
 
       <section className="sektion">
         <h2>{forside.ovrigeYdelserOverskrift}</h2>
-        <div className="gitter">
+        <YdelsesGitter>
           {ydelser.map((ydelse) => (
             <article className="kort" key={ydelse.id}>
               {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
@@ -37,7 +38,7 @@ export default function EjendomsserviceSide() {
               </div>
             </article>
           ))}
-        </div>
+        </YdelsesGitter>
       </section>
 
       <section className="sektion baand" id="saadan-foregaar">

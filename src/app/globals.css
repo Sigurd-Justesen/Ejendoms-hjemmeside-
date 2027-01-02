@@ -636,6 +636,27 @@ main a:not(.knap) {
   box-shadow: var(--shadow);
 }
 
+.kort.ydelse-klar {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.kort.ydelse-vist {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+  transition-delay: var(--ydelse-delay, 0ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kort.ydelse-klar,
+  .kort.ydelse-vist {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
 .kort img {
   width: 100%;
   height: 170px;
