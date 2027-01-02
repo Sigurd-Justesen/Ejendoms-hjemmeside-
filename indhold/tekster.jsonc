@@ -192,13 +192,13 @@
       },
       {
         "nummer": "3",
-        "titel": "Fast kontaktperson",
-        "tekst": "I har én kontakt. Det gør det enkelt at melde en opgave ind og at følge op, når noget er udført."
+        "titel": "Godkendelse",
+        "tekst": "I kan læse udkastet igennem i ro og mag, stille spørgsmål eller få det justeret, inden I godkender aftalen."
       },
       {
         "nummer": "4",
-        "titel": "Løbende rapportering",
-        "tekst": "Hvis I ønsker det, får I besked om, hvad der er lavet, og om ting, vi har lagt mærke til undervejs. Så kan bestyrelsen eller administratoren følge med."
+        "titel": "Fast kontakt og løbende opfølgning",
+        "tekst": "I har én fast kontakt, så det er nemt at melde opgaver ind. Hvis I ønsker det, får I besked om, hvad der er lavet, og om ting, vi har lagt mærke til undervejs, så bestyrelsen eller administratoren kan følge med."
       }
     ],
     "tilbudKnap": "Få et uforpligtende tilbud",
