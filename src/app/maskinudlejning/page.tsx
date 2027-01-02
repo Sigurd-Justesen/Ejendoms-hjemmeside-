@@ -14,12 +14,7 @@ export function generateMetadata(): Metadata {
   });
 }
 
-export default async function MaskinudlejningSide({
-  searchParams,
-}: {
-  searchParams: Promise<{ maskine?: string }>;
-}) {
-  const { maskine } = await searchParams;
+export default function MaskinudlejningSide() {
   const indhold = hentMaskiner();
   const side = indhold.side;
 
@@ -73,7 +68,7 @@ export default async function MaskinudlejningSide({
                 <p>
                   <strong>{side.depositumLabel}:</strong> {maskineKort.depositum}
                 </p>
-                <a className="knap" href={`/maskinudlejning?maskine=${maskineKort.id}#forespoergsel`}>
+                <a className="knap" href={`/maskinudlejning/?maskine=${maskineKort.id}#forespoergsel`}>
                   {side.forespoergKnap}
                 </a>
               </div>
@@ -83,7 +78,7 @@ export default async function MaskinudlejningSide({
       </section>
 
       <section className="sektion sektion-smal">
-        <LejeFormular tekster={indhold.formular} maskiner={indhold.maskiner} valgtMaskine={maskine} />
+        <LejeFormular tekster={indhold.formular} maskiner={indhold.maskiner} />
       </section>
 
       <section className="sektion sektion-smal">

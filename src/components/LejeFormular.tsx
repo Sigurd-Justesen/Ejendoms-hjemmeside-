@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { FormEvent, useMemo, useState } from "react";
+import { FormEvent, useEffect, useMemo, useState } from "react";
+import { formularEndpoint } from "@/lib/formular-endpoint";
 import type { Maskine, Maskinudlejning } from "@/lib/indhold";
 import { maskineSpoergerOmTimer } from "@/lib/maskinpris";
 
@@ -20,6 +21,13 @@ export function LejeFormular({
   }, [maskiner, valgtMaskine]);
   const [status, setStatus] = useState<"klar" | "sender" | "tak" | "fejl" | "samtykke" | "timer">("klar");
   const [valgt, setValgt] = useState(start);
+
+  useEffect(() => {
+    const fraAdresse = new URLSearchParams(window.location.search).get("maskine");
+    if (fraAdresse && maskiner.some((maskine) => maskine.id === fraAdresse)) {
+      setValgt(fraAdresse);
+    }
+  }, [maskiner]);
   const valgtMaskineData = maskiner.find((maskine) => maskine.id === valgt);
   const visTimer = valgtMaskineData ? maskineSpoergerOmTimer(valgtMaskineData) : false;
   const minimumTimer = valgtMaskineData?.minimumTimer && valgtMaskineData.minimumTimer > 0 ? valgtMaskineData.minimumTimer : 0;
@@ -41,7 +49,7 @@ export function LejeFormular({
     }
     setStatus("sender");
     try {
-      const svar = await fetch("/api/leje", {
+      const svar = await fetch(formularEndpoint("leje"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

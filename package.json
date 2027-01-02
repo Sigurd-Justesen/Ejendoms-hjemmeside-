@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build && node scripts/migrate.mjs",
+    "export:webhotel": "node scripts/export-webhotel.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit"
   },

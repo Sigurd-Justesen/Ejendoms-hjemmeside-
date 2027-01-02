@@ -1,0 +1,33 @@
+SJ Tømrer & Ejendomsservice – upload til Nordicway
+================================================
+
+1. Pak sj-service-webhotel.zip ud i webhotellets rodmappe, typisk public_html eller httpdocs.
+   Alle filer, også .htaccess, skal ligge direkte i den mappe. Ikke i en undermappe.
+
+2. Peg sj-service.dk og www.sj-service.dk på webhotellet hos Nordicway.
+   Slå HTTPS/SSL til for domænet. .htaccess sender både http og www videre til https://sj-service.dk.
+
+3. PHP: brug PHP 8.1 eller nyere. Formularerne sender mail med PHP mail().
+
+4. Opret afsenderen hjemmeside@sj-service.dk hos Nordicway.
+   Henvendelser sendes til sj.multiservice2@gmail.com med Reply-To sat til kundens e-mail.
+
+5. Sæt SPF og DKIM op for sj-service.dk hos Nordicway, så mails fra hjemmeside@sj-service.dk ikke havner i spam.
+   Følg Nordicways vejledning for e-mail-godkendelse.
+
+6. Adgangslås indtil lancering
+   - Opret en adgangskode, fx i en terminal:
+     htpasswd -c .htpasswd ejer
+   - Læg .htpasswd i samme mappe som .htaccess.
+   - Find den fulde sti til .htpasswd i Nordicways filhåndtering.
+   - I .htaccess: fjern # foran de fem Auth-linjer, og ret AuthUserFile til den fulde sti.
+   - Gem. Siden spørger nu om brugernavn og kode.
+   - Slå låsen fra igen ved at sætte # tilbage foran de fem linjer.
+
+7. Test efter upload:
+   - https://sj-service.dk
+   - kontaktformularen
+   - en forespørgsel om maskinleje
+   Tjek at mailen kommer frem til sj.multiservice2@gmail.com.
+
+Grok Build-udgaven er en anden udgave og skal ikke uploades hertil.

@@ -1,0 +1,49 @@
+# SJ Tømrer & Ejendomsservice på Nordicway / Apache.
+# Pak indholdet af zip-filen ud i public_html eller httpdocs.
+
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # HTTPS. X-Forwarded-Proto bruges, når webhotellet står bag en proxy.
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://sj-service.dk%{REQUEST_URI} [L,R=301]
+
+  # www peger på det korte domæne.
+  RewriteCond %{HTTP_HOST} ^www\.sj-service\.dk$ [NC]
+  RewriteRule ^ https://sj-service.dk%{REQUEST_URI} [L,R=301]
+
+  # Gammel adresse.
+  RewriteRule ^faste-aftaler/?$ /ejendomsservice/ [L,R=301]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/x-icon "access plus 30 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jpg|jpeg|png|webp|svg|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# Adgangslås: fjern # foran de fem linjer, når .htpasswd er lagt i samme mappe.
+# AuthType Basic
+# AuthName "Sj-service"
+# AuthUserFile /KORREKT/STI/public_html/.htpasswd
+# Require valid-user

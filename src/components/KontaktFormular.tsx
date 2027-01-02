@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { FormEvent, useState } from "react";
+import { formularEndpoint } from "@/lib/formular-endpoint";
 import type { Tekster } from "@/lib/indhold";
 
 export function KontaktFormular({ tekster }: { tekster: Tekster["kontakt"] }) {
@@ -17,7 +18,7 @@ export function KontaktFormular({ tekster }: { tekster: Tekster["kontakt"] }) {
     }
     setStatus("sender");
     try {
-      const svar = await fetch("/api/henvendelser", {
+      const svar = await fetch(formularEndpoint("kontakt"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
