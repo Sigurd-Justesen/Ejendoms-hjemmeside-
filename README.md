@@ -91,7 +91,7 @@ Minigraverens billede er ejerens eget foto og ligger som `public/billeder/minigr
 
 Tagrenderenserens billede er ejerens eget foto og ligger som `public/billeder/tagrenderens.jpg`. Det bruges både på Maskinudlejning i `indhold/maskiner.jsonc` og ved ydelsen Tagrenderens i `indhold/ydelser.jsonc`. Beskæringen er sat, så stængerne og bygningens højde ses.
 
-Ukrudtskogerens billede er også ejerens eget foto. Den gennemsigtige fil ligger som `public/billeder/ukrudtskoger.png` og bruges på Maskinudlejning. Samme maskine på den varme baggrund `#faf8f4` ligger som `public/billeder/ukrudtskoger-lys.jpg`. På maskinkortet vises den gennemsigtige fil uden beskæring, centreret på den lyse baggrund, så hele maskinen ses.
+Ukrudtskogerens billede er ejerens eget foto `public/billeder/ukrudtskoger-baggrund.jpg`. Det viser maskinen på en gårdsplads med fliser og hæk og bruges både på Maskinudlejning i `indhold/maskiner.jsonc` og ved ydelsen Grøn ukrudtsbekæmpelse i `indhold/ydelser.jsonc`. Billedet vises som et almindeligt foto.
 
 Hero-slide 1 på forsiden bruger ejerens lysere gårdfoto `public/billeder/forside-have.jpg`. Overlayet er en blød gradient bag teksten, så resten af billedet står lyst og skarpt. `udeareal.jpg` bliver liggende, fordi det stadig bruges ved ydelsen Udearealer.
 

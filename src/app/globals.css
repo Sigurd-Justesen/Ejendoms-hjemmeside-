@@ -665,15 +665,8 @@ main a:not(.knap) {
   object-position: center 42%;
 }
 
-.kort img[src$="ukrudtskoger-lys.jpg"] {
-  object-fit: contain;
-  object-position: center;
-  background: var(--paper);
-  padding: 10px 14px;
-}
-
-.kort:hover img[src$="ukrudtskoger-lys.jpg"] {
-  transform: none;
+.kort img[src$="ukrudtskoger-baggrund.jpg"] {
+  object-position: center 46%;
 }
 
 .kort.maskin-kort img[src$="tagrenderens.jpg"] {
@@ -681,15 +674,8 @@ main a:not(.knap) {
   object-position: center 2%;
 }
 
-.kort.maskin-kort img[src$="ukrudtskoger.png"] {
-  object-fit: contain;
-  object-position: center;
-  background: var(--paper);
-  padding: 14px 18px;
-}
-
-.kort:hover img[src$="ukrudtskoger.png"] {
-  transform: none;
+.kort.maskin-kort img[src$="ukrudtskoger-baggrund.jpg"] {
+  object-position: center 48%;
 }
 
 .kort-tekst { padding: 18px; }
