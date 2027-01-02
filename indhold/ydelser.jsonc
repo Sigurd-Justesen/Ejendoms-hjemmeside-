@@ -16,9 +16,9 @@
     {
       "id": "udearealer",
       "titel": "Udearealer",
-      "tekst": "Pasning af fælles udearealer: græsslåning, hækklipning, fejning og miljøvenlig ukrudtsbekæmpelse med ukrudtskoger uden sprøjtemidler eller kemi. Om vinteren også snerydning og glatførebekæmpelse, så området omkring ejendommen kan bruges året rundt.",
-      "billede": "/billeder/udeareal.jpg",
-      "billedtekst": "Græsplæne — neutralt pladsholderbillede",
+      "tekst": "Vi passer fælles udearealer med græsslåning, hækklipning, fejning og pasning af bede og gårdarealer. Beskæring af buske og træer, løvrivning, vinduespudsning og oprydning kan indgå, så området fremstår indbydende.",
+      "billede": "/billeder/gaardmand.jpg",
+      "billedtekst": "Velholdt gård med belægningssten, støttemur, krukker og grønt",
       "fremhaevet": false,
       "visPaaSiden": true
     },
@@ -37,14 +37,6 @@
       "tekst": "Viceværtsservice dækker de praktiske vicevært-opgaver i hverdagen. Det gælder fx udskiftning af pærer i fællesarealer, renholdelse af områder, cykeloprydning, håndtering af storskrald og andre små løbende opgaver.",
       "billede": "/billeder/forside-ejendom.jpg",
       "billedtekst": "Boligblok — neutralt pladsholderbillede",
-      "visPaaSiden": true
-    },
-    {
-      "id": "gaardmandsservice",
-      "titel": "Gårdmandsservice",
-      "tekst": "Fast gårdmand til ejendommens udendørs arealer. Vi passer gårde og grønne områder med fx bed- og plantepleje, beskæring af buske og træer, hækklipning, løvrivning, vinduespudsning og oprydning, så udearealerne altid fremstår indbydende.",
-      "billede": "/billeder/gaardmand.jpg",
-      "billedtekst": "Velholdt gård med belægningssten, støttemur, krukker og grønt",
       "visPaaSiden": true
     },
     {
