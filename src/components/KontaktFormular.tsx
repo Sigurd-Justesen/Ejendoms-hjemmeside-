@@ -44,7 +44,7 @@ export function KontaktFormular({ tekster }: { tekster: Tekster["kontakt"] }) {
 
   if (status === "tak") {
     return (
-      <div className="tak" role="status">
+      <div className="tak" id="kontaktformular" role="status">
         <h2>{tekster.takTitel}</h2>
         <p>{tekster.takTekst}</p>
       </div>
@@ -54,7 +54,7 @@ export function KontaktFormular({ tekster }: { tekster: Tekster["kontakt"] }) {
   const felter = tekster.felter;
 
   return (
-    <form className="formular" onSubmit={send}>
+    <form className="formular" id="kontaktformular" onSubmit={send}>
       <label>
         {felter.navn}
         <input name="navn" type="text" autoComplete="name" required maxLength={120} />

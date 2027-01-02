@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Afslutning } from "@/components/Afslutning";
 import { HeroSlider } from "@/components/HeroSlider";
-import { hentCases, hentFirma, hentTekster } from "@/lib/indhold";
+import { hentCases, hentTekster } from "@/lib/indhold";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
@@ -15,8 +14,6 @@ export function generateMetadata(): Metadata {
 export default function Forside() {
   const tekster = hentTekster();
   const t = tekster.forside;
-  const kontakt = tekster.kontakt;
-  const firma = hentFirma();
   const cases = hentCases();
 
   return (
@@ -126,18 +123,6 @@ export default function Forside() {
           </div>
         </div>
       </section>
-
-      <Afslutning
-        overskrift={t.afslutOverskrift}
-        tekst={t.afslutTekst}
-        knap={t.afslutKnap}
-        mail={{
-          email: firma.email,
-          knap: t.afslutMailKnap,
-          emne: kontakt.skrivMailEmne,
-          skabelon: kontakt.skrivMailTekst,
-        }}
-      />
     </>
   );
 }

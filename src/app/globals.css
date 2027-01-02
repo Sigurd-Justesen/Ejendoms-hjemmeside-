@@ -726,6 +726,14 @@ main a:not(.knap) {
   margin-top: 28px;
 }
 
+.trin-tilbud {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0 8px;
+}
+
+#kontaktformular { scroll-margin-top: 96px; }
+
 .trin article, .hvorfor article {
   background: white;
   border-top: 3px solid var(--accent);

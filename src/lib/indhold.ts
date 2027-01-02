@@ -135,6 +135,7 @@ export type Tekster = {
     frekvensNote: string;
     trinOverskrift: string;
     trin: { nummer: string; titel: string; tekst: string }[];
+    tilbudKnap: string;
     fordeleOverskrift: string;
     fordele: string[];
     afslutOverskrift: string;

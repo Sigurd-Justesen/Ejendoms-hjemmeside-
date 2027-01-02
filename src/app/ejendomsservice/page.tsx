@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Afslutning } from "@/components/Afslutning";
 import { YdelsesGitter } from "@/components/YdelsesGitter";
 import { hentTekster, hentYdelser } from "@/lib/indhold";
@@ -44,7 +45,6 @@ export default function EjendomsserviceSide() {
 
       <section className="sektion baand" id="saadan-foregaar">
         <h2>{t.trinOverskrift}</h2>
-        <p className="lead">{forside.aftaleTekst}</p>
         <div className="trin">
           {t.trin.map((trin) => (
             <article key={trin.nummer}>
@@ -54,6 +54,11 @@ export default function EjendomsserviceSide() {
             </article>
           ))}
         </div>
+        <p className="trin-tilbud">
+          <Link className="knap knap-lys" href="/kontakt#kontaktformular">
+            {t.tilbudKnap}
+          </Link>
+        </p>
       </section>
 
       <section className="sektion">
