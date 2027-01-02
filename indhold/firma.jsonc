@@ -38,9 +38,8 @@
   "adresse": "Skyttehusvej 13, 8464 Skivholme",
 
   // Fuld adresse på hjemmesiden, uden skråstreg til sidst.
-  // Når I får eget domæne, så skift den til fx "https://sj-ejendomsservice.dk".
   // Den bruges til canonical-links, sitemap og de strukturerede data til Google.
-  "hjemmesideAdresse": "https://sj-tomrer.apps.grok.bot",
+  "hjemmesideAdresse": "https://sj-service.dk",
 
   // Menuen øverst på alle sider. "sti" skal passe til sidens adresse.
   "menu": [
