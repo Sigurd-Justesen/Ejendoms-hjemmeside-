@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import { erUdfyldt, hentFirma, hentTekster } from "@/lib/indhold";
+import { sideMetadata } from "@/lib/seo";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
-  return {
-    title: tekster.seo.privatlivTitel,
-    description: tekster.seo.privatlivBeskrivelse,
-  };
+  return sideMetadata({
+    titel: tekster.seo.privatlivTitel,
+    beskrivelse: tekster.seo.privatlivBeskrivelse,
+    sti: "/privatliv",
+    billede: "/billeder/forside-have.jpg",
+  });
 }
 
 export default function PrivatlivSide() {

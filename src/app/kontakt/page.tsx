@@ -2,13 +2,16 @@ import type { Metadata } from "next";
 import { KontaktFormular } from "@/components/KontaktFormular";
 import { SkrivMail } from "@/components/SkrivMail";
 import { emailLink, erUdfyldt, hentFirma, hentTekster, telefonLink } from "@/lib/indhold";
+import { sideMetadata } from "@/lib/seo";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
-  return {
-    title: tekster.seo.kontaktTitel,
-    description: tekster.seo.kontaktBeskrivelse,
-  };
+  return sideMetadata({
+    titel: tekster.seo.kontaktTitel,
+    beskrivelse: tekster.seo.kontaktBeskrivelse,
+    sti: "/kontakt",
+    billede: "/billeder/forside-have.jpg",
+  });
 }
 
 export default function KontaktSide() {

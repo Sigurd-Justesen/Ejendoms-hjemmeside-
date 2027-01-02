@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import { Afslutning } from "@/components/Afslutning";
 import { hentFirma, hentTekster } from "@/lib/indhold";
+import { sideMetadata } from "@/lib/seo";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
-  return {
-    title: tekster.seo.omTitel,
-    description: tekster.seo.omBeskrivelse,
-  };
+  return sideMetadata({
+    titel: tekster.seo.omTitel,
+    beskrivelse: tekster.seo.omBeskrivelse,
+    sti: "/om-os",
+    billede: "/billeder/altaner.jpg",
+  });
 }
 
 export default function OmSide() {
@@ -37,7 +40,7 @@ export default function OmSide() {
           </p>
         </div>
         <div className="billede-ramme">
-          <img src={t.billede} alt={t.billedtekst} />
+          <img src={t.billede} alt={t.billedtekst} loading="lazy" decoding="async" />
         </div>
       </section>
 

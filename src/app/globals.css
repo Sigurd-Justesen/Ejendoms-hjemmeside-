@@ -850,7 +850,8 @@ main a:not(.knap) {
   }
 }
 
-.kort h2 { font-size: 1.25rem; }
+.kort h2,
+.kort h3 { font-size: 1.25rem; }
 
 .formular {
   display: grid;

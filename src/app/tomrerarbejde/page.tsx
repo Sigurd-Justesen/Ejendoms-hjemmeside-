@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import { Afslutning } from "@/components/Afslutning";
 import { hentTekster, hentYdelser } from "@/lib/indhold";
+import { sideMetadata } from "@/lib/seo";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
-  return {
-    title: tekster.seo.tomrerTitel,
-    description: tekster.seo.tomrerBeskrivelse,
-  };
+  return sideMetadata({
+    titel: tekster.seo.tomrerTitel,
+    beskrivelse: tekster.seo.tomrerBeskrivelse,
+    sti: "/tomrerarbejde",
+    billede: "/billeder/terrasse.jpg",
+  });
 }
 
 export default function TomrerSide() {
@@ -32,7 +35,7 @@ export default function TomrerSide() {
           <p className="lead">{forside.tomrerTekst}</p>
         </div>
         <div className="billede-ramme">
-          <img src={t.billede} alt={t.billedtekst} />
+          <img src={t.billede} alt={t.billedtekst} loading="lazy" decoding="async" />
         </div>
       </section>
 

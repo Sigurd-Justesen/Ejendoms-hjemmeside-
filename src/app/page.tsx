@@ -2,13 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { HeroSlider } from "@/components/HeroSlider";
 import { hentCases, hentTekster } from "@/lib/indhold";
+import { sideMetadata } from "@/lib/seo";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
-  return {
-    title: tekster.seo.forsideTitel,
-    description: tekster.seo.forsideBeskrivelse,
-  };
+  return sideMetadata({
+    titel: tekster.seo.forsideTitel,
+    beskrivelse: tekster.seo.forsideBeskrivelse,
+    sti: "/",
+    billede: "/billeder/forside-have.jpg",
+  });
 }
 
 export default function Forside() {
@@ -18,6 +21,7 @@ export default function Forside() {
 
   return (
     <>
+      <link rel="preload" as="image" href={t.heroSlides[0]?.billede ?? "/billeder/forside-have.jpg"} />
       <HeroSlider
         slides={t.heroSlides}
         karruselLabel={t.heroKarruselLabel}
@@ -36,7 +40,7 @@ export default function Forside() {
             </div>
           </div>
           <div className="billede-ramme">
-            <img src={t.bannerBillede} alt={t.bannerBilledtekst} />
+            <img src={t.bannerBillede} alt={t.bannerBilledtekst} loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
@@ -53,7 +57,7 @@ export default function Forside() {
             </div>
           </div>
           <div className="billede-ramme">
-            <img src={t.tomrerBannerBillede} alt={t.tomrerBannerBilledtekst} />
+            <img src={t.tomrerBannerBillede} alt={t.tomrerBannerBilledtekst} loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
@@ -70,7 +74,7 @@ export default function Forside() {
             </div>
           </div>
           <div className="billede-ramme">
-            <img src={t.maskinBannerBillede} alt={t.maskinBannerBilledtekst} />
+            <img src={t.maskinBannerBillede} alt={t.maskinBannerBilledtekst} loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
@@ -82,8 +86,8 @@ export default function Forside() {
             {cases.cases.map((sag) => (
               <article className="kort" key={sag.titel}>
                 <div className="foer-efter">
-                  {sag.foerBillede ? <img src={sag.foerBillede} alt={sag.foerTekst} /> : null}
-                  {sag.efterBillede ? <img src={sag.efterBillede} alt={sag.efterTekst} /> : null}
+                  {sag.foerBillede ? <img src={sag.foerBillede} alt={sag.foerTekst} loading="lazy" decoding="async" /> : null}
+                  {sag.efterBillede ? <img src={sag.efterBillede} alt={sag.efterTekst} loading="lazy" decoding="async" /> : null}
                 </div>
                 <div className="kort-tekst">
                   <h3>{sag.titel}</h3>
@@ -115,7 +119,7 @@ export default function Forside() {
       <section className="sektion baand">
         <div className="hvem">
           <div className="billede-ramme">
-            <img src={t.hvemBillede} alt={t.hvemBilledtekst} />
+            <img src={t.hvemBillede} alt={t.hvemBilledtekst} loading="lazy" decoding="async" />
           </div>
           <div>
             <h2>{t.hvemOverskrift}</h2>

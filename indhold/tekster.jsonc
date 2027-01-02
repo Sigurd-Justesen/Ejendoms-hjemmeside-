@@ -6,22 +6,22 @@
   // =============================================================================
 
   "seo": {
-    "forsideTitel": "Udearealer og trappevask {omraade} | {navn}",
-    "forsideBeskrivelse": "Ejendomsservice i {omraade} med fokus på udearealer og trappevask: græsslåning, hækklipning, fejning, miljøvenlig ukrudtsbekæmpelse og snerydning. Til boligforeninger, ejerforeninger, andelsforeninger, udlejere og ejendomsadministratorer.",
-    "ejendomsserviceTitel": "Ejendomsservice i {omraade} | udearealer og trappevask",
-    "ejendomsserviceBeskrivelse": "Ejendomsservice i {omraade} med hovedfokus på udearealer og trappevask: græsslåning, hækklipning, fejning, miljøvenlig ukrudtsbekæmpelse med ukrudtskoger, snerydning og glatførebekæmpelse.",
+    "forsideTitel": "Ejendomsservice og tømrer i {omraade} | {navn}",
+    "forsideBeskrivelse": "Ejendomsservice og tømrer i {omraade}. Vi passer udearealer og trapper, rydder sne og udlejer minigraver, ukrudtskoger og tagrenderenser.",
+    "ejendomsserviceTitel": "Ejendomsservice i {omraade} | trappevask og snerydning",
+    "ejendomsserviceBeskrivelse": "Ejendomsservice i {omraade} med trappevask, gårdmandsservice, snerydning og grøn ukrudtsbekæmpelse. Fast aftale til foreninger og udlejere.",
     "aftalerTitel": "Faste aftaler om udearealer og trappevask | {omraade}",
     "aftalerBeskrivelse": "Fast aftale om pasning af udearealer og trappevask: besigtigelse, skræddersyet aftale, fast kontaktperson og løbende rapportering.",
-    "tomrerTitel": "Tømrerarbejde i {omraade} | reparation, døre, vinduer og gulve",
-    "tomrerBeskrivelse": "Tømrerarbejde som en del af ejendomsservicen: reparationer, døre og vinduer, gulve og renovering i {omraade}.",
-    "omTitel": "Om os | {navn} i {omraade}",
+    "tomrerTitel": "Tømrer og terrasse i {omraade} | reparationer",
+    "tomrerBeskrivelse": "Tømrerarbejde i {omraade}: reparationer, døre, gulve og terrasser. I får samme faste kontakt som til den løbende ejendomsservice og drift.",
+    "omTitel": "Om os | ejendomsservice og tømrer i {omraade}",
     "privatlivTitel": "Privatlivspolitik | {navn}",
-    "privatlivBeskrivelse": "Sådan behandler {navn} personoplysninger fra kontaktformularen.",
-    "omBeskrivelse": "Lokal ejendomsservice i {omraade} med fokus på udearealer og trappevask. Én fast kontakt til både drift og håndværk.",
-    "kontaktTitel": "Kontakt | tilbud på fast ejendomsservice i {omraade}",
-    "kontaktBeskrivelse": "Skriv efter et uforpligtende tilbud på en fast aftale om udearealer og trappevask i {omraade}.",
-    "maskinTitel": "Maskinudlejning i {omraade} | minigraver, ukrudtskoger og tagrenderenser",
-    "maskinBeskrivelse": "Forespørg leje af minigraver, Purewash xWeed ukrudtskoger og tagrenderenser hos {navn}. Tagrenderenseren kan nå tagrender op til 5. sal. Ingen onlinebetaling. Vi bekræfter selv, om maskinen er ledig."
+    "privatlivBeskrivelse": "Sådan behandler {navn} personoplysninger fra kontaktformularen og fra forespørgsler om leje af minigraver og ukrudtskoger.",
+    "omBeskrivelse": "Mød {navn} i {omraade}. Ejeren er selv med ude på opgaverne, så I har én fast kontakt til ejendomsservice og tømrerarbejde.",
+    "kontaktTitel": "Kontakt og tilbud på ejendomsservice i {omraade}",
+    "kontaktBeskrivelse": "Skriv eller ring efter et uforpligtende tilbud på ejendomsservice i {omraade}. Fortæl kort om ejendommen, så vender vi tilbage til jer.",
+    "maskinTitel": "Maskinudlejning i {omraade} | minigraver og ukrudtskoger",
+    "maskinBeskrivelse": "Lej minigraver, ukrudtskoger og tagrenderenser i {omraade}. Send en forespørgsel, så bekræfter vi, om maskinen er ledig. Ingen onlinebetaling."
   },
 
   "forside": {
@@ -65,7 +65,7 @@
         "knapStil": "almindelig",
         "link": "/maskinudlejning",
         "billede": "/billeder/minigraver.jpg",
-        "billedtekst": "Minigraver på trailer",
+        "billedtekst": "Minigraver på trailer klar til udlejning",
         "billedePosition": "center 42%"
       }
     ],
@@ -74,25 +74,25 @@
     "bannerTekst": "En fast aftale, der kan strikkes sammen efter jeres behov.",
     "bannerKnap": "Gå til Ejendomsservice",
     "bannerBillede": "/billeder/forside-ejendom.jpg",
-    "bannerBilledtekst": "Boligblok — neutralt pladsholderbillede",
+    "bannerBilledtekst": "Boligblok med fælles udearealer ved ejendommen",
 
     "tomrerBannerOverskrift": "Tømrer",
     "tomrerBannerTekst": "Terrasser, reparationer, døre og mindre renoveringer.",
     "tomrerBannerKnap": "Gå til Tømrerarbejde",
     "tomrerBannerBillede": "/billeder/terrasse.jpg",
-    "tomrerBannerBilledtekst": "Ny træterrasse bygget rundt om et træ",
+    "tomrerBannerBilledtekst": "Ny træterrasse bygget rundt om et træ i haven",
 
     "maskinBannerOverskrift": "Maskinudlejning",
     "maskinBannerTekst": "Minigraver, ukrudtskoger, tagrenderenser – se mere under udlejning.",
     "maskinBannerKnap": "Gå til Maskinudlejning",
     "maskinBannerBillede": "/billeder/ukrudtskoger-baggrund.jpg",
-    "maskinBannerBilledtekst": "Purewash xWeed ukrudtskoger på fliser foran en hæk",
+    "maskinBannerBilledtekst": "Ukrudtskoger til grøn ukrudtsbekæmpelse på fliser",
 
     "hvemOverskrift": "Hvem er vi",
     "hvemTekst": "Bag {navn} står {ejer}, tømrer. Jeg er selv med ude på opgaverne, så I har én fast kontakt, der kender jeres ejendom. Vi dækker {omraade}.",
     // Portræt af ejeren. Skift stien, når det rigtige billede ligger i public/billeder.
     "hvemBillede": "/billeder/ejer-pladsholder.svg",
-    "hvemBilledtekst": "Pladsholder til portræt af ejeren",
+    "hvemBilledtekst": "Pladsholder til portræt af ejeren Sigurd Justesen",
 
     "maalgruppeOverskrift": "Til foreninger, udlejere og erhverv",
     "maalgruppeTekst": "En fast aftale, der kan strikkes sammen efter jeres behov.",
@@ -128,7 +128,7 @@
     "tomrerTekst": "Reparationer og tømreropgaver kan klares af den samme virksomhed. I slipper for at finde en ny håndværker, hver gang noget skal udbedres.",
     "tomrerLink": "Læs om tømrerarbejde",
     "tomrerBillede": "/billeder/vaerktoj.jpg",
-    "tomrerBilledtekst": "Værktøj — neutralt pladsholderbillede",
+    "tomrerBilledtekst": "Værktøj til mindre tømreropgaver",
 
     "hvorforOverskrift": "Hvorfor vælge os",
     "hvorfor": [
@@ -277,7 +277,7 @@
     "pointeOverskrift": "Én fast kontakt til service og håndværk",
     "pointeTekst": "Når døren binder, gulvet skal rettes, eller en reparation ikke kan vente, behøver I ikke starte forfra med at finde en håndværker. Opgaven kan gå til den samme kontakt, som allerede kender ejendommen.",
     "billede": "/billeder/tomrer.jpg",
-    "billedtekst": "Værktøj på byggeplads — neutralt pladsholderbillede",
+    "billedtekst": "Værktøj til tømrerreparationer på en byggeplads",
     "foerEfterOverskrift": "Før og efter",
     "foerEfterIntro": "Et udpluk af vores tømrerarbejde, her fra ombygningen af en butik til restaurant.",
     "foerLabel": "Før",
@@ -342,7 +342,7 @@
       }
     ],
     "billede": "/billeder/altaner.jpg",
-    "billedtekst": "Altaner på boligejendom — neutralt pladsholderbillede",
+    "billedtekst": "Altaner og fællesområder på en boligejendom",
     "afslutOverskrift": "Lad os tale om jeres ejendom",
     "afslutKnap": "Få et uforpligtende tilbud på en fast aftale"
   },

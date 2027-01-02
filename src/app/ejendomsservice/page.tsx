@@ -3,13 +3,16 @@ import Link from "next/link";
 import { Afslutning } from "@/components/Afslutning";
 import { YdelsesGitter } from "@/components/YdelsesGitter";
 import { hentTekster, hentYdelser } from "@/lib/indhold";
+import { sideMetadata } from "@/lib/seo";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
-  return {
-    title: tekster.seo.ejendomsserviceTitel,
-    description: tekster.seo.ejendomsserviceBeskrivelse,
-  };
+  return sideMetadata({
+    titel: tekster.seo.ejendomsserviceTitel,
+    beskrivelse: tekster.seo.ejendomsserviceBeskrivelse,
+    sti: "/ejendomsservice",
+    billede: "/billeder/ejendomsservice-top.jpg",
+  });
 }
 
 export default function EjendomsserviceSide() {
@@ -20,7 +23,11 @@ export default function EjendomsserviceSide() {
   return (
     <>
       <section className="side-top side-top-foto">
-        <img src="/billeder/ejendomsservice-top.jpg" alt="Villa med stor flisebelagt indkørsel" />
+        <img
+          src="/billeder/ejendomsservice-top.jpg"
+          alt="Villa med stor flisebelagt indkørsel og velholdte udearealer"
+          decoding="async"
+        />
         <div className="sektion side-top-foto-tekst">
           <p className="maerke">{t.maerke}</p>
           <h1>{t.titel}</h1>
@@ -34,9 +41,11 @@ export default function EjendomsserviceSide() {
         <YdelsesGitter>
           {ydelser.map((ydelse) => (
             <article className="kort" key={ydelse.id}>
-              {ydelse.billede ? <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} /> : null}
+              {ydelse.billede ? (
+                <img src={ydelse.billede} alt={ydelse.billedtekst ?? ""} loading="lazy" decoding="async" />
+              ) : null}
               <div className="kort-tekst">
-                <h2>{ydelse.titel}</h2>
+                <h3>{ydelse.titel}</h3>
                 <p>{ydelse.tekst}</p>
               </div>
             </article>

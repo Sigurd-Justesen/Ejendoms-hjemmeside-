@@ -2,13 +2,16 @@ import type { Metadata } from "next";
 import { LejeFormular } from "@/components/LejeFormular";
 import { hentMaskiner, hentTekster } from "@/lib/indhold";
 import { prisMedEnhed } from "@/lib/maskinpris";
+import { sideMetadata } from "@/lib/seo";
 
 export function generateMetadata(): Metadata {
   const tekster = hentTekster();
-  return {
-    title: tekster.seo.maskinTitel,
-    description: tekster.seo.maskinBeskrivelse,
-  };
+  return sideMetadata({
+    titel: tekster.seo.maskinTitel,
+    beskrivelse: tekster.seo.maskinBeskrivelse,
+    sti: "/maskinudlejning",
+    billede: "/billeder/minigraver.jpg",
+  });
 }
 
 export default async function MaskinudlejningSide({
@@ -34,7 +37,7 @@ export default async function MaskinudlejningSide({
         <div className="maskin-gitter">
           {indhold.maskiner.map((maskineKort) => (
             <article className="kort maskin-kort" key={maskineKort.id}>
-              <img src={maskineKort.billede} alt={maskineKort.billedtekst} />
+              <img src={maskineKort.billede} alt={maskineKort.billedtekst} loading="lazy" decoding="async" />
               <div className="kort-tekst">
                 <h2>{maskineKort.navn}</h2>
                 {maskineKort.modelSkalBekraeftes ? <p className="bekraeft">{side.bekraeftMaerke}</p> : null}

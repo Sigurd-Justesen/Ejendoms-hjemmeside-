@@ -18,6 +18,7 @@ export type Firma = {
   email: string;
   cvr: string;
   adresse: string;
+  hjemmesideAdresse: string;
   menu: MenuPunkt[];
   menuKnap: string;
   ringNuTekst: string;

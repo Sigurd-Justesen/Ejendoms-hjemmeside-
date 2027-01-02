@@ -27,7 +27,7 @@
       "titel": "Trappevask og renholdelse af fællesområder",
       "tekst": "Fast trappevask og rengøring af ejendommens fællesområder, fx opgange, vaskeri, tørrerum og kældergange.",
       "billede": "/billeder/altaner.jpg",
-      "billedtekst": "Altaner på boligejendom — neutralt pladsholderbillede",
+      "billedtekst": "Altaner på boligejendom, hvor fællesområder og trapper skal holdes",
       "fremhaevet": false,
       "visPaaSiden": true
     },
@@ -36,7 +36,7 @@
       "titel": "Viceværtsservice",
       "tekst": "Viceværtsservice dækker de praktiske vicevært-opgaver i hverdagen. Det gælder fx udskiftning af pærer i fællesarealer, renholdelse af områder, cykeloprydning, håndtering af storskrald og andre små løbende opgaver.",
       "billede": "/billeder/forside-ejendom.jpg",
-      "billedtekst": "Boligblok — neutralt pladsholderbillede",
+      "billedtekst": "Boligblok med fællesarealer, der passes ved viceværtsservice",
       "visPaaSiden": true
     },
     {
@@ -44,7 +44,7 @@
       "titel": "Løbende tilsyn og vedligehold",
       "tekst": "Vi følger ejendommen tæt ved de faste besøg, så små ting bliver opdaget, før de bliver store og dyre. Vi holder fx øje med begyndende tegn på rørskader og fugt, utætte tagrender og nedløb, revner og slid på døre og vinduer. Aftalen tilpasses ejendommens behov.",
       "billede": "/billeder/forside-ejendom.jpg",
-      "billedtekst": "Boligblok — neutralt pladsholderbillede",
+      "billedtekst": "Boligblok, hvor løbende tilsyn kan opdage små skader i tide",
       "visPaaSiden": true
     },
     {
@@ -68,7 +68,7 @@
       "titel": "Grøn ukrudtsbekæmpelse",
       "tekst": "Miljøvenlig bekæmpelse af ukrudt med varmt vand, uden sprøjtemidler. Til fliser, grus, kantsten og bede.",
       "billede": "/billeder/ukrudtskoger-baggrund.jpg",
-      "billedtekst": "Purewash xWeed ukrudtskoger på fliser foran en hæk",
+      "billedtekst": "Ukrudtskoger til grøn ukrudtsbekæmpelse på fliser",
       "visPaaSiden": true
     },
     {
@@ -76,7 +76,7 @@
       "titel": "Akut hjælp",
       "tekst": "Hvis der opstår noget akut, er der en fast kontakt at ringe til. Vi aftaler, hvordan akutte henvendelser håndteres i jeres aftale.",
       "billede": "/billeder/tomrer.jpg",
-      "billedtekst": "Værktøj på byggeplads — neutralt pladsholderbillede",
+      "billedtekst": "Værktøj klar til akut hjælp og mindre reparationer",
       "visPaaSiden": true
     }
   ],
